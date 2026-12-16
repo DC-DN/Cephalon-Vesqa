@@ -3892,5 +3892,66 @@
   "helminth": [],
   "reviewed": false,
   "evidence": "pair"
+ },
+ {
+  "id": "jkPZuEFSICI",
+  "time": 1401,
+  "item": "Volt Prime",
+  "author": "kyaii",
+  "patch": "45.0",
+  "mods": [
+   {
+    "name": "Steel Charge",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Fast Deflection",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Narrow Minded",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Shock Trooper",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Aegis",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
  }
 ]

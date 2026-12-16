@@ -16,84 +16,6 @@
  "jobs": [
   {
    "v": {
-    "id": "gRLyzE9qT9A",
-    "date": "2026-12-13",
-    "title": "warframe | buildcrafting brysko & many others",
-    "author": "kyaii",
-    "seconds": 5465,
-    "chapters": [],
-    "short": false
-   },
-   "times": [
-    3,
-    458,
-    913,
-    1368,
-    1823,
-    2278,
-    2733,
-    3188,
-    3643,
-    4098,
-    4553,
-    5008
-   ],
-   "priority": 2
-  },
-  {
-   "v": {
-    "id": "7L_8R-IX9WU",
-    "date": "2026-12-11",
-    "title": "warframe | buildcrafting kullervo, gauss, + more",
-    "author": "kyaii",
-    "seconds": 13624,
-    "chapters": [],
-    "short": false
-   },
-   "times": [
-    3,
-    1138,
-    2273,
-    3408,
-    4543,
-    5678,
-    6813,
-    7948,
-    9083,
-    10218,
-    11353,
-    12488
-   ],
-   "priority": 2
-  },
-  {
-   "v": {
-    "id": "jkPZuEFSICI",
-    "date": "2026-12-16",
-    "title": "warframe live | buildcrafting for the next week",
-    "author": "kyaii",
-    "seconds": 5600,
-    "chapters": [],
-    "short": false
-   },
-   "times": [
-    3,
-    469,
-    935,
-    1401,
-    1867,
-    2333,
-    2799,
-    3265,
-    3731,
-    4197,
-    4663,
-    5129
-   ],
-   "priority": 1
-  },
-  {
-   "v": {
     "id": "XS_HZUes7Nw",
     "date": "2026-12-10",
     "author": "Brozime",
@@ -502,6 +424,33 @@
     1693
    ],
    "priority": 0
+  },
+  {
+   "v": {
+    "id": "7L_8R-IX9WU",
+    "date": "2026-12-11",
+    "title": "warframe | buildcrafting kullervo, gauss, + more",
+    "author": "kyaii",
+    "seconds": 13624,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    3,
+    1138,
+    2273,
+    3408,
+    4543,
+    5678,
+    6813,
+    7948,
+    9083,
+    10218,
+    11353,
+    12488
+   ],
+   "priority": 2,
+   "attempts": 1
   }
  ],
  "seen": [
@@ -650,6 +599,8 @@
   "XlfOIIs9A8Q",
   "G3SgVd6_jMM",
   "ThtXRzC_vzo",
-  "hbiXoxfW6_g"
+  "hbiXoxfW6_g",
+  "gRLyzE9qT9A",
+  "jkPZuEFSICI"
  ]
 }
