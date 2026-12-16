@@ -19,6 +19,8 @@ jobs:
           ./prepare.ps1
           $row = (Get-Content ../catalog/builds.json -Raw -Encoding UTF8 | ConvertFrom-Json)[0]
           $env:Path=(Resolve-Path wv/runtimes/win-x64/native).Path+';'+$env:Path
-          & ./wv/lib/net462/Scan44.exe ($row.id+':'+$row.time)
+          $other=(Get-Content ../catalog/builds.json -Raw -Encoding UTF8 | ConvertFrom-Json)[1]
+          & ./wv/lib/net462/Scan44.exe ($row.id+':'+$row.time) ($other.id+':'+$other.time)
           if(!(Get-ChildItem cache -Filter 'frame*.png' | Where-Object Length -gt 18000)){throw 'No playable video frame returned'}
           'Video capture OK'
+

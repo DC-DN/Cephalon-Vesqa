@@ -47,7 +47,7 @@ class Player41{
  for(int i=1;i<entry.Length;i++){
  await v.ExecuteScriptAsync("(()=>{let x=document.querySelector('#movie_player video');if(!x)return;x.play().catch(()=>{});x.currentTime="+entry[i]+";document.querySelector('#movie_player').style.cssText='position:fixed;inset:0;z-index:99999;width:100vw;height:100vh';let style=document.createElement('style');style.textContent='body *{visibility:hidden!important}#movie_player,#movie_player video,#movie_player .html5-video-container{visibility:visible!important}';document.head.append(style);window.dispatchEvent(new Event('resize'))})()");
  await System.Threading.Tasks.Task.Delay(1600);
- Console.WriteLine(a+" "+await v.ExecuteScriptAsync("(()=>{let x=document.querySelector('video');return [x?.currentTime,x?.readyState,x?.videoWidth,document.title]})()"));
+ Console.WriteLine(a+" "+await v.ExecuteScriptAsync("(()=>{let x=document.querySelector('video');return [x?.currentTime,x?.readyState,x?.videoWidth,window.ytInitialPlayerResponse?.playabilityStatus?.status,window.ytInitialPlayerResponse?.playabilityStatus?.reason,document.querySelector('.ytp-error-content-wrap')?.innerText?.slice(0,180),document.title]})()"));
  if(await v.ExecuteScriptAsync("(()=>{let x=document.querySelector('#movie_player video');return location.hostname==='www.youtube.com'&&new URL(location.href).searchParams.get('v')==='"+entry[0]+"'&&!document.querySelector('.ad-showing')&&x?.readyState>=2&&Math.abs(x.currentTime-"+entry[i]+")<4})()")!="true")continue;
  using(var file=System.IO.File.Create("cache/frame"+entry[0]+"-"+entry[i]+".png"))await v.CoreWebView2.CapturePreviewAsync(Microsoft.Web.WebView2.Core.CoreWebView2CapturePreviewImageFormat.Png,file);
  }
@@ -67,6 +67,7 @@ class Player41{
  }
  }
 }
+
 
 
 
