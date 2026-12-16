@@ -16,106 +16,6 @@
  "jobs": [
   {
    "v": {
-    "id": "XS_HZUes7Nw",
-    "date": "2026-12-10",
-    "author": "Brozime",
-    "channel": "@Brozime",
-    "title": "0 Forma Brysko is Ready to Rival Uriel?! | Warframe Build & Review",
-    "seconds": 2833,
-    "chapters": [
-     [
-      0,
-      "00:00 Intro and Archon Shards"
-     ],
-     [
-      40,
-      "00:40 No Forma Build & Kit Explained"
-     ],
-     [
-      490,
-      "08:10 Laika & Corecracker 0 Forma and Full Builds"
-     ],
-     [
-      1120,
-      "18:40 Upgraded Brysko Builds"
-     ],
-     [
-      1778,
-      "29:38 Weapon & Companion Builds"
-     ],
-     [
-      2063,
-      "34:23 Tav Survival Test"
-     ]
-    ],
-    "views": 76030
-   },
-   "times": [
-    42,
-    48,
-    54,
-    61,
-    72,
-    85,
-    492,
-    498,
-    504,
-    511,
-    522,
-    535
-   ],
-   "priority": 1
-  },
-  {
-   "v": {
-    "id": "6dphFaMjpA4",
-    "date": "2026-11-04",
-    "author": "Brozime",
-    "channel": "@Brozime",
-    "title": "Unlimited HEAT Gauss Prime | Warframe Build Refresh",
-    "seconds": 1907,
-    "chapters": [
-     [
-      0,
-      "00:00 Intro and Archon Shards"
-     ],
-     [
-      121,
-      "02:01 No Forma Build & Kit Explained"
-     ],
-     [
-      472,
-      "07:52 Upgraded Builds"
-     ],
-     [
-      979,
-      "16:19 Weapon & Companion Builds"
-     ],
-     [
-      1180,
-      "19:40 Tav Survival Test"
-     ]
-    ],
-    "views": 64663
-   },
-   "times": [
-    123,
-    129,
-    135,
-    142,
-    153,
-    166,
-    474,
-    480,
-    486,
-    493,
-    504,
-    517
-   ],
-   "priority": 1
-  },
-  {
-   "v": {
     "id": "VcVqP2OEZcI",
     "date": "2026-10-23",
     "author": "Brozime",
@@ -229,54 +129,6 @@
     670,
     681,
     694
-   ],
-   "priority": 1
-  },
-  {
-   "v": {
-    "id": "krPBoOx0XMM",
-    "date": "2026-10-02",
-    "author": "Brozime",
-    "channel": "@Brozime",
-    "title": "The New Best Oraxia Build? | Warframe Build Refresh",
-    "seconds": 2055,
-    "chapters": [
-     [
-      0,
-      "00:00 Intro and Archon Shards"
-     ],
-     [
-      111,
-      "01:51 0 Forma Build & Kit Explained"
-     ],
-     [
-      587,
-      "09:47 Upgraded Builds"
-     ],
-     [
-      1171,
-      "19:31 Weapon & Companion Builds"
-     ],
-     [
-      1298,
-      "21:38 Tav Survival Test"
-     ]
-    ],
-    "views": 77204
-   },
-   "times": [
-    113,
-    119,
-    125,
-    132,
-    143,
-    156,
-    589,
-    595,
-    601,
-    608,
-    619,
-    632
    ],
    "priority": 1
   },
@@ -601,6 +453,9 @@
   "ThtXRzC_vzo",
   "hbiXoxfW6_g",
   "gRLyzE9qT9A",
-  "jkPZuEFSICI"
+  "jkPZuEFSICI",
+  "XS_HZUes7Nw",
+  "6dphFaMjpA4",
+  "krPBoOx0XMM"
  ]
 }
