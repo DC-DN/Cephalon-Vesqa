@@ -6,7 +6,7 @@ assert(Array.isArray(current)&&current.length>0&&Array.isArray(batch)&&batch.len
 const key=x=>JSON.stringify([x.item,x.mods.map(m=>[m.name,m.rank]),x.arcanes])
 const known=new Set(current.map(key))
 const text=x=>typeof x==='string'&&x.trim().length>0&&x.length<220&&!/[<>\x00-\x1f]/.test(x)
-const authors=new Set(['Brozime','kyaii','iFlynn','MHBlacky','TheKengineer','WarframeFlo'])
+const authors=new Set(['Brozime','kyaii','iFlynn','MHBlacky','TheKengineer','WarframeFlo','KeesieOilcorner','Psiion_','NobuWasTaken','Weazel','Agall','Draklorn'])
 for(const x of batch){
  assert(x&&typeof x.id==='string'&&/^[a-zA-Z0-9_-]{11}$/.test(x.id)&&authors.has(x.author)&&text(x.item))
  assert(Number.isInteger(x.time)&&x.time>=0&&x.time<=99999&&typeof x.patch==='string'&&/^\d{1,3}\.\d{1,3}$/.test(x.patch))

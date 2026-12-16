@@ -1,7 +1,7 @@
 const fs=require('fs'),cp=require('child_process')
 const dir='catalog/', read=f=>JSON.parse(fs.readFileSync(dir+f+'.json','utf8').trim())
 const save=(f,d)=>fs.writeFileSync(dir+f+'.json',JSON.stringify(d,null,1)+'\n')
-const channels={Brozime:'UCJ6-So7ndDeeYdudPIbhCiA',kyaii:'UCZy6dztKYlf3et6OcwU47EQ',iFlynn:'UC8tk05xcd3D6iN8eh9FFOEQ',MHBlacky:'UCWT_Apn0qHyy_f_RFYYOGdQ',TheKengineer:'UCiED7CqmvQSsSHUiQ42EWbw',WarframeFlo:'UC2EycLGzdssyC2wfp-xBl6A'}
+const channels={Brozime:'UCJ6-So7ndDeeYdudPIbhCiA',kyaii:'UCZy6dztKYlf3et6OcwU47EQ',iFlynn:'UC8tk05xcd3D6iN8eh9FFOEQ',MHBlacky:'UCWT_Apn0qHyy_f_RFYYOGdQ',TheKengineer:'UCiED7CqmvQSsSHUiQ42EWbw',WarframeFlo:'UC2EycLGzdssyC2wfp-xBl6A',KeesieOilcorner:'UC2XRFiQJn61jlIczy7t9_ZA',Psiion_:'UCyoUetTxJRwZJFB4cWDa6Gg',NobuWasTaken:'UCG6HcGpPspoMq7fgN7YMPVQ',Weazel:'UCUFlEf704uaQuWUwYa6stfw',Agall:'UCm2UAri_OwNwjmMH1izvtow',Draklorn:'UC18_7Ui-oVnU3mgW3bNwnPA'}
 function get(url){return cp.execFileSync('curl',['-fsSL','--retry','1','--max-time','15',url],{encoding:'utf8',maxBuffer:9000000})}
 const q=read('queue'),items=require('./items.json')
 function refresh(){

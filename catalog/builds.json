@@ -4459,5 +4459,1866 @@
   "helminth": [],
   "reviewed": false,
   "evidence": "pair"
+ },
+ {
+  "id": "Mfldx8DBROw",
+  "time": 725,
+  "item": "Ash Prime",
+  "author": "KeesieOilcorner",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Steel Charge",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Savage Silence",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Teleport Rush",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Concentration",
+   "Arcane Steadfast"
+  ],
+  "helminth": [],
+  "theme": "Teleport Rush ve Savage Silence",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "pYt4bPDhitg",
+  "time": 325,
+  "item": "Atlas Prime",
+  "author": "Kurojakku",
+  "patch": "44.0",
+  "mods": [
+   {
+    "name": "Growing Power",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Cunning Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Rubble Heap",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Ore Gaze",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Umbral Vitality",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Bellicose",
+   "Arcane Blessing"
+  ],
+  "helminth": [],
+  "theme": "Taşlaştırma ve ek ganimet",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "JFHP1zvS1oc",
+  "time": 51,
+  "item": "Hildryn Prime",
+  "author": "WFMaker",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Aviator",
+    "rank": 3,
+    "type": "exilus"
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Redirection",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Precision Intensify",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Aegis Gale",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Velocity",
+   "Arcane Expertise"
+  ],
+  "helminth": [],
+  "theme": "Aegis Gale ile havadan saldırı",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "pRxfqYdd1j4",
+  "time": 329,
+  "item": "Ivara Prime",
+  "author": "Psiion_",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Worthy Comradery",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Cunning Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Concentrated Arrow",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Sculptor",
+   "Arcane Crepuscular"
+  ],
+  "helminth": [],
+  "theme": "Concentrated Arrow ile geniş alana hasar",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "K4nWtWkNV5o",
+  "time": 65,
+  "item": "Loki Prime",
+  "author": "KeesieOilcorner",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Growing Power",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Synth Reflex",
+    "rank": 3,
+    "type": "exilus"
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Mind Freak",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Message",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Safeguard Switch",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Damage Decoy",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Concentration",
+   "Arcane Impetus"
+  ],
+  "helminth": [],
+  "theme": "Hasarı tuzağa yönlendirme",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "8WkK71ACXNc",
+  "time": 93,
+  "item": "Nekros Prime",
+  "author": "Deuce the Gamer",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Summoner's Wrath",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Cunning Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Despoil",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Shield Of Shadows",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Vitality",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Blessing",
+   "Arcane Persistence"
+  ],
+  "helminth": [],
+  "theme": "Gölgelerle savunma ve ganimet toplama",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "hk60qslkkrY",
+  "time": 138,
+  "item": "Nyx Prime",
+  "author": "JackAero",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Enemy Radar",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Firewalker",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Constitution",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Assimilate",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Chaos Sphere",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Narrow Minded",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Universal Fallout",
+   "Arcane Hot Shot"
+  ],
+  "helminth": [],
+  "theme": "Assimilate ile hareketli savunma",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "Gk3-xOsn4JI",
+  "time": 296,
+  "item": "Octavia Prime",
+  "author": "NobuWasTaken",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Cunning Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Concentration",
+   "Arcane Crepuscular"
+  ],
+  "helminth": [],
+  "theme": "Geniş menzilli alan kontrolü",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "ve6cb3xRQKU",
+  "time": 110,
+  "item": "Revenant Prime",
+  "author": "Deuce the Gamer",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Growing Power",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Power Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Vitality",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Message",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Secrets",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Narrow Minded",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Mesmer Shield",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Molt Efficiency",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "theme": "Mesmer Shield ile takım koruması",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "nkHlaBCf9Dk",
+  "time": 543,
+  "item": "Sevagoth Prime",
+  "author": "Psiion_",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Brief Respite",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Cunning Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Catalyzing Shields",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Shadow Haze",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Dark Propagation",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Molt Augmented",
+   "Arcane Energize"
+  ],
+  "helminth": [],
+  "theme": "Shadow Haze ve Dark Propagation",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "63OzKmg_IlQ",
+  "time": 200,
+  "item": "Sirius & Orion",
+  "author": "SleepyEhn",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Cunning Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Archon Vitality",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Crepuscular",
+   "Arcane Steadfast"
+  ],
+  "helminth": [],
+  "theme": "Sirius için yüksek yetenek gücü",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "9ds_WMigspQ",
+  "time": 386,
+  "item": "Styanax Prime",
+  "author": "GuapFrame",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Growing Power",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Power Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Secrets",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Intrepid Stand",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Truculence",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "theme": "Intrepid Stand ile takım desteği",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "_BubUiDMMIo",
+  "time": 1229,
+  "item": "Temple",
+  "author": "Ransackt",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Archon Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Precision Intensify",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Vitality",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Hot Shot",
+   "Arcane Impetus"
+  ],
+  "helminth": [],
+  "theme": "Lizzie için yetenek gücü",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "_A9FPJRs8zA",
+  "time": 1335,
+  "item": "Titania Prime",
+  "author": "CPS97",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Growing Power",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Preparation",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Razorwing Blitz",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Narrow Minded",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Streamline",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Umbral Vitality",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Precision",
+   "Arcane Pistoleer"
+  ],
+  "helminth": [],
+  "theme": "Razorwing Blitz ile hızlı uçuş",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "SNyYyvo2hjA",
+  "time": 308,
+  "item": "Valkyr Prime",
+  "author": "Weazel",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Steel Charge",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Power Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Energy Conversion",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Prolonged Paralysis",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Eternal War",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Battery",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "theme": "Eternal War ile yakın dövüş",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "k4N0bS2SD40",
+  "time": 15,
+  "item": "Voruna Prime",
+  "author": "Pandaahh Warframe Chronicles",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Brief Respite",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Cunning Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Prey Of Dynar",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Archon Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Impetus",
+   "Arcane Fury"
+  ],
+  "helminth": [],
+  "theme": "Prey of Dynar ve geniş menzil",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "92aMvQripXA",
+  "time": 200,
+  "item": "Caliban Prime",
+  "author": "Link Does Something",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Summoner's Wrath",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Catalyzing Shields",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 8,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 9,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 9,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Razor Mortar",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Camisado",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "theme": "Çağrılan birimler ve Razor Mortar",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "RPaqO4iMpT4",
+  "time": 261,
+  "item": "Chroma Prime",
+  "author": "NobuWasTaken",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Hunter Adrenaline",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Vitality",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Narrow Minded",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Guardian Armor",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Persistence",
+   "Arcane Blessing"
+  ],
+  "helminth": [],
+  "theme": "Guardian Armor ile takım savunması",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "rUIkFhKeE44",
+  "time": 91,
+  "item": "Mirage Prime",
+  "author": "KeesieOilcorner",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Ready Steel",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Narrow Minded",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Total Eclipse",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Secrets",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Aegis",
+   "Arcane Concentration"
+  ],
+  "helminth": [],
+  "theme": "Total Eclipse ile hasar desteği",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "RoToAlTZgns",
+  "time": 694,
+  "item": "Limbo Prime",
+  "author": "OldManWarframe",
+  "patch": "44.0",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Cunning Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Message",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Redirection",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Aegis",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "theme": "Geniş menzilli alan kontrolü",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "eoMVAWL7OF0",
+  "time": 630,
+  "item": "Khora Prime",
+  "author": "Arnez",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Summoner's Wrath",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Shock Trooper",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Archon Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Precision Intensify",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 4,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Accumulating Whipclaw",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Impetus",
+   "Arcane Universal Fallout"
+  ],
+  "helminth": [],
+  "theme": "Shock Trooper ile elektrik destekli Whipclaw",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "abBVds_Q6AE",
+  "time": 1930,
+  "item": "Nezha Prime",
+  "author": "Celesterian Games",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Brief Respite",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Synth Reflex",
+    "rank": 3,
+    "type": "exilus"
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Catalyzing Shields",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Divine Retribution",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Acceleration",
+   "Arcane Hot Shot"
+  ],
+  "helminth": [],
+  "theme": "Divine Retribution ile toplu hasar",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "F214fgCCoHs",
+  "time": 578,
+  "item": "Trinity Prime",
+  "author": "SharkBaitWuHaHa",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Worthy Comradery",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Health Conversion",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Umbral Fiber",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Vampire Leech",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Champion's Blessing",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Abating Link",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Concentration",
+   "Arcane Battery"
+  ],
+  "helminth": [],
+  "theme": "Blessing ve Link ile takım desteği",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "8sWU3mJ7YiM",
+  "time": 21,
+  "item": "Yareli Prime",
+  "author": "Maputofu",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Brief Respite",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Secrets",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Catalyzing Shields",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Loyal Merulina",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Aegis",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "theme": "Loyal Merulina ile yaya oynanış",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "vcUcJNbKiR8",
+  "time": 182,
+  "item": "Zephyr Prime",
+  "author": "Kaeysi",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Growing Power",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Funnel Clouds",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Concentration",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "theme": "Funnel Clouds ile tornadoları çoğaltma",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "h2OexGKrvko",
+  "time": 390,
+  "item": "Excalibur Prime",
+  "author": "Agall",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Stand United",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Vitality",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Fiber",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Chromatic Blade",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Archon Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Hunter Adrenaline",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Furious Javelin",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Persistence",
+   "Arcane Nullifier"
+  ],
+  "helminth": [],
+  "theme": "Helminth gerektirmeyen Chromatic Blade",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "DXNHI6lplqA",
+  "time": 821,
+  "item": "Wukong Prime",
+  "author": "Uncle Cat",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Ready Steel",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Nira's Anguish",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Vitality",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Fiber",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Narrow Minded",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Nira's Hatred",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Energize",
+   "Arcane Fury"
+  ],
+  "helminth": [],
+  "theme": "Yere çarpma saldırıları için yakın dövüş",
+  "reviewed": true,
+  "evidence": "visual"
+ },
+ {
+  "id": "UErvB1PLs04",
+  "time": 2946,
+  "item": "Xaku Prime",
+  "author": "Draklorn",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Molt Augmented",
+   "Arcane Concentration"
+  ],
+  "helminth": [],
+  "theme": "Geniş menzilli alan kontrolü",
+  "reviewed": true,
+  "evidence": "visual"
  }
 ]
