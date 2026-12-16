@@ -55,7 +55,7 @@ Vesqa açılışta bu deponun en son yayınını denetler. Daha yeni bir sürüm
 
 **Daha önce elden EXE aldıysan** gizli simgelerde Vesqa’ya sağ tıkla, **Güncellemeleri denetle** seçeneğine bas. Depo adresi sorulursa `https://github.com/DC-DN/Cephalon-Vesqa` yaz. Bu seçenek yoksa eski Vesqa’yı kapat ve yukarıdaki indirme bağlantısından yeni EXE’yi al.
 
-Build taraması uygulama güncellemelerinden bağımsızdır. Arka planda altı saatte bir çalışır, internet ve işlemci kullanabilir.
+**İçerik üreticilerinin dizilimleri** uygulamaya hazır bir katalog olarak eklenir ve yeni sürümlerle güncellenir. 4.11.1 ve sonrasında Vesqa bilgisayarında YouTube taraması yapmaz, otomatik video açmaz veya indirmez. İstersen kaynak bağlantısını kopyalayıp videoyu kendin açabilirsin.
 
 ## Sorun giderme
 
@@ -66,7 +66,7 @@ Build taraması uygulama güncellemelerinden bağımsızdır. Arka planda altı 
 
 ## Veri kullanımı ve kaynaklar
 
-Vesqa relik adlarını ve ödülleri Windows OCR ile ekrandan okur. Oyun dosyalarını değiştirmez. Ayarları, WebView2 profilini ve önbelleği Windows kullanıcı hesabında saklar. İlanlar için warframe.market, dizilimler için Overframe, Mastery Foundry ve YouTube, rehberler için [Warframe Wiki](https://wiki.warframe.com/) ve çeviri hizmetleriyle bağlantı kurar. Serbest arama ve çeviride sorgu metni dış hizmetlere gönderilebilir.
+Vesqa relik adlarını ve ödülleri Windows OCR ile ekrandan okur. Oyun dosyalarını değiştirmez. Ayarları, WebView2 profilini ve önbelleği Windows kullanıcı hesabında saklar. İlanlar için warframe.market, seçtiğin ekipmanın dizilimleri için Overframe ve Mastery Foundry, rehberler için [Warframe Wiki](https://wiki.warframe.com/) ve çeviri hizmetleriyle bağlantı kurar. Serbest arama ve çeviride sorgu metni dış hizmetlere gönderilebilir.
 
 Fiyatlar ilanlara dayanır ve değişebilir. OCR ve otomatik Türkçe açıklamalar hata içerebilir. Takas öncesinde eşya adını ve fiyatı doğrula.
 
