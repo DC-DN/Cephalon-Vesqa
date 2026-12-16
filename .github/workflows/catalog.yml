@@ -1,12 +1,21 @@
-name: Vesqa build kataloğu
+name: Vesqa hibrit katalog
 on:
+  schedule:
+    - cron: '17 */6 * * *'
   workflow_dispatch:
     inputs:
       batch:
-        description: 'Base64 JSON · doğrulanmış dizilimler'
+        description: 'Base64 JSON'
         default: 'W10='
-        required: true
         type: string
+      receipts:
+        description: 'Video sonuçları'
+        default: '[]'
+        type: string
+      refresh:
+        description: 'Kaynakları tara'
+        default: false
+        type: boolean
 permissions:
   contents: write
 concurrency:
@@ -14,22 +23,40 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: github.ref == 'refs/heads/main' && github.actor == github.repository_owner
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.actor == github.repository_owner)
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 24
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Dizilimleri doğrula ve birleştir
+          persist-credentials: false
+      - name: Video sonuçlarını doğrula
         env:
-          BATCH: ${{ inputs.batch }}
+          BATCH: ${{ inputs.batch || 'W10=' }}
+          RECEIPTS: ${{ inputs.receipts || '[]' }}
         run: node collector/merge.cjs
-      - name: Yalnızca değişen kataloğu yayımla
+      - name: Video sırasını oluştur
+        id: queue
+        if: github.event_name == 'schedule' || inputs.refresh
+        continue-on-error: true
+        run: node collector/discover.cjs
+      - name: Web kataloglarını tara
+        id: web
+        if: github.event_name == 'schedule' || inputs.refresh
+        continue-on-error: true
         run: |
-          if git diff --quiet -- catalog/builds.json; then exit 0; fi
+          npm install --prefix "$RUNNER_TEMP/web" --no-audit --no-fund --ignore-scripts playwright-core@1.51.1 || echo "::warning::Chrome adapter unavailable"
+          NODE_PATH="$RUNNER_TEMP/web/node_modules" node collector/web.cjs
+      - name: Değişen verileri yayımla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- catalog
+          if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- catalog/builds.json
-          git commit -m "Doğrulanmış yeni Vesqa dizilimlerini ekle"
-          git push origin HEAD:main
+          git commit -m "Vesqa kataloglarını ve video sırasını güncelle"
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:main
+      - if: steps.web.outcome == 'failure' || steps.queue.outcome == 'failure'
+        run: exit 1

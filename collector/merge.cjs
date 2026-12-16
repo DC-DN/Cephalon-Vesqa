@@ -27,3 +27,14 @@ assert(Buffer.byteLength(out)<2900000&&current.length<=2500)
 console.log('Catalog size',current.length)
 if(current.length!==JSON.parse(fs.readFileSync(file,'utf8')).length)fs.writeFileSync(file,out)
 
+const queue=JSON.parse(fs.readFileSync('catalog/queue.json','utf8'))
+const receipts=JSON.parse(process.env.RECEIPTS||'[]')
+assert(Array.isArray(receipts)&&receipts.length<=3)
+for(const {id,ok} of receipts){
+ const j=queue.jobs.find(x=>x.v.id===id)
+ if(!j)continue
+ assert(typeof ok==='boolean')
+ if(ok){queue.seen.push(id);queue.jobs=queue.jobs.filter(x=>x!==j)}
+ else{j.attempts=(j.attempts||0)+1;queue.jobs=queue.jobs.filter(x=>x!==j).concat(j)}
+}
+if(receipts.length)fs.writeFileSync('catalog/queue.json',JSON.stringify(queue,null,1)+'\n')

@@ -1,0 +1,655 @@
+{
+ "patches": [
+  {
+   "patch": "45.0",
+   "date": "2026-12-09"
+  },
+  {
+   "patch": "44.1",
+   "date": "2026-10-07"
+  },
+  {
+   "patch": "44.0",
+   "date": "2026-09-23"
+  }
+ ],
+ "jobs": [
+  {
+   "v": {
+    "id": "gRLyzE9qT9A",
+    "date": "2026-12-13",
+    "title": "warframe | buildcrafting brysko & many others",
+    "author": "kyaii",
+    "seconds": 5465,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    3,
+    458,
+    913,
+    1368,
+    1823,
+    2278,
+    2733,
+    3188,
+    3643,
+    4098,
+    4553,
+    5008
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "7L_8R-IX9WU",
+    "date": "2026-12-11",
+    "title": "warframe | buildcrafting kullervo, gauss, + more",
+    "author": "kyaii",
+    "seconds": 13624,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    3,
+    1138,
+    2273,
+    3408,
+    4543,
+    5678,
+    6813,
+    7948,
+    9083,
+    10218,
+    11353,
+    12488
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "jkPZuEFSICI",
+    "date": "2026-12-16",
+    "title": "warframe live | buildcrafting for the next week",
+    "author": "kyaii",
+    "seconds": 5600,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    3,
+    469,
+    935,
+    1401,
+    1867,
+    2333,
+    2799,
+    3265,
+    3731,
+    4197,
+    4663,
+    5129
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "XS_HZUes7Nw",
+    "date": "2026-12-10",
+    "author": "Brozime",
+    "channel": "@Brozime",
+    "title": "0 Forma Brysko is Ready to Rival Uriel?! | Warframe Build & Review",
+    "seconds": 2833,
+    "chapters": [
+     [
+      0,
+      "00:00 Intro and Archon Shards"
+     ],
+     [
+      40,
+      "00:40 No Forma Build & Kit Explained"
+     ],
+     [
+      490,
+      "08:10 Laika & Corecracker 0 Forma and Full Builds"
+     ],
+     [
+      1120,
+      "18:40 Upgraded Brysko Builds"
+     ],
+     [
+      1778,
+      "29:38 Weapon & Companion Builds"
+     ],
+     [
+      2063,
+      "34:23 Tav Survival Test"
+     ]
+    ],
+    "views": 76030
+   },
+   "times": [
+    42,
+    48,
+    54,
+    61,
+    72,
+    85,
+    492,
+    498,
+    504,
+    511,
+    522,
+    535
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "6dphFaMjpA4",
+    "date": "2026-11-04",
+    "author": "Brozime",
+    "channel": "@Brozime",
+    "title": "Unlimited HEAT Gauss Prime | Warframe Build Refresh",
+    "seconds": 1907,
+    "chapters": [
+     [
+      0,
+      "00:00 Intro and Archon Shards"
+     ],
+     [
+      121,
+      "02:01 No Forma Build & Kit Explained"
+     ],
+     [
+      472,
+      "07:52 Upgraded Builds"
+     ],
+     [
+      979,
+      "16:19 Weapon & Companion Builds"
+     ],
+     [
+      1180,
+      "19:40 Tav Survival Test"
+     ]
+    ],
+    "views": 64663
+   },
+   "times": [
+    123,
+    129,
+    135,
+    142,
+    153,
+    166,
+    474,
+    480,
+    486,
+    493,
+    504,
+    517
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "VcVqP2OEZcI",
+    "date": "2026-10-23",
+    "author": "Brozime",
+    "channel": "@Brozime",
+    "title": "Nova Prime Breaks Bad the Weird Way | Warframe Recursive Build",
+    "seconds": 1126,
+    "chapters": [
+     [
+      0,
+      "00:00 Intro"
+     ],
+     [
+      20,
+      "00:20 Builds"
+     ],
+     [
+      347,
+      "05:47 Event Run"
+     ]
+    ],
+    "views": 87422
+   },
+   "times": [
+    24,
+    31,
+    39
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "xF552IVSotw",
+    "date": "2026-10-08",
+    "author": "Brozime",
+    "channel": "@Brozime",
+    "title": "Warframe Creator Run of the New Icebind Update - Here's What I Think",
+    "seconds": 8639,
+    "chapters": [
+     [
+      0,
+      "00:00 First Impressions & Builds"
+     ],
+     [
+      1204,
+      "20:04 Starting Icebind and Intros!"
+     ],
+     [
+      2190,
+      "36:30 Creator First Icebind Mission 1"
+     ],
+     [
+      3512,
+      "58:32 Creator First Icebind Mission 2"
+     ],
+     [
+      4844,
+      "01:20:44 Creator First Icebind Mission 3"
+     ]
+    ],
+    "views": 32154
+   },
+   "times": [
+    4,
+    11,
+    19
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "_OQpA9r2j9k",
+    "date": "2026-10-06",
+    "author": "Brozime",
+    "channel": "@Brozime",
+    "title": "Grendel Prime's Apocalypse Augment | Warframe Build Guide",
+    "seconds": 1821,
+    "chapters": [
+     [
+      0,
+      "00:00 Intro and Archon Shards"
+     ],
+     [
+      135,
+      "02:15 No Forma Build & Kit Explained"
+     ],
+     [
+      649,
+      "10:49 Upgraded Builds"
+     ],
+     [
+      1038,
+      "17:18 Weapon & Companion Builds"
+     ],
+     [
+      1355,
+      "22:35 Tav Survival Test"
+     ]
+    ],
+    "views": 60306
+   },
+   "times": [
+    137,
+    143,
+    149,
+    156,
+    167,
+    180,
+    651,
+    657,
+    663,
+    670,
+    681,
+    694
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "krPBoOx0XMM",
+    "date": "2026-10-02",
+    "author": "Brozime",
+    "channel": "@Brozime",
+    "title": "The New Best Oraxia Build? | Warframe Build Refresh",
+    "seconds": 2055,
+    "chapters": [
+     [
+      0,
+      "00:00 Intro and Archon Shards"
+     ],
+     [
+      111,
+      "01:51 0 Forma Build & Kit Explained"
+     ],
+     [
+      587,
+      "09:47 Upgraded Builds"
+     ],
+     [
+      1171,
+      "19:31 Weapon & Companion Builds"
+     ],
+     [
+      1298,
+      "21:38 Tav Survival Test"
+     ]
+    ],
+    "views": 77204
+   },
+   "times": [
+    113,
+    119,
+    125,
+    132,
+    143,
+    156,
+    589,
+    595,
+    601,
+    608,
+    619,
+    632
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "9-4gdmgoM7U",
+    "date": "2026-10-16",
+    "author": "Brozime",
+    "channel": "@Brozime",
+    "title": "Getting the Most Out of Operation Taubound | Warframe Guide",
+    "seconds": 1394,
+    "chapters": [
+     [
+      0,
+      "00:00 Intro"
+     ],
+     [
+      22,
+      "00:22 Worthwhile Rewards"
+     ],
+     [
+      290,
+      "04:50 Mission Breakdown"
+     ],
+     [
+      563,
+      "09:23 Solo Strategy"
+     ],
+     [
+      650,
+      "10:50 Lazy Strategy"
+     ],
+     [
+      837,
+      "13:57 Optimal Strategy"
+     ]
+    ],
+    "views": 62866
+   },
+   "times": [
+    3,
+    142,
+    281,
+    420,
+    559,
+    698,
+    837,
+    976,
+    1115,
+    1254
+   ],
+   "priority": 0
+  },
+  {
+   "v": {
+    "id": "nmQDPMR5G6o",
+    "date": "2026-10-01",
+    "author": "Brozime",
+    "channel": "@Brozime",
+    "title": "Uriel Augmented for a New Playstyle | Warframe Build Guide",
+    "seconds": 2164,
+    "chapters": [],
+    "views": 61883
+   },
+   "times": [
+    3,
+    219,
+    435,
+    651,
+    867,
+    1083,
+    1299,
+    1515,
+    1731,
+    1947
+   ],
+   "priority": 0
+  },
+  {
+   "v": {
+    "id": "x168JdDW58E",
+    "date": "2026-09-30",
+    "author": "Brozime",
+    "channel": "@Brozime",
+    "title": "The Narin Buff | Warframe Hotfix",
+    "seconds": 22,
+    "chapters": [],
+    "views": 67671
+   },
+   "times": [
+    3,
+    9,
+    15
+   ],
+   "priority": 0
+  },
+  {
+   "v": {
+    "id": "UU3l3Rq4Xyc",
+    "date": "2026-09-25",
+    "author": "Brozime",
+    "channel": "@Brozime",
+    "title": "Banshee Rework: Two Builds, One That Breaks Things | Warframe",
+    "seconds": 1657,
+    "chapters": [],
+    "views": 79527
+   },
+   "times": [
+    3,
+    168,
+    333,
+    498,
+    663,
+    828,
+    993,
+    1158,
+    1323,
+    1488,
+    1653
+   ],
+   "priority": 0
+  },
+  {
+   "v": {
+    "id": "AsEwOt42vag",
+    "date": "2026-09-24",
+    "author": "Brozime",
+    "channel": "@Brozime",
+    "title": "Is Narin Worth It? Full Build Guide & Warframe Review",
+    "seconds": 1699,
+    "chapters": [],
+    "views": 95411
+   },
+   "times": [
+    3,
+    172,
+    341,
+    510,
+    679,
+    848,
+    1017,
+    1186,
+    1355,
+    1524,
+    1693
+   ],
+   "priority": 0
+  }
+ ],
+ "seen": [
+  "0Eh3AOo8I5w",
+  "0qdoWpguR20",
+  "0wCtdPWVNWY",
+  "0wXF3qeq-Jw",
+  "0y8vp942G1Y",
+  "12IOBmqd3H0",
+  "1KDKyZtXSzs",
+  "1rCG4ZK56kE",
+  "1rS7FOAsXeI",
+  "27105pDhW5w",
+  "2O_UgaUyRu4",
+  "313SEgoIznE",
+  "4ESQpRTHuFY",
+  "4tFxVKe5uJY",
+  "50NGo_h0paU",
+  "51AHRUWS8U4",
+  "5DTEXRd5Ybo",
+  "5EBjTUEoieY",
+  "5F3SRCAI0hI",
+  "5Ql-3xog6dg",
+  "5t76ZhyZSpQ",
+  "5yBqBNXwjC4",
+  "7Num-Lv2b7Y",
+  "7OvgQ1fHXLs",
+  "8pfRBK1gACE",
+  "8rW0VLWxMrA",
+  "9DZsZSbcru8",
+  "9EjBluAX7pw",
+  "9k14sLsAwnY",
+  "9MCyOxBZUUk",
+  "a40873p1iKk",
+  "AcDJgm4otuI",
+  "ATkKSTHpvK8",
+  "B7qOo4OopMo",
+  "bNAHkB9QRv4",
+  "BUd6M0cqS18",
+  "BwXgpBPda2c",
+  "c9iOg4WUaTA",
+  "cWuy0AdsaJ4",
+  "CX2W5aYw4DQ",
+  "cYKI7Bv6BjQ",
+  "d8QBA4AvOqU",
+  "dGd1_SOwTzs",
+  "dM6-4SUAWHk",
+  "dmIqbvbf94o",
+  "dsKlfMLAn-g",
+  "e70dMOI6yVw",
+  "E7tOib2tIPg",
+  "eFuDjct6y7M",
+  "Eu8pSBBWvL0",
+  "f83tZHVA-3Y",
+  "fcOhkMAxQc8",
+  "G8rchhlPKts",
+  "GBu5_WYOZHc",
+  "gJZn-IqaoVk",
+  "gqM9FVJCmZQ",
+  "gW8H4aS9bVE",
+  "hou9-DkmpA0",
+  "Hsiw6s_BrbQ",
+  "I2H2GcShzi4",
+  "I8az_L4YP6U",
+  "Im9T7k_Ds_Y",
+  "imylIoF5GBc",
+  "io-g-MgtktU",
+  "iPL08_jDp1E",
+  "IunHbS1jGPY",
+  "Jj5TsgA_X3w",
+  "jOoKMp74qBQ",
+  "jsNq66ywuSk",
+  "ke5OsyCCpBg",
+  "KjsRtpFbHN4",
+  "KymEjZkfEzA",
+  "l8p7gYtpDvE",
+  "lKYf-_KICxM",
+  "mja0R8Ng1CA",
+  "n66KW6ur5lo",
+  "NeRO0bJRnmg",
+  "oEVyTYi0A-Q",
+  "oh5dNZqHuRk",
+  "OpFzrW500vQ",
+  "Oqy3r4kiywM",
+  "p3iDYvx1unY",
+  "PBVutRzGQv4",
+  "pW8U-cGIPCk",
+  "Pxr2GRV3Ec4",
+  "q27_vQcRTz8",
+  "qbyre8H2AkQ",
+  "QjDhfzL4PGE",
+  "Qlsr4zIIf2I",
+  "R2a_aMCL2Pc",
+  "rmO9tB5FqKY",
+  "sdLmTAi4oAY",
+  "SFJMULcVICk",
+  "skR7bqsaVe4",
+  "svOIc9z_ags",
+  "szDx1bEorVM",
+  "T64_RuwuLy8",
+  "TJEu7eOXRCg",
+  "TZucGfKizPs",
+  "U-dp7c4zNCE",
+  "uejAQkVOA94",
+  "uevAioTcSLg",
+  "UM4fSVd1gu0",
+  "UoQebctdgy8",
+  "uq9o2-wRuoA",
+  "u_O3ObkmXvs",
+  "v2-8JchMydU",
+  "V5T0_b9FKPc",
+  "Vaf6sZ9kEIk",
+  "VBZ-Vk5Cxk0",
+  "vYIIL9VY8ac",
+  "WdvrgRxO-7o",
+  "Wy-KuEggeug",
+  "X2ENUGaXrfA",
+  "x8G273LPZ9g",
+  "XezIb-2jk5g",
+  "XGDkDNZ7yKo",
+  "XlrPPKrYiC4",
+  "xn-oXjmsAq4",
+  "XYHS6DIkdHc",
+  "XzN9nxkqln0",
+  "Y-IhUXFJHE8",
+  "Ye2m6o6STzM",
+  "YPYEupSJPBQ",
+  "yy1WMc2E4UA",
+  "z-uST_aXRTM",
+  "z5k0MCtOcVE",
+  "zOzJPNfPPwc",
+  "ZQys5vnksgw",
+  "zU7z5wwOEpk",
+  "zWJ44DO8ZIM",
+  "_KrGYFfpbfs",
+  "AIfBQsFovR0",
+  "1rgdneZcIJQ",
+  "DM6WDPbU1SU",
+  "4nRCyo1UDqE",
+  "L2UcUv0cIPA",
+  "Db-vCGFlMA8",
+  "bHczjobuJBc",
+  "YOxC8LeykTE",
+  "HtDxnFwvVoQ",
+  "pR70tGOFgPs",
+  "XlfOIIs9A8Q",
+  "G3SgVd6_jMM",
+  "ThtXRzC_vzo",
+  "hbiXoxfW6_g"
+ ]
+}
