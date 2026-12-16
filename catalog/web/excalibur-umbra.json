@@ -1,0 +1,230 @@
+{
+ "item": "Excalibur Umbra",
+ "mf": [
+  {
+   "id": "cmvx4x7i1000008l2ys6u5xgw",
+   "equipmentName": "Excalibur Umbra",
+   "gameVersion": "44",
+   "authorName": "Ynssr",
+   "creatorAttribution": {
+    "creatorName": "iFlynn",
+    "sourceUrl": ""
+   },
+   "youtubeUrl": "https://www.youtube.com/watch?v=XYHS6DIkdHc",
+   "title": "Excalibur Umbra — Arcane Persistence & Exalted Blade | iFlynn",
+   "configuration": {
+    "loadoutLinks": [
+     {
+      "equipment": {
+       "localizedName": "Exalted Umbra Blade"
+      },
+      "slot": "ability-weapon-1",
+      "linkedBuildId": "cmvxsbnno000008jpswzkg1mq"
+     }
+    ],
+    "editorOptions": {
+     "arcanes": {
+      "A": [
+       {
+        "localizedName": "Arcane Persistence",
+        "rank": 5
+       },
+       {
+        "localizedName": "Arcane Blessing",
+        "rank": 5
+       }
+      ]
+     },
+     "helminthAbilities": {
+      "A": [
+       null,
+       {
+        "englishName": "Roar"
+       }
+      ]
+     },
+     "archonShards": []
+    },
+    "variants": [
+     {
+      "slots": [
+       {
+        "mod": {
+         "localizedName": "Corrosive Projection"
+        },
+        "rank": 5,
+        "slotType": "aura"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Sure Footed"
+        },
+        "rank": 10,
+        "slotType": "exilus"
+       },
+       {
+        "mod": {
+         "localizedName": "Furious Javelin"
+        },
+        "rank": 3,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Umbral Fiber"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Umbral Intensify"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Umbral Vitality"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Archon Continuity"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Warrior's Rest"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Rolling Guard"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Chromatic Blade"
+        },
+        "rank": 3,
+        "slotType": "mod"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "cmvxsbnno000008jpswzkg1mq",
+   "equipmentName": "Exalted Umbra Blade",
+   "gameVersion": "44",
+   "authorName": "Ynssr",
+   "creatorAttribution": {
+    "creatorName": "iFlynn",
+    "sourceUrl": ""
+   },
+   "youtubeUrl": "https://www.youtube.com/watch?v=XYHS6DIkdHc",
+   "title": "Exalted Umbra Blade General Use",
+   "configuration": {
+    "loadoutLinks": [],
+    "editorOptions": {
+     "arcanes": {
+      "A": [
+       {
+        "localizedName": "Melee Influence",
+        "rank": 5
+       }
+      ]
+     },
+     "helminthAbilities": {
+      "A": []
+     },
+     "archonShards": []
+    },
+    "variants": [
+     {
+      "slots": [
+       {
+        "mod": {
+         "localizedName": "Discipline's Merit"
+        },
+        "rank": 3,
+        "slotType": "exilus"
+       },
+       {
+        "mod": {
+         "localizedName": "Weeping Wounds"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Life Strike"
+        },
+        "rank": 3,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Blood Rush"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Smite Grineer"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Shocking Touch"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Berserker Fury"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Condition Overload"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Galvanized Steel"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "versions": [
+  "45.0",
+  "44.1",
+  "44.0"
+ ]
+}

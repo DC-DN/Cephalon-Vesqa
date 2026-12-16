@@ -1,0 +1,108 @@
+{
+ "item": "Cedo Prime",
+ "mf": [
+  {
+   "id": "cmvytv4td000008lf1jkqwujd",
+   "equipmentName": "Cedo Prime",
+   "gameVersion": "44",
+   "authorName": "Ynssr",
+   "creatorAttribution": {
+    "creatorName": "Psiion_",
+    "sourceUrl": ""
+   },
+   "youtubeUrl": "https://www.youtube.com/watch?v=9n1DIQl0tz8",
+   "title": "Cedo Prime General use build",
+   "configuration": {
+    "loadoutLinks": [],
+    "editorOptions": {
+     "arcanes": {
+      "A": [
+       {
+        "localizedName": "Primary Deadhead",
+        "rank": 5
+       }
+      ]
+     },
+     "helminthAbilities": {
+      "A": []
+     },
+     "archonShards": []
+    },
+    "variants": [
+     {
+      "slots": [
+       {
+        "mod": {
+         "localizedName": "Vigilante Supplies"
+        },
+        "rank": 5,
+        "slotType": "exilus"
+       },
+       {
+        "mod": {
+         "localizedName": "Critical Deceleration"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Galvanized Hell"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Galvanized Savvy"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Toxic Barrage"
+        },
+        "rank": 3,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Charged Shell"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Magnetic Strafe"
+        },
+        "rank": 3,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Cedo Prime Riven Mod"
+        },
+        "rank": 0,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Ravage"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "versions": [
+  "45.0",
+  "44.1",
+  "44.0"
+ ]
+}

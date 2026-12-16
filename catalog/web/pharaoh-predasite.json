@@ -1,0 +1,103 @@
+{
+ "item": "Pharaoh Predasite",
+ "mf": [
+  {
+   "id": "cmwbur682000007kxinw806av",
+   "equipmentName": "Pharaoh Predasite",
+   "gameVersion": "44",
+   "authorName": "Ynssr",
+   "creatorAttribution": {
+    "creatorName": "MHBlacky",
+    "sourceUrl": ""
+   },
+   "youtubeUrl": "https://www.youtube.com/watch?v=0wXF3qeq-Jw",
+   "title": "Pharaoh Predasite General use build",
+   "configuration": {
+    "loadoutLinks": [],
+    "editorOptions": {
+     "arcanes": {
+      "A": []
+     },
+     "helminthAbilities": {
+      "A": []
+     },
+     "archonShards": []
+    },
+    "variants": [
+     {
+      "slots": [
+       {
+        "mod": {
+         "localizedName": "Fetch"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Tenacious Bond"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Enhanced Vitality"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Hunter Recovery"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Contagious Bond"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Tandem Bond"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Hunter Command"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Vicious Bond"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Metal Fiber"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "versions": [
+  "45.0",
+  "44.1",
+  "44.0"
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "item": "Diriga",
+ "mf": [
+  {
+   "id": "cmwb2humq000008l2fv48ccsz",
+   "equipmentName": "Diriga",
+   "gameVersion": "44",
+   "authorName": "Ynssr",
+   "creatorAttribution": null,
+   "youtubeUrl": "https://www.youtube.com/watch?v=c9iOg4WUaTA",
+   "title": "Narin - Diriga Build",
+   "configuration": {
+    "loadoutLinks": [],
+    "editorOptions": {
+     "arcanes": {
+      "A": []
+     },
+     "helminthAbilities": {
+      "A": []
+     },
+     "archonShards": []
+    },
+    "variants": [
+     {
+      "slots": [
+       {
+        "mod": {
+         "localizedName": "Arc Coil"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Regen"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Guardian"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Vacuum"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Synth Deconstruct"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Enhanced Vitality"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Momentous Bond"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Manifold Bond"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Mystic Bond"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Tenacious Bond"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "versions": [
+  "45.0",
+  "44.1",
+  "44.0"
+ ]
+}

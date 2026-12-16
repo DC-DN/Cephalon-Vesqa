@@ -1,0 +1,108 @@
+{
+ "item": "Daikyu Prime",
+ "mf": [
+  {
+   "id": "cmvxqdzpt000008jnbdq3h3kf",
+   "equipmentName": "Daikyu Prime",
+   "gameVersion": "44",
+   "authorName": "Ynssr",
+   "creatorAttribution": {
+    "creatorName": "iFlynn",
+    "sourceUrl": ""
+   },
+   "youtubeUrl": "https://www.youtube.com/watch?v=XYHS6DIkdHc",
+   "title": "Daikyu Prime General Use",
+   "configuration": {
+    "loadoutLinks": [],
+    "editorOptions": {
+     "arcanes": {
+      "A": [
+       {
+        "localizedName": "Longbow Sharpshot",
+        "rank": 5
+       }
+      ]
+     },
+     "helminthAbilities": {
+      "A": []
+     },
+     "archonShards": []
+    },
+    "variants": [
+     {
+      "slots": [
+       {
+        "mod": {
+         "localizedName": "Terminal Velocity"
+        },
+        "rank": 3,
+        "slotType": "exilus"
+       },
+       {
+        "mod": {
+         "localizedName": "Amalgam Daikyu Target Acquired"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Vital Sense"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Galvanized Aptitude"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Stormbringer"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Primary Acuity"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Hammer Shot"
+        },
+        "rank": 3,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Vile Acceleration"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Rifle Elementalist"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "versions": [
+  "45.0",
+  "44.1",
+  "44.0"
+ ]
+}

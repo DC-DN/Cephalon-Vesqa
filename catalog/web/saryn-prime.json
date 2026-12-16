@@ -1,0 +1,284 @@
+{
+ "item": "Saryn Prime",
+ "mf": [
+  {
+   "id": "cmwb378lu000008jycwxzbx2n",
+   "equipmentName": "Saryn Prime",
+   "gameVersion": "44",
+   "authorName": "Ynssr",
+   "creatorAttribution": null,
+   "youtubeUrl": "https://www.youtube.com/watch?v=p3iDYvx1unY",
+   "title": "Saryn Prime Omamori Shield Gate | WarframeFlo",
+   "configuration": {
+    "loadoutLinks": [],
+    "editorOptions": {
+     "arcanes": {
+      "A": [
+       {
+        "localizedName": "Arcane Circumvent",
+        "rank": 5
+       },
+       {
+        "localizedName": "Arcane Sculptor",
+        "rank": 5
+       }
+      ]
+     },
+     "helminthAbilities": {
+      "A": [
+       null,
+       null,
+       null,
+       {
+        "englishName": "Omamori"
+       }
+      ]
+     },
+     "archonShards": [
+      {
+       "shardId": "amber",
+       "effectId": "cast-speed",
+       "tauforged": true
+      },
+      {
+       "shardId": "violet",
+       "effectId": "orb-conversion",
+       "tauforged": true
+      },
+      {
+       "shardId": "crimson",
+       "effectId": "duration",
+       "tauforged": true
+      },
+      {
+       "shardId": "emerald",
+       "effectId": "corrosive-cap",
+       "tauforged": false
+      },
+      {
+       "shardId": "emerald",
+       "effectId": "corrosive-cap",
+       "tauforged": false
+      }
+     ]
+    },
+    "variants": [
+     {
+      "slots": [
+       {
+        "mod": {
+         "localizedName": "Brief Respite"
+        },
+        "rank": 5,
+        "slotType": "aura"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Sure Footed"
+        },
+        "rank": 10,
+        "slotType": "exilus"
+       },
+       {
+        "mod": {
+         "localizedName": "Umbral Intensify"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Venom Dose"
+        },
+        "rank": 3,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Catalyzing Shields"
+        },
+        "rank": 3,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Transient Fortitude"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Adaptation"
+        },
+        "rank": 8,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Continuity"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Blind Rage"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Augur Secrets"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "cmvyg37yn000008kz3ow9l1ox",
+   "equipmentName": "Saryn Prime",
+   "gameVersion": "44",
+   "authorName": "Ynssr",
+   "creatorAttribution": {
+    "creatorName": "Psiion_",
+    "sourceUrl": ""
+   },
+   "youtubeUrl": "https://www.youtube.com/watch?v=9n1DIQl0tz8",
+   "title": "Saryn Prime Level Cap Weapons Buffer | Psiion_",
+   "configuration": {
+    "loadoutLinks": [],
+    "editorOptions": {
+     "arcanes": {
+      "A": [
+       {
+        "localizedName": "Molt Augmented",
+        "rank": 5
+       },
+       {
+        "localizedName": "Arcane Aegis",
+        "rank": 5
+       }
+      ]
+     },
+     "helminthAbilities": {
+      "A": []
+     },
+     "archonShards": [
+      {
+       "shardId": "emerald",
+       "effectId": "toxin-damage",
+       "tauforged": true
+      },
+      {
+       "shardId": "emerald",
+       "effectId": "toxin-damage",
+       "tauforged": true
+      },
+      {
+       "shardId": "emerald",
+       "effectId": "toxin-damage",
+       "tauforged": true
+      },
+      {
+       "shardId": "emerald",
+       "effectId": "toxin-damage",
+       "tauforged": true
+      },
+      {
+       "shardId": "emerald",
+       "effectId": "toxin-damage",
+       "tauforged": true
+      }
+     ]
+    },
+    "variants": [
+     {
+      "slots": [
+       {
+        "mod": {
+         "localizedName": "Brief Respite"
+        },
+        "rank": 5,
+        "slotType": "aura"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Sure Footed"
+        },
+        "rank": 10,
+        "slotType": "exilus"
+       },
+       {
+        "mod": {
+         "localizedName": "Equilibrium"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Venom Dose"
+        },
+        "rank": 3,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Continuity"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Flow"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Narrow Minded"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Fast Deflection"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Blind Rage"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Catalyzing Shields"
+        },
+        "rank": 3,
+        "slotType": "mod"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "versions": [
+  "45.0",
+  "44.1",
+  "44.0"
+ ]
+}

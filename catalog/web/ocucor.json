@@ -1,0 +1,108 @@
+{
+ "item": "Ocucor",
+ "mf": [
+  {
+   "id": "cmw2jov1f000008jt0f30xbjt",
+   "equipmentName": "Ocucor",
+   "gameVersion": "44",
+   "authorName": "Ynssr",
+   "creatorAttribution": {
+    "creatorName": "Psiion_",
+    "sourceUrl": ""
+   },
+   "youtubeUrl": "https://www.youtube.com/watch?v=9n1DIQl0tz8",
+   "title": "Ocucor General use build",
+   "configuration": {
+    "loadoutLinks": [],
+    "editorOptions": {
+     "arcanes": {
+      "A": [
+       {
+        "localizedName": "Secondary Fortifier",
+        "rank": 5
+       }
+      ]
+     },
+     "helminthAbilities": {
+      "A": []
+     },
+     "archonShards": []
+    },
+    "variants": [
+     {
+      "slots": [
+       {
+        "mod": {
+         "localizedName": "Ruinous Extension"
+        },
+        "rank": 3,
+        "slotType": "exilus"
+       },
+       {
+        "mod": {
+         "localizedName": "Galvanized Diffusion"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Target Cracker"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Magnetic Might"
+        },
+        "rank": 3,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Scorch"
+        },
+        "rank": 3,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Sentient Surge"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Ocucor Riven Mod"
+        },
+        "rank": 0,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Galvanized Shot"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Lethal Torrent"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "versions": [
+  "45.0",
+  "44.1",
+  "44.0"
+ ]
+}

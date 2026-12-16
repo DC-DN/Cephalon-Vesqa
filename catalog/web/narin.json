@@ -1,0 +1,149 @@
+{
+ "item": "Narin",
+ "mf": [
+  {
+   "id": "cmwb1y85p000007l04htzf3ep",
+   "equipmentName": "Narin",
+   "gameVersion": "44",
+   "authorName": "Ynssr",
+   "creatorAttribution": null,
+   "youtubeUrl": "https://www.youtube.com/watch?v=c9iOg4WUaTA",
+   "title": "Narin Weapon Support (Nourish) | MHBlacky",
+   "configuration": {
+    "loadoutLinks": [],
+    "editorOptions": {
+     "arcanes": {
+      "A": [
+       {
+        "localizedName": "Arcane Ice Storm",
+        "rank": 5
+       },
+       {
+        "localizedName": "Arcane Hot Shot",
+        "rank": 5
+       }
+      ]
+     },
+     "helminthAbilities": {
+      "A": [
+       null,
+       null,
+       null,
+       {
+        "englishName": "Nourish"
+       }
+      ]
+     },
+     "archonShards": [
+      {
+       "shardId": "amber",
+       "effectId": "cast-speed",
+       "tauforged": false
+      },
+      {
+       "shardId": "crimson",
+       "effectId": "strength",
+       "tauforged": false
+      },
+      {
+       "shardId": "crimson",
+       "effectId": "strength",
+       "tauforged": false
+      },
+      {
+       "shardId": "crimson",
+       "effectId": "strength",
+       "tauforged": false
+      },
+      {
+       "shardId": "crimson",
+       "effectId": "strength",
+       "tauforged": false
+      }
+     ]
+    },
+    "variants": [
+     {
+      "slots": [
+       {
+        "mod": {
+         "localizedName": "Growing Power"
+        },
+        "rank": 5,
+        "slotType": "aura"
+       },
+       {
+        "mod": {
+         "localizedName": "Preparation"
+        },
+        "rank": 10,
+        "slotType": "exilus"
+       },
+       {
+        "mod": {
+         "localizedName": "Blind Rage"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Transient Fortitude"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Umbral Intensify"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Archon Flow"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Overextended"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Continuity"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Stretch"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Equilibrium"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "versions": [
+  "45.0",
+  "44.1",
+  "44.0"
+ ]
+}
