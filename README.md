@@ -8,14 +8,27 @@
 
 ## İlk kurulum
 
-1. [CephalonVesqa.exe](https://github.com/DC-DN/Cephalon-Vesqa/releases/latest/download/CephalonVesqa.exe) dosyasını indir. Tek başına bu dosya yeterli. Yazma iznin olan kalıcı bir klasöre taşı.
-2. Warframe’i **Türkçe** ve tercihen **kenarlıksız tam ekran** modunda aç. Steam veya Epic Games kullanabilirsin.
-3. **CephalonVesqa.exe** dosyasını çalıştır. Vesqa oyunu algıladığında 10 saniyelik geri sayım başlar. Uygulama ardından Windows’un gizli simgelerine küçülür.
-4. Oyun ön plandayken ilk kullanım turu açılır. **Tamamlandı** ile bitir veya **Sonra devam et** ile bir sonraki açılışa ertele.
-5. Oyun içinde **Ctrl + Q** ile arayüzü açıp kapat. Kısayolu değiştirmek için sağ üstteki kaleme tıkla.
+**Windows 10 veya 11 (64 bit)**, .NET Framework 4.8, Windows PowerShell 5.1 ve internet bağlantısı gerekir.
 
-> **Gereksinimler**  
-> Windows 10 veya 11 x64, .NET Framework 4.8, Windows PowerShell 5.1, [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/), Windows Türkçe optik karakter tanıma (OCR) bileşeni ve internet bağlantısı. Windows görüntü dilini değiştirmeden Türkçe dil bileşenlerini ekleyebilirsin.
+1. [CephalonVesqa.exe dosyasını indir](https://github.com/DC-DN/Cephalon-Vesqa/releases/latest/download/CephalonVesqa.exe). Yazma iznin olan bir klasöre taşı ve çalıştır. Başka dosya indirmen gerekmez.
+2. Vesqa, **Türkçe OCR** ve **Microsoft Edge WebView2 Runtime** bileşenlerini kontrol eder. İkisi de kuruluysa doğrudan açılır.
+3. Eksik bileşen varsa **Eksikleri yükle** düğmesine bas. Vesqa yalnızca eksikleri Microsoft’tan indirip kurar. **Çıkış** ile kurulum yapmadan kapatabilirsin.
+4. Warframe’i Steam veya Epic Games üzerinden **Türkçe** ve tercihen **kenarlıksız tam ekran** modunda aç. Vesqa oyunu algıladıktan 10 saniye sonra gizli simgelere küçülür.
+5. Oyun ön plandayken ilk kullanım turu başlar. **Tamamlandı** ile bitir veya **Sonra devam et** ile bir sonraki açılışa ertele.
+6. Oyun içinde **Ctrl + Q** ile arayüzü açıp kapat. Kısayolu değiştirmek için sağ üstteki kaleme tıkla.
+
+### Kurulum ekranı çıkarsa
+
+Türkçe OCR, ödül adlarını ekrandan okur. Windows Update gerekirse temel Türkçe dil desteğini de kurar. Windows yönetici izni isteyebilir. Görüntü dilini değiştirmen gerekmez. WebView2 ise oyun içi arayüzü ve rehber turunu gösterir.
+
+Kurulumdan sonra Vesqa bileşenleri tekrar kontrol eder. Windows yeniden başlatma isterse çalışmalarını kaydet, bilgisayarı yeniden başlat ve Vesqa’yı aç. Kurulum başarısız olursa internet bağlantını ve Windows Update’i kontrol et.
+
+<details>
+<summary>Eksik bileşenler ekranını göster</summary>
+
+![Vesqa bileşen kontrolü ve Eksikleri yükle düğmesi](docs/kurulum.png)
+
+</details>
 
 ## Oyun sırasında
 
