@@ -1,0 +1,19 @@
+name: Eksik Warframe kaynakları
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  find:
+    if: github.ref == 'refs/heads/main' && github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node collector/target.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sources
+          path: targets.json
+          retention-days: 3
