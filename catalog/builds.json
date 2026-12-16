@@ -3765,5 +3765,132 @@
   "helminth": [],
   "reviewed": false,
   "evidence": "multi"
+ },
+ {
+  "id": "6dphFaMjpA4",
+  "time": 135,
+  "item": "Gauss Prime",
+  "author": "Brozime",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Energy Siphon",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Continuity",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Fast Deflection",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Constitution",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Thermal Transfer",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Narrow Minded",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Secrets",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Message",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Aegis",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "pair"
+ },
+ {
+  "id": "6dphFaMjpA4",
+  "time": 504,
+  "item": "Gauss Prime",
+  "author": "Brozime",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Sprint Boost",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Rush",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Fast Deflection",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Constitution",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Energy Nexus",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Narrow Minded",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Secrets",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Message",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Aegis",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "pair"
  }
 ]
