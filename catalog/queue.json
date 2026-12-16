@@ -16,124 +16,6 @@
  "jobs": [
   {
    "v": {
-    "id": "VcVqP2OEZcI",
-    "date": "2026-10-23",
-    "author": "Brozime",
-    "channel": "@Brozime",
-    "title": "Nova Prime Breaks Bad the Weird Way | Warframe Recursive Build",
-    "seconds": 1126,
-    "chapters": [
-     [
-      0,
-      "00:00 Intro"
-     ],
-     [
-      20,
-      "00:20 Builds"
-     ],
-     [
-      347,
-      "05:47 Event Run"
-     ]
-    ],
-    "views": 87422
-   },
-   "times": [
-    24,
-    31,
-    39
-   ],
-   "priority": 1
-  },
-  {
-   "v": {
-    "id": "xF552IVSotw",
-    "date": "2026-10-08",
-    "author": "Brozime",
-    "channel": "@Brozime",
-    "title": "Warframe Creator Run of the New Icebind Update - Here's What I Think",
-    "seconds": 8639,
-    "chapters": [
-     [
-      0,
-      "00:00 First Impressions & Builds"
-     ],
-     [
-      1204,
-      "20:04 Starting Icebind and Intros!"
-     ],
-     [
-      2190,
-      "36:30 Creator First Icebind Mission 1"
-     ],
-     [
-      3512,
-      "58:32 Creator First Icebind Mission 2"
-     ],
-     [
-      4844,
-      "01:20:44 Creator First Icebind Mission 3"
-     ]
-    ],
-    "views": 32154
-   },
-   "times": [
-    4,
-    11,
-    19
-   ],
-   "priority": 1
-  },
-  {
-   "v": {
-    "id": "_OQpA9r2j9k",
-    "date": "2026-10-06",
-    "author": "Brozime",
-    "channel": "@Brozime",
-    "title": "Grendel Prime's Apocalypse Augment | Warframe Build Guide",
-    "seconds": 1821,
-    "chapters": [
-     [
-      0,
-      "00:00 Intro and Archon Shards"
-     ],
-     [
-      135,
-      "02:15 No Forma Build & Kit Explained"
-     ],
-     [
-      649,
-      "10:49 Upgraded Builds"
-     ],
-     [
-      1038,
-      "17:18 Weapon & Companion Builds"
-     ],
-     [
-      1355,
-      "22:35 Tav Survival Test"
-     ]
-    ],
-    "views": 60306
-   },
-   "times": [
-    137,
-    143,
-    149,
-    156,
-    167,
-    180,
-    651,
-    657,
-    663,
-    670,
-    681,
-    694
-   ],
-   "priority": 1
-  },
-  {
-   "v": {
     "id": "9-4gdmgoM7U",
     "date": "2026-10-16",
     "author": "Brozime",
@@ -456,6 +338,9 @@
   "jkPZuEFSICI",
   "XS_HZUes7Nw",
   "6dphFaMjpA4",
-  "krPBoOx0XMM"
+  "krPBoOx0XMM",
+  "VcVqP2OEZcI",
+  "xF552IVSotw",
+  "_OQpA9r2j9k"
  ]
 }

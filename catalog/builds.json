@@ -3953,5 +3953,511 @@
   "helminth": [],
   "reviewed": false,
   "evidence": "multi"
+ },
+ {
+  "id": "9-4gdmgoM7U",
+  "time": 980,
+  "item": "Wisp Prime",
+  "author": "Brozime",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Power Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Secrets",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Fiber",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Vitality",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Persistence",
+   "Arcane Bellicose"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "AsEwOt42vag",
+  "time": 336,
+  "item": "Narin",
+  "author": "Brozime",
+  "patch": "44.0",
+  "mods": [
+   {
+    "name": "Energy Siphon",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Secrets",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Message",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Ice Storm",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "AsEwOt42vag",
+  "time": 505,
+  "item": "Narin",
+  "author": "Brozime",
+  "patch": "44.0",
+  "mods": [
+   {
+    "name": "Energy Siphon",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Archon Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Message",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Ice Storm",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "pair"
+ },
+ {
+  "id": "AsEwOt42vag",
+  "time": 848,
+  "item": "Laetum",
+  "author": "Brozime",
+  "patch": "44.0",
+  "mods": [
+   {
+    "name": "Frostbite",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Galvanized Diffusion",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Lethal Torrent",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Pistol Pestilence",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Galvanized Shot",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Scorch",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Pistol Elementalist",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Heated Charge",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Steady Hands",
+    "rank": 10,
+    "type": "exilus"
+   }
+  ],
+  "arcanes": [
+   "Cascadia Flare"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "nmQDPMR5G6o",
+  "time": 210,
+  "item": "Uriel",
+  "author": "Brozime",
+  "patch": "44.0",
+  "mods": [
+   {
+    "name": "Steel Charge",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Continuity",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Fleeting Expertise",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Flow",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Secrets",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Archon Vitality",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Concentration",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "VcVqP2OEZcI",
+  "time": 115,
+  "item": "Nova Prime",
+  "author": "Brozime",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Brief Respite",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Neutron Star",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Molecular Fission",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Crepuscular",
+   "Arcane Hot Shot"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "VcVqP2OEZcI",
+  "time": 200,
+  "item": "Okina Prime",
+  "author": "Brozime",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Spinning Needle",
+    "rank": 3,
+    "type": "stance"
+   },
+   {
+    "name": "Discipline's Merit",
+    "rank": 3,
+    "type": "exilus"
+   },
+   {
+    "name": "Galvanized Steel",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blood Rush",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Virulent Scourge",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Weeping Wounds",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Volcanic Edge",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Voltaic Strike",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Galvanized Elementalist",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Condition Overload",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Melee Influence"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "_OQpA9r2j9k",
+  "time": 663,
+  "item": "Grendel Prime",
+  "author": "Brozime",
+  "patch": "44.0",
+  "mods": [
+   {
+    "name": "Ready Steel",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Catapult",
+    "rank": 3,
+    "type": "exilus"
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Hunter Adrenaline",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Gastro",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Umbral Fiber",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Vitality",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Persistence",
+   "Arcane Bellicose"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "pair"
  }
 ]
