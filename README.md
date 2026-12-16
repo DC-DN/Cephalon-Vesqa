@@ -51,11 +51,11 @@ Kurulumdan sonra Vesqa bileşenleri tekrar kontrol eder. Windows yeniden başlat
 
 ## Güncellemeler
 
-Vesqa açılışta bu deponun en son yayınını denetler. Daha yeni bir sürüm varsa güncelleme imzasını ve dosyanın SHA-256 özetini doğrular, güncellemeyi uygular ve yeniden başlar. Uygulama açıkken 30 dakikada bir kontrol yapar ve yeni sürüm bulunduğunda bildirim gösterir.
+Vesqa açılışta bu deponun en son yayınını denetler. Daha yeni bir sürüm varsa güncelleme imzasını ve dosyanın SHA-256 özetini doğrular, güncellemeyi uygular ve yeniden başlar. 4.12.0 ve sonrasında Vesqa açıkken 5 dakikada bir yeni sürüm arar. Yeni sürüm varsa sağ altta 25 saniyelik bir bildirim görürsün. **Güncelle** ile işlemi başlatabilirsin. Ertelersen 30 dakika sonra yeniden hatırlatır.
 
 **Daha önce elden EXE aldıysan** gizli simgelerde Vesqa’ya sağ tıkla, **Güncellemeleri denetle** seçeneğine bas. Depo adresi sorulursa `https://github.com/DC-DN/Cephalon-Vesqa` yaz. Bu seçenek yoksa eski Vesqa’yı kapat ve yukarıdaki indirme bağlantısından yeni EXE’yi al.
 
-**İçerik üreticilerinin dizilimleri** uygulamaya hazır bir katalog olarak eklenir ve yeni sürümlerle güncellenir. 4.11.1 ve sonrasında Vesqa bilgisayarında YouTube taraması yapmaz, otomatik video açmaz veya indirmez. İstersen kaynak bağlantısını kopyalayıp videoyu kendin açabilirsin.
+**İçerik üreticilerinin dizilimleri** 4.12.0 sürümünden itibaren uygulama sürümünden bağımsız olarak güncellenir. Geliştirici bilgisayarında toplanan yeni dizilimler GitHub Actions kontrollerinden geçince kataloğa eklenir. Vesqa açılışta ve saatte bir GitHub kataloğunu kontrol eder. Bağlantı yoksa son kayıtlı kataloğu veya uygulamayla gelen dizilimleri kullanır. 4.11.1 ve sonrasında Vesqa bilgisayarında YouTube taraması yapmaz, otomatik video açmaz veya indirmez. İstersen kaynak bağlantısını kopyalayıp videoyu kendin açabilirsin.
 
 ## Sorun giderme
 
