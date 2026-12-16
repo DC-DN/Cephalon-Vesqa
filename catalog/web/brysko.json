@@ -1,0 +1,250 @@
+{
+ "item": "Brysko",
+ "mf": [
+  {
+   "id": "cmxp2rz08000007jxq0etomj0",
+   "equipmentName": "Brysko",
+   "gameVersion": "45.0",
+   "authorName": "Ynssr",
+   "creatorAttribution": null,
+   "youtubeUrl": "https://www.youtube.com/watch?v=5Ql-3xog6dg",
+   "title": "Brysko – Unkillable Sentient Melter (iFlynn)",
+   "configuration": {
+    "loadoutLinks": [
+     {
+      "equipment": {
+       "localizedName": "Corecracker"
+      },
+      "slot": "ability-weapon-1",
+      "linkedBuildId": "cmxortre0000008l2l77kgx1t"
+     }
+    ],
+    "editorOptions": {
+     "arcanes": {
+      "A": [
+       {
+        "localizedName": "Arcane Persistence",
+        "rank": 5
+       },
+       {
+        "localizedName": "Arcane Hot Shot",
+        "rank": 5
+       }
+      ]
+     },
+     "helminthAbilities": {
+      "A": [
+       null,
+       {
+        "englishName": "Nourish"
+       }
+      ]
+     },
+     "archonShards": [
+      {
+       "shardId": "amber",
+       "effectId": "cast-speed",
+       "tauforged": true
+      },
+      {
+       "shardId": "azure",
+       "effectId": "armor",
+       "tauforged": true
+      },
+      {
+       "shardId": "amber",
+       "effectId": "cast-speed",
+       "tauforged": true
+      },
+      {
+       "shardId": "topaz",
+       "effectId": "heat-critical",
+       "tauforged": true
+      },
+      {
+       "shardId": "topaz",
+       "effectId": "heat-critical",
+       "tauforged": true
+      }
+     ]
+    },
+    "variants": [
+     {
+      "slots": [
+       {
+        "mod": {
+         "localizedName": "Corrosive Projection"
+        },
+        "rank": 5,
+        "slotType": "aura"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Sure Footed"
+        },
+        "rank": 10,
+        "slotType": "exilus"
+       },
+       {
+        "mod": {
+         "localizedName": "Archon Stretch"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Archon Intensify"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Blind Rage"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Continuity"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Flow"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Archon Vitality"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Hunter Adrenaline"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Augur Secrets"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "cmxortre0000008l2l77kgx1t",
+   "equipmentName": "Corecracker",
+   "gameVersion": "45.0",
+   "authorName": "Ynssr",
+   "creatorAttribution": null,
+   "youtubeUrl": "https://www.youtube.com/watch?v=5Ql-3xog6dg",
+   "title": "Corecracker General use build",
+   "configuration": {
+    "loadoutLinks": [],
+    "editorOptions": {
+     "arcanes": {
+      "A": [
+       {
+        "localizedName": "Secondary Fortifier",
+        "rank": 5
+       }
+      ]
+     },
+     "helminthAbilities": {
+      "A": []
+     },
+     "archonShards": []
+    },
+    "variants": [
+     {
+      "slots": [
+       {
+        "mod": {
+         "localizedName": "Primed Steady Hands"
+        },
+        "rank": 10,
+        "slotType": "exilus"
+       },
+       {
+        "mod": {
+         "localizedName": "Galvanized Diffusion"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Caustic Fortuity"
+        },
+        "rank": 3,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Pistol Elementalist"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Kinbound Gunslinger"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Kinbound Hornet Strike"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Target Cracker"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Magnetic Might"
+        },
+        "rank": 3,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Heated Charge"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "versions": [
+  "45.0",
+  "44.1",
+  "44.0"
+ ]
+}

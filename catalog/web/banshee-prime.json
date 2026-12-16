@@ -1,0 +1,149 @@
+{
+ "item": "Banshee Prime",
+ "mf": [
+  {
+   "id": "cmwb3w5f6000m07l5shm8yg54",
+   "equipmentName": "Banshee Prime",
+   "gameVersion": "44",
+   "authorName": "Ynssr",
+   "creatorAttribution": null,
+   "youtubeUrl": "https://www.youtube.com/watch?v=9DZsZSbcru8",
+   "title": "Banshee Prime Gloom Health Tank Gunrunner | MHBlacky",
+   "configuration": {
+    "loadoutLinks": [],
+    "editorOptions": {
+     "arcanes": {
+      "A": [
+       {
+        "localizedName": "Arcane Persistence",
+        "rank": 5
+       },
+       {
+        "localizedName": "Arcane Blessing",
+        "rank": 5
+       }
+      ]
+     },
+     "helminthAbilities": {
+      "A": [
+       null,
+       null,
+       null,
+       {
+        "englishName": "Gloom"
+       }
+      ]
+     },
+     "archonShards": [
+      {
+       "shardId": "amber",
+       "effectId": "cast-speed",
+       "tauforged": false
+      },
+      {
+       "shardId": "crimson",
+       "effectId": "strength",
+       "tauforged": false
+      },
+      {
+       "shardId": "crimson",
+       "effectId": "strength",
+       "tauforged": false
+      },
+      {
+       "shardId": "crimson",
+       "effectId": "strength",
+       "tauforged": false
+      },
+      {
+       "shardId": "crimson",
+       "effectId": "strength",
+       "tauforged": false
+      }
+     ]
+    },
+    "variants": [
+     {
+      "slots": [
+       {
+        "mod": {
+         "localizedName": "Growing Power"
+        },
+        "rank": 5,
+        "slotType": "aura"
+       },
+       {
+        "mod": {
+         "localizedName": "Preparation"
+        },
+        "rank": 4,
+        "slotType": "exilus"
+       },
+       {
+        "mod": {
+         "localizedName": "Transient Fortitude"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Blind Rage"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Archon Intensify"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Equilibrium"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Overextended"
+        },
+        "rank": 5,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Flow"
+        },
+        "rank": 9,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Sonic Siphon"
+        },
+        "rank": 3,
+        "slotType": "mod"
+       },
+       {
+        "mod": {
+         "localizedName": "Primed Continuity"
+        },
+        "rank": 10,
+        "slotType": "mod"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "versions": [
+  "45.0",
+  "44.1",
+  "44.0"
+ ]
+}
