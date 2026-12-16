@@ -51,6 +51,31 @@ async function over(page,i){
  return rows.slice(0,25)
  },versions)
 }
+async function sitemap(){
+ const xml=cp.execFileSync('curl',['-fsSL','--max-time','18','https://masteryfoundry.com/sitemap/published.xml'],{encoding:'utf8',maxBuffer:3000000})
+ const keys=[...new Set([...xml.matchAll(/\/en\/builds\/published\/([a-z0-9]{20,32})</g)].map(m=>m[1]))]
+ if(!keys.length)throw Error('No published pages')
+ const builds=[]
+ for(const k of keys.slice(0,80)){
+ try{
+ await sleep(650)
+ const b=parse(get('published/'+k))
+ if(b?.id!==k)throw Error('id')
+ const x=compact(b)
+ if(x)builds.push(x)
+ }catch(e){console.warn('::warning::Skipped published build '+k)}
+ }
+ for(const i of items){
+ const own=builds.filter(x=>x.equipmentName===i.n)
+ if(!own.length)continue
+ const file=dir+slug(i)+'.json',data=fs.existsSync(file)?JSON.parse(fs.readFileSync(file)):{item:i.n}
+ const links=own.flatMap(x=>x.configuration.loadoutLinks.map(y=>y.linkedBuildId))
+ data.mf=[...new Map([...own,...builds.filter(x=>links.includes(x.id)),...(data.mf||[]).filter(x=>valid(x.gameVersion)&&keys.includes(x.id))].map(x=>[x.id,x])).values()].slice(0,20)
+ fs.writeFileSync(file,JSON.stringify({...data,versions},null,1)+'\n')
+ }
+ console.log('Sitemap',keys.length,'Current',builds.length)
+ return builds.length
+}
 async function main(){
  const first=['brysko','ash-prime','gauss-prime','dagath','atlas','harrow-prime']
  const order=[...new Set([...first,...items.filter(i=>i.k===0).map(slug)])]
@@ -74,8 +99,9 @@ async function main(){
  await sleep(600)
  }
  await browser?.close()
+ try{builds+=await sitemap()}catch(e){console.warn('::warning::Sitemap unavailable')}
  console.log({mf,builds,of})
- if(!mf&&!of)process.exitCode=1
+ if(!mf&&!of&&!builds)process.exitCode=1
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exit(1)})
 module.exports={compact,foundry}

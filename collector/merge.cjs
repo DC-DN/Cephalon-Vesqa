@@ -35,6 +35,7 @@ for(const {id,ok} of receipts){
  if(!j)continue
  assert(typeof ok==='boolean')
  if(ok){queue.seen.push(id);queue.jobs=queue.jobs.filter(x=>x!==j)}
- else{j.attempts=(j.attempts||0)+1;queue.jobs=queue.jobs.filter(x=>x!==j).concat(j)}
+ else{j.attempts=(j.attempts||0)+1;queue.jobs=queue.jobs.filter(x=>x!==j);if(j.attempts<4)queue.jobs.push(j);else{(queue.failed??=[]).push(j);queue.seen.push(id)}}
 }
 if(receipts.length)fs.writeFileSync('catalog/queue.json',JSON.stringify(queue,null,1)+'\n')
+
