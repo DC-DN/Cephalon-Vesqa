@@ -13,87 +13,7 @@
    "date": "2026-09-23"
   }
  ],
- "jobs": [
-  {
-   "v": {
-    "id": "UU3l3Rq4Xyc",
-    "date": "2026-09-25",
-    "author": "Brozime",
-    "channel": "@Brozime",
-    "title": "Banshee Rework: Two Builds, One That Breaks Things | Warframe",
-    "seconds": 1657,
-    "chapters": [],
-    "views": 79527
-   },
-   "times": [
-    3,
-    168,
-    333,
-    498,
-    663,
-    828,
-    993,
-    1158,
-    1323,
-    1488,
-    1653
-   ],
-   "priority": 0
-  },
-  {
-   "v": {
-    "id": "AsEwOt42vag",
-    "date": "2026-09-24",
-    "author": "Brozime",
-    "channel": "@Brozime",
-    "title": "Is Narin Worth It? Full Build Guide & Warframe Review",
-    "seconds": 1699,
-    "chapters": [],
-    "views": 95411
-   },
-   "times": [
-    3,
-    172,
-    341,
-    510,
-    679,
-    848,
-    1017,
-    1186,
-    1355,
-    1524,
-    1693
-   ],
-   "priority": 0
-  },
-  {
-   "v": {
-    "id": "7L_8R-IX9WU",
-    "date": "2026-12-11",
-    "title": "warframe | buildcrafting kullervo, gauss, + more",
-    "author": "kyaii",
-    "seconds": 13624,
-    "chapters": [],
-    "short": false
-   },
-   "times": [
-    3,
-    1138,
-    2273,
-    3408,
-    4543,
-    5678,
-    6813,
-    7948,
-    9083,
-    10218,
-    11353,
-    12488
-   ],
-   "priority": 2,
-   "attempts": 1
-  }
- ],
+ "jobs": [],
  "seen": [
   "0Eh3AOo8I5w",
   "0qdoWpguR20",
@@ -251,6 +171,9 @@
   "_OQpA9r2j9k",
   "9-4gdmgoM7U",
   "nmQDPMR5G6o",
-  "x168JdDW58E"
+  "x168JdDW58E",
+  "UU3l3Rq4Xyc",
+  "AsEwOt42vag",
+  "7L_8R-IX9WU"
  ]
 }
