@@ -11,8 +11,8 @@ const after=new Date(Date.parse(p[2].date)-86400000).toISOString().slice(0,10)
 function sec(t){return (t||'').split(':').reduce((a,n)=>60*a+Number(n),0)}
 const text=x=>x?.simpleText||x?.runs?.map(y=>y.text).join('')||''
 const clean=s=>' '+s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()+' '
-function lookup(target){
- const q='Warframe '+target+' build after:'+after
+function lookup(target,variant){
+ const q=variant?'Warframe '+target+' guide steel path after:'+after:'Warframe '+target+' build after:'+after
  const raw=cp.execFileSync('curl',['-fsSL','--max-time','20','https://www.youtube.com/results?hl=en&search_query='+encodeURIComponent(q)],{encoding:'utf8',maxBuffer:8000000})
  const data=JSON.parse(raw.split('var ytInitialData = ')[1].split(';</script>')[0])
  const result=[]
@@ -30,10 +30,11 @@ function lookup(target){
 const out={}
 async function main(){
  for(const target of targets){
- try{out[target]=lookup(target);console.log(target,out[target].length)}catch(e){console.warn('Search failed',target,e.message.slice(0,80))}
+ for(const variant of [true,false])try{out[target]=lookup(target,variant);console.log(target,out[target].length);if(out[target].length)break}catch(e){console.warn('Search failed',target,e.message.slice(0,80))}
  await new Promise(r=>setTimeout(r,700))
  }
  fs.writeFileSync('targets.json',JSON.stringify(out))
  if(!Object.values(out).flat().length)process.exitCode=1
 }
 main()
+
