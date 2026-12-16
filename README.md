@@ -55,7 +55,11 @@ Vesqa açılışta bu deponun en son yayınını denetler. Daha yeni bir sürüm
 
 **Daha önce elden EXE aldıysan** gizli simgelerde Vesqa’ya sağ tıkla, **Güncellemeleri denetle** seçeneğine bas. Depo adresi sorulursa `https://github.com/DC-DN/Cephalon-Vesqa` yaz. Bu seçenek yoksa eski Vesqa’yı kapat ve yukarıdaki indirme bağlantısından yeni EXE’yi al.
 
-**İçerik üreticilerinin dizilimleri** 4.12.0 sürümünden itibaren uygulama sürümünden bağımsız olarak güncellenir. Geliştirici bilgisayarında toplanan yeni dizilimler GitHub Actions kontrollerinden geçince kataloğa eklenir. Vesqa açılışta ve saatte bir GitHub kataloğunu kontrol eder. Bağlantı yoksa son kayıtlı kataloğu veya uygulamayla gelen dizilimleri kullanır. 4.11.1 ve sonrasında Vesqa bilgisayarında YouTube taraması yapmaz, otomatik video açmaz veya indirmez. İstersen kaynak bağlantısını kopyalayıp videoyu kendin açabilirsin.
+**İçerik üreticilerinin dizilimleri** uygulama sürümünden bağımsız güncellenir. GitHub Actions altı saatte bir kanal listelerini, oyun sürümlerini ve Mastery Foundry yayınlarını kontrol etmek üzere ayarlandı. Video karelerini yalnızca geliştiricinin bilgisayarı okur. Bu bilgisayar kapalıyken yeni videolar sırada bekler. GitHub Actions doğrulanan sonuçları yayımlar.
+
+Vesqa açılışta ve saatte bir YouTube dizilim kataloğunu GitHub üzerinden kontrol eder. Çevrimdışıyken son kayıtlı veya uygulamayla gelen dizilimleri kullanır. 4.13.0 ile birlikte ekipman seçtiğinde Mastery Foundry kayıtları ve bağlantılı silah dizilimleri de GitHub kataloğundan gelir. Bu kayıtlar bir saat önbellekte tutulur. Overframe, GitHub sunucularına erişim vermediğinde seçtiğin ekipmanın sonuçları doğrudan Overframe üzerinden sorgulanır. Ayrıntılar için seçtiğin Overframe dizilimi canlı açılır.
+
+Oyuncuların bilgisayarında arka planda video taraması veya indirmesi yapılmaz. Kaynak bağlantısını kopyalayıp videoyu istersen kendin açabilirsin.
 
 ## Sorun giderme
 
