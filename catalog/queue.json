@@ -16,99 +16,6 @@
  "jobs": [
   {
    "v": {
-    "id": "9-4gdmgoM7U",
-    "date": "2026-10-16",
-    "author": "Brozime",
-    "channel": "@Brozime",
-    "title": "Getting the Most Out of Operation Taubound | Warframe Guide",
-    "seconds": 1394,
-    "chapters": [
-     [
-      0,
-      "00:00 Intro"
-     ],
-     [
-      22,
-      "00:22 Worthwhile Rewards"
-     ],
-     [
-      290,
-      "04:50 Mission Breakdown"
-     ],
-     [
-      563,
-      "09:23 Solo Strategy"
-     ],
-     [
-      650,
-      "10:50 Lazy Strategy"
-     ],
-     [
-      837,
-      "13:57 Optimal Strategy"
-     ]
-    ],
-    "views": 62866
-   },
-   "times": [
-    3,
-    142,
-    281,
-    420,
-    559,
-    698,
-    837,
-    976,
-    1115,
-    1254
-   ],
-   "priority": 0
-  },
-  {
-   "v": {
-    "id": "nmQDPMR5G6o",
-    "date": "2026-10-01",
-    "author": "Brozime",
-    "channel": "@Brozime",
-    "title": "Uriel Augmented for a New Playstyle | Warframe Build Guide",
-    "seconds": 2164,
-    "chapters": [],
-    "views": 61883
-   },
-   "times": [
-    3,
-    219,
-    435,
-    651,
-    867,
-    1083,
-    1299,
-    1515,
-    1731,
-    1947
-   ],
-   "priority": 0
-  },
-  {
-   "v": {
-    "id": "x168JdDW58E",
-    "date": "2026-09-30",
-    "author": "Brozime",
-    "channel": "@Brozime",
-    "title": "The Narin Buff | Warframe Hotfix",
-    "seconds": 22,
-    "chapters": [],
-    "views": 67671
-   },
-   "times": [
-    3,
-    9,
-    15
-   ],
-   "priority": 0
-  },
-  {
-   "v": {
     "id": "UU3l3Rq4Xyc",
     "date": "2026-09-25",
     "author": "Brozime",
@@ -341,6 +248,9 @@
   "krPBoOx0XMM",
   "VcVqP2OEZcI",
   "xF552IVSotw",
-  "_OQpA9r2j9k"
+  "_OQpA9r2j9k",
+  "9-4gdmgoM7U",
+  "nmQDPMR5G6o",
+  "x168JdDW58E"
  ]
 }
