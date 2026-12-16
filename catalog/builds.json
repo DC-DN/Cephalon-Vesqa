@@ -1,0 +1,3769 @@
+[
+ {
+  "id": "7OvgQ1fHXLs",
+  "time": 539,
+  "item": "Banshee Prime",
+  "mods": [
+   {
+    "name": "Dreamer's Bond",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Continuity",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Vitality",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Intensify",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Resonance",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Sonic Siphon",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Adaptation",
+    "rank": 8,
+    "type": ""
+   }
+  ],
+  "arcanes": [],
+  "helminth": [],
+  "theme": "Başlangıç için geniş alanlı Sonar",
+  "why": "Stretch ve Augur Reach daha çok hedefi işaretlemeyi sağlar. Resonance sayesinde işaretli noktadan öldürdüğün düşmanların çevresinde yeni bir Sonar dalgası oluşur.",
+  "play": "Kalabalığa girerken Sonar kullan. İşaretli bölgelere nişan alarak etkiyi gruba yay.",
+  "reviewed": true,
+  "patch": "44.0",
+  "author": "kyaii"
+ },
+ {
+  "id": "Vaf6sZ9kEIk",
+  "time": 1292,
+  "item": "Uriel",
+  "mods": [
+   {
+    "name": "Combat Discipline",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Preparation",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Infernum",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Crepuscular · Sv. 5",
+   "Arcane Avenger · Sv. 5"
+  ],
+  "helminth": [],
+  "theme": "Infernum ve enerji yönetimi",
+  "why": "Blind Rage yetenek gücünü artırırken enerji maliyetini yükseltir. Primed Flow daha büyük bir enerji havuzu sağlar. Equilibrium sayesinde can küreleri de bu havuzu doldurur.",
+  "play": "Preparation ile göreve dolu enerjiyle başla. Uzayan çatışmalarda can kürelerini toplayarak enerji kazan.",
+  "reviewed": true,
+  "patch": "44.1",
+  "author": "MHBlacky"
+ },
+ {
+  "id": "KjsRtpFbHN4",
+  "time": 153,
+  "item": "Uriel",
+  "mods": [
+   {
+    "name": "Growing Power",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Infernum",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Vitality",
+    "rank": 0,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Concentration · Sv. 5",
+   "Molt Augmented · Sv. 5"
+  ],
+  "helminth": [],
+  "theme": "Geniş alanda Infernum",
+  "why": "Overextended menzili artırırken yetenek gücünü düşürür. Blind Rage ve Umbral Intensify bu kaybı karşılar. Buna karşılık yeteneklerin enerji maliyeti artar.",
+  "play": "Önce silahınla durum etkisi uygulayarak Growing Power’ı etkinleştir. Ardından kalabalığa karşı yeteneklerini kullan.",
+  "reviewed": true,
+  "patch": "44.0",
+  "author": "kyaii"
+ },
+ {
+  "id": "XzN9nxkqln0",
+  "time": 1154,
+  "item": "Latron Prime",
+  "mods": [
+   {
+    "name": "Galvanized Chamber",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Critical Delay",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Malignant Force",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Rifle Elementalist",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Vital Sense",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Double Tap",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Hunter Munitions",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Cryo Rounds",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Primary Bulwark · Sv. 5"
+  ],
+  "helminth": [],
+  "theme": "Kritik vuruşlarla Kesme ve Viral",
+  "why": "Critical Delay kritik şansını artırır. Hunter Munitions kritik vuruşlarda Kesme uygulayabilir. Toksin ve Soğuk birleşerek Viral oluşturur.",
+  "play": "Double Tap yüklerini korumak için isabetli atışları sürdür. Kritik vuruşların ardından Kesme etkisinin hasar vermesine zaman tanı.",
+  "reviewed": true,
+  "patch": "44.1",
+  "author": "MHBlacky"
+ },
+ {
+  "id": "5DTEXRd5Ybo",
+  "time": 787,
+  "item": "Banshee Prime",
+  "mods": [
+   {
+    "name": "Worthy Comradery",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Coaction Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Resonance",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Circumvent · Sv. 5",
+   "Arcane Ice Storm · Sv. 5"
+  ],
+  "helminth": [],
+  "theme": "Helminth gerektirmeyen geniş menzilli Sonar",
+  "why": "Stretch ve Overextended ile Sonar daha geniş bir alana ulaşır. Blind Rage ve Transient Fortitude, Overextended’ın yol açtığı güç kaybını telafi eder.",
+  "play": "Sonar ile düşmanları işaretle. Resonance için işaretli noktalara odaklan. Düşük verimlilik nedeniyle enerjini takip et.",
+  "reviewed": true,
+  "patch": "44.0",
+  "author": "WarframeFlo"
+ },
+ {
+  "id": "5DTEXRd5Ybo",
+  "time": 915,
+  "item": "Banshee Prime",
+  "mods": [
+   {
+    "name": "Worthy Comradery",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Resonance",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Crepuscular · Sv. 5",
+   "Arcane Pistoleer · Sv. 5"
+  ],
+  "helminth": [
+   "1. yetenek → Evade"
+  ],
+  "theme": "Evade ile görünmezken Sonar kullanımı",
+  "why": "Evade görünmezlik sağlar, Primed Continuity ise görünmezliğin süresini uzatır. Sonar’ın menzili sayesinde gruba yaklaşmadan hedefleri işaretleyebilirsin.",
+  "play": "Evade ile görünmez ol. Sonar kullanıp işaretli noktaları hedefle. Görünmezlik sona ermeden güvenli bir konum seç.",
+  "reviewed": true,
+  "patch": "44.0",
+  "author": "WarframeFlo"
+ },
+ {
+  "id": "7OvgQ1fHXLs",
+  "time": 458,
+  "item": "Haalvu",
+  "arcanes": [
+   "Primary Merciless · Sv. 5"
+  ],
+  "theme": "Viral ve Isı etkili kritik vuruşlar",
+  "why": "Malignant Force ve Rime Rounds birlikte Viral oluşturur. Thermite Rounds ayrı bir Isı etkisi ekler. Primed Shred, Critical Delay’in atış hızında yarattığı kaybı azaltır.",
+  "play": "Element modlarını gösterilen sırayla tak. Düşmanları aynı hatta toplayarak Primed Shred’in delip geçme özelliğinden yararlan.",
+  "helminth": [],
+  "reviewed": true,
+  "mods": [
+   {
+    "name": "Galvanized Chamber",
+    "rank": 10
+   },
+   {
+    "name": "Rifle Elementalist",
+    "rank": 5
+   },
+   {
+    "name": "Critical Delay",
+    "rank": 5
+   },
+   {
+    "name": "Malignant Force",
+    "rank": 3
+   },
+   {
+    "name": "Rime Rounds",
+    "rank": 3
+   },
+   {
+    "name": "Thermite Rounds",
+    "rank": 3
+   },
+   {
+    "name": "Vital Sense",
+    "rank": 5
+   },
+   {
+    "name": "Primed Shred",
+    "rank": 10
+   }
+  ],
+  "patch": "44.0",
+  "author": "kyaii"
+ },
+ {
+  "id": "7OvgQ1fHXLs",
+  "time": 473,
+  "item": "Nautilus Prime",
+  "arcanes": [],
+  "theme": "Cordon ile düşmanları bir araya toplama",
+  "why": "Cordon hedefleri bir araya getirir. Manifold Bond, farklı durum etkileri taşıyan düşmanlar öldürüldüğünde yoldaş yeteneklerinin bekleme süresini kısaltabilir.",
+  "play": "Cordon’un topladığı gruba farklı durum etkileri uygula. Bond modlarının koşullarını yoldaşın kalkanı ve silahının kritik şansıyla birlikte kontrol et.",
+  "helminth": [],
+  "reviewed": true,
+  "mods": [
+   {
+    "name": "Cordon",
+    "rank": 5
+   },
+   {
+    "name": "Synth Deconstruct",
+    "rank": 5
+   },
+   {
+    "name": "Reinforced Bond",
+    "rank": 5
+   },
+   {
+    "name": "Tenacious Bond",
+    "rank": 5
+   },
+   {
+    "name": "Coolant Leak",
+    "rank": 3
+   },
+   {
+    "name": "Primed Animal Instinct",
+    "rank": 10
+   },
+   {
+    "name": "Manifold Bond",
+    "rank": 5
+   },
+   {
+    "name": "Enhanced Vitality",
+    "rank": 10
+   },
+   {
+    "name": "Calculated Redirection",
+    "rank": 10
+   },
+   {
+    "name": "Vacuum",
+    "rank": 5
+   }
+  ],
+  "patch": "44.0",
+  "author": "kyaii"
+ },
+ {
+  "item": "Grendel",
+  "id": "9MCyOxBZUUk",
+  "time": 660,
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Catapult",
+    "rank": 3,
+    "type": "exilus"
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Adaptation",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Precision Intensify",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Gastroparesis",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Energy Nexus",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Vitality",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Avenger · Sv. 5",
+   "Molt Augmented · Sv. 5"
+  ],
+  "helminth": [
+   "2. yetenek → Roar"
+  ],
+  "theme": "Roar ile dördüncü yeteneği güçlendirme",
+  "why": "Precision Intensify yalnızca dördüncü yeteneğe güç verir. Blind Rage tüm yetenekleri güçlendirirken enerji maliyetini artırır. Energy Nexus bekleme aralarında enerji toplamaya yardımcı olur.",
+  "play": "Roar kullanıp dördüncü yeteneğini kalabalığa yönelt. Enerji düşerse yeniden kullanmadan önce toparlanmasını bekle.",
+  "reviewed": true,
+  "patch": "44.0",
+  "author": "TheKengineer"
+ },
+ {
+  "item": "Mesa Prime",
+  "id": "ZQys5vnksgw",
+  "time": 850,
+  "mods": [
+   {
+    "name": "Growing Power",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Mesa's Waltz",
+    "rank": 3,
+    "type": "exilus"
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Vitality",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Energy Conversion",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Thermodynamic · Sv. 5"
+  ],
+  "helminth": [
+   "1. yetenek → Ophanim Eyes"
+  ],
+  "theme": "Peacemaker için küre ve durum etkisi desteği",
+  "why": "Energy Conversion bir enerji küresinden sonra kullanacağın yeteneği güçlendirir. Growing Power için önce silahınla durum etkisi uygula. İkisini Peacemaker öncesinde hazırlayabilirsin.",
+  "play": "Savunma yeteneklerini aç. Durum etkisi uygula, enerji küresi al ve ardından Peacemaker kullan.",
+  "reviewed": true,
+  "patch": "45.0",
+  "author": "MHBlacky"
+ },
+ {
+  "item": "Kuva Nukor",
+  "id": "0wCtdPWVNWY",
+  "time": 373,
+  "mods": [
+   {
+    "name": "Galvanized Diffusion",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Galvanized Shot",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Target Cracker",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Pistol Elementalist",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Frostbite",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Pistol Pestilence",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Convulsion",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Lethal Torrent",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Ruinous Extension",
+    "rank": 3,
+    "type": "exilus"
+   }
+  ],
+  "arcanes": [
+   "Secondary Enervate · Sv. 5"
+  ],
+  "helminth": [],
+  "theme": "Manyetik bonusla Viral ve Elektrik",
+  "why": "Frostbite ve Pistol Pestilence Viral oluşturur. Primed Convulsion Elektrik ekler. Galvanized Shot farklı durum etkilerinden yararlanır.",
+  "play": "Videodaki Kuva Nukor’un doğuştan gelen bonusu Manyetik. Element modlarını gösterilen sırayla yerleştir.",
+  "reviewed": true,
+  "patch": "45.0",
+  "author": "kyaii"
+ },
+ {
+  "item": "Regulators Prime",
+  "id": "ZQys5vnksgw",
+  "time": 932,
+  "mods": [
+   {
+    "name": "Galvanized Diffusion",
+    "rank": 10
+   },
+   {
+    "name": "Galvanized Shot",
+    "rank": 10
+   },
+   {
+    "name": "Gunslinger",
+    "rank": 5
+   },
+   {
+    "name": "Pummel",
+    "rank": 5
+   },
+   {
+    "name": "Primed Pistol Gambit",
+    "rank": 10
+   },
+   {
+    "name": "Primed Target Cracker",
+    "rank": 10
+   },
+   {
+    "name": "Sensate Shot",
+    "rank": 5
+   },
+   {
+    "name": "Lethal Torrent",
+    "rank": 5
+   }
+  ],
+  "arcanes": [
+   "Secondary Outburst · Sv. 5"
+  ],
+  "helminth": [],
+  "theme": "Peacemaker için kritik hasar ve atış hızı",
+  "why": "Primed Pistol Gambit kritik şansını, Primed Target Cracker kritik vuruşların hasarını artırır. Gunslinger ve Lethal Torrent birlikte atış hızını yükseltir.",
+  "play": "Secondary Outburst için önce yakın dövüş kombosu biriktir. Sonra Peacemaker’a geç.",
+  "reviewed": true,
+  "patch": "45.0",
+  "author": "MHBlacky"
+ },
+ {
+  "id": "dGd1_SOwTzs",
+  "time": 904,
+  "item": "Rhino Prime",
+  "mods": [
+   {
+    "name": "Dreamer's Bond",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Archon Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Fast Deflection",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Reinforcing Stomp",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [],
+  "helminth": [],
+  "theme": "Stomp ile savunma yenileme",
+  "why": "Reinforcing Stomp sayesinde kalabalığa vurduğunda Iron Skin korumanı yenileyebilirsin. Equilibrium, Blind Rage’in enerji maliyetini dengelemeye yardım eder.",
+  "play": "Iron Skin’i aç. Koruman azaldığında düşmanların arasına girip Rhino Stomp kullan.",
+  "reviewed": true,
+  "patch": "44.0",
+  "author": "iFlynn"
+ },
+ {
+  "id": "dGd1_SOwTzs",
+  "time": 1125,
+  "item": "Dante",
+  "mods": [
+   {
+    "name": "Dreamer's Bond",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Fast Deflection",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Archon Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [],
+  "helminth": [],
+  "theme": "Takıma koruma ve alan hasarı",
+  "why": "Yüksek güç korumayı artırır. Blind Rage enerji tüketimini yükselttiği için Equilibrium ve Archon Flow uzun çatışmalarda önem kazanır.",
+  "play": "Takımını korumak için iki kez Light Verse ve ardından Final Verse kullan. Hasar için iki kez Dark Verse ile aynı sırayı uygula.",
+  "reviewed": true,
+  "patch": "44.0",
+  "author": "iFlynn"
+ },
+ {
+  "id": "dGd1_SOwTzs",
+  "time": 1212,
+  "item": "Cyte-09",
+  "mods": [
+   {
+    "name": "Dreamer's Bond",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Archon Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Message",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Archon Flow",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [],
+  "helminth": [],
+  "theme": "Uzun süreli gizlilik",
+  "why": "Archon Continuity ve Augur Message, Transient Fortitude ile kaybettiğin süreyi telafi eder. Böylece Evade açıkken zayıf nokta vuruşları için daha fazla zamanın olur.",
+  "play": "Seek ile hedefleri bul. Evade açıp zayıf noktalardan öldürerek görünmezliği uzat.",
+  "reviewed": true,
+  "patch": "44.0",
+  "author": "iFlynn"
+ },
+ {
+  "id": "q27_vQcRTz8",
+  "time": 686,
+  "item": "Oraxia",
+  "mods": [
+   {
+    "name": "Summoner's Wrath",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Preparation",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Brood's Oversurge",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Camisado",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "theme": "Geniş alanda örümcek desteği",
+  "why": "Overextended etki alanını büyütürken güç kaybettirir. Blind Rage ve Umbral Intensify bu kaybı dengeler. Summoner’s Wrath çağırdığın birimlerin hasarını artırır.",
+  "play": "Kalabalıkları ağla kontrol et. Örümceklerini aynı gruba yönlendirerek daha fazla hedefe ulaş.",
+  "reviewed": true,
+  "patch": "44.1",
+  "author": "MHBlacky"
+ },
+ {
+  "id": "mja0R8Ng1CA",
+  "time": 307,
+  "item": "Qorvex",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Fused Crucible",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Molt Augmented",
+   "Arcane Universal Fallout"
+  ],
+  "helminth": [],
+  "theme": "Geniş alanda radyasyon zinciri",
+  "why": "Stretch, Augur Reach ve Overextended daha geniş bir alanı kapsar. Güç kaybını Blind Rage ve Umbral Intensify ile azaltırsın.",
+  "play": "Chyrinka Pillar’ı kalabalığın yanına yerleştir. Düşmanları hizalayıp Crucible Blast ile sütuna ve gruba birlikte vur.",
+  "reviewed": true,
+  "patch": "44.0",
+  "author": "kyaii"
+ },
+ {
+  "id": "uq9o2-wRuoA",
+  "time": 343,
+  "item": "Nidus Prime",
+  "mods": [
+   {
+    "name": "Growing Power",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Power Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Fiber",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Parasitic Vitality",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Teeming Virulence",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Persistence",
+   "Arcane Bellicose"
+  ],
+  "helminth": [],
+  "theme": "Mutasyon ve kritik vuruş desteği",
+  "why": "Teeming Virulence ile birden çok düşmana tek seferde vurarak birincil silahının kritik şansını yükseltirsin. Overextended hedefleri birlikte yakalamayı kolaylaştırır.",
+  "play": "Larva ile grupla, Virulence ile gruba vur. Mutasyon biriktirip Parasitic Link’i koru.",
+  "reviewed": true,
+  "patch": "44.1",
+  "author": "MHBlacky"
+ },
+ {
+  "id": "sdLmTAi4oAY",
+  "time": 621,
+  "item": "Frost Prime",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Cold Front",
+    "rank": 3,
+    "type": "exilus"
+   },
+   {
+    "name": "Archon Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Icy Avalanche",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Biting Frost",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Freeze Force",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Truculence",
+   "Arcane Sculptor"
+  ],
+  "helminth": [],
+  "theme": "Dondurarak kritik hasar ve takım koruması",
+  "why": "Icy Avalanche ile aynı anda daha çok hedef yakalamak takımın korumasını artırır. Biting Frost ise donmuş düşmanlara karşı kritik vuruşları güçlendirir.",
+  "play": "Avalanche ile kalabalığı dondur. Donma bitmeden silahınla öncelikli hedeflere odaklan.",
+  "reviewed": true,
+  "patch": "44.1",
+  "author": "iFlynn"
+ },
+ {
+  "id": "BwXgpBPda2c",
+  "time": 318,
+  "item": "Harrow Prime",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Redirection",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Narrow Minded",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Fast Deflection",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Lasting Covenant",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Molt Augmented",
+   "Arcane Crepuscular"
+  ],
+  "helminth": [],
+  "theme": "Kafadan vuruşlarla uzayan Covenant",
+  "why": "Lasting Covenant kafadan öldürmelerle kritik şans etkisini uzatır. Narrow Minded süreyi artırır ama takımına ulaşmak için onlara yakın durman gerekir.",
+  "play": "Covenant açıp hasar em. Kritik bonus başladığında kafadan öldürmelere odaklan.",
+  "reviewed": true,
+  "patch": "44.1",
+  "author": "Brozime"
+ },
+ {
+  "id": "UoQebctdgy8",
+  "time": 624,
+  "item": "Gyre Prime",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Message",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Cathode Current",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Continuity",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Conductive Sphere",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "theme": "Öldürmelerle devam eden elektrik zinciri",
+  "why": "Cathode Current ile Cathode Grace etkinken aldığın öldürmeler Rotorswell süresini uzatır. Stretch ve Augur Reach daha fazla hedefe ulaşmanı sağlar.",
+  "play": "Kalabalığa yaklaşırken Cathode Grace ve Rotorswell aç. Düşman gruplarına Arcsphere gönder.",
+  "reviewed": true,
+  "patch": "44.1",
+  "author": "Brozime"
+ },
+ {
+  "id": "skR7bqsaVe4",
+  "time": 404,
+  "item": "Grendel Prime",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Power Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Hunter Adrenaline",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Gastroparesis",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Umbral Fiber",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Vitality",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Persistence",
+   "Arcane Bellicose"
+  ],
+  "helminth": [],
+  "theme": "Can ve zırh üzerinden enerji kazanımı",
+  "why": "Hunter Adrenaline canına gelen hasarı enerjiye çevirir. Umbral modları can ve zırh sağlarken Arcane Bellicose yüksek candan yararlanır.",
+  "play": "Feast ile düşman yut. Nourish’i etkin tut ve can kaybını takip et.",
+  "reviewed": true,
+  "patch": "44.1",
+  "author": "Brozime"
+ },
+ {
+  "id": "iPL08_jDp1E",
+  "time": 451,
+  "item": "Garuda Prime",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Molt Reconstruct",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "theme": "Geniş alanda can ve enerji döngüsü",
+  "why": "Bloodletting canı enerjiye, Molt Reconstruct ise yetenek harcamalarını tekrar cana dönüştürür. Bu döngü Blind Rage’in yüksek enerji maliyetini karşılamayı kolaylaştırır.",
+  "play": "Önce Dread Mirror ile korun. Enerji için Bloodletting kullan, ardından Seeking Talons ile grubu işaretle.",
+  "reviewed": true,
+  "patch": "44.1",
+  "author": "Brozime"
+ },
+ {
+  "id": "12IOBmqd3H0",
+  "time": 404,
+  "item": "Gara Prime",
+  "mods": [
+   {
+    "name": "Brief Respite",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Fleeting Expertise",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Fury",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "theme": "Cam duvarla alan kontrolü",
+  "why": "Overextended duvarın etki alanını artırırken Fleeting Expertise sık kullanımın maliyetini azaltır. Süre kaybı nedeniyle Splinter Storm’u takip et.",
+  "play": "Splinter Storm aç. Mass Vitrify ile süreyi yenile ve duvarı dışarıdan Shattered Lash ile kır.",
+  "reviewed": true,
+  "patch": "44.1",
+  "author": "Brozime"
+ },
+ {
+  "id": "f83tZHVA-3Y",
+  "time": 930,
+  "item": "Follie",
+  "mods": [
+   {
+    "name": "Dreamer's Bond",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Narrow Minded",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Energy Nexus",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Message",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Precision Intensify",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Flow",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Sculptor",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "theme": "Dördüncü yeteneğe güç ve süre",
+  "why": "Precision Intensify yalnızca dördüncü yeteneği güçlendirir. Overextended ve Augur Reach, Narrow Minded yüzünden azalan menzili geri kazandırır.",
+  "play": "Dördüncü yeteneğini kalabalık gruplara sakla. Energy Nexus’un enerji yenilemesi için kullanımlar arasında zaman bırak.",
+  "reviewed": true,
+  "patch": "44.1",
+  "author": "Brozime"
+ },
+ {
+  "id": "NeRO0bJRnmg",
+  "time": 42,
+  "item": "Lavos Prime",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Narrow Minded",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Message",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Constitution",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Umbral Fiber",
+    "rank": 0,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Valence Formation",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Umbral Vitality",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Blessing",
+   "Arcane Persistence"
+  ],
+  "helminth": [],
+  "theme": "Silaha element aktarma",
+  "why": "Valence Formation, yeteneğe eklediğin elementi silahına da aktarır. Yüksek süre durum etkilerinin daha uzun kalmasına yardımcı olur.",
+  "play": "İstediğin elementi seçip bir yetenek kullan. Silahınla aynı hedeflere saldır. Videoda Umbral Fiber sıfır seviyede.",
+  "reviewed": true,
+  "patch": "44.1",
+  "author": "Brozime"
+ },
+ {
+  "id": "gW8H4aS9bVE",
+  "time": 355,
+  "item": "Baruuk Prime",
+  "mods": [
+   {
+    "name": "Growing Power",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Reactive Storm",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Elusive Retribution",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Precision Intensify",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Adaptation",
+    "rank": 8,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Concentration",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "theme": "Serene Storm için saldırı gücü",
+  "why": "Precision Intensify dördüncü yeteneği güçlendirir. Reactive Storm saldırıların düşmanın zayıflığına uyum sağlamasına yardım eder.",
+  "play": "Elude ile saldırılardan kaçın. Kısıtlama azaldığında Serene Storm açıp kalabalığa yönel.",
+  "reviewed": true,
+  "patch": "44.0",
+  "author": "WarframeFlo"
+ },
+ {
+  "id": "gW8H4aS9bVE",
+  "time": 1694,
+  "item": "Vauban Prime",
+  "mods": [
+   {
+    "name": "Growing Power",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Adaptation",
+    "rank": 8,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Tesla Bank",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Circumvent",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "theme": "Tesla Bank ile zincirleme alan hasarı",
+  "why": "Tesla Bank işaretli hedefte biriken hasarı çevresine aktarır. Archon Stretch ve Augur Reach ile daha geniş alanı kontrol edebilirsin.",
+  "play": "Vortex ile düşmanları topla. Tesla Nervos’un tutunduğu hedefi önce öldür.",
+  "reviewed": true,
+  "patch": "44.0",
+  "author": "WarframeFlo"
+ },
+ {
+  "id": "gW8H4aS9bVE",
+  "time": 1582,
+  "item": "Nokko",
+  "mods": [
+   {
+    "name": "Growing Power",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Coaction Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Archon Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Reroot Rampage",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Fast Deflection",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Crepuscular",
+   "Arcane Camisado"
+  ],
+  "helminth": [],
+  "theme": "Reroot ile ek destek",
+  "why": "Reroot Rampage küre topladığında ek destek sağlar. Archon Continuity, Transient Fortitude ile kaybettiğin süreyi dengeler.",
+  "play": "Reroot kürelerini düzenli topla. Stretch ve Augur Reach’in sağladığı menzille farklı grupları aynı alanda tut.",
+  "reviewed": true,
+  "patch": "44.0",
+  "author": "WarframeFlo"
+ },
+ {
+  "id": "zU7z5wwOEpk",
+  "time": 724,
+  "item": "Koumei",
+  "mods": [
+   {
+    "name": "Brief Respite",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Archon Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Omikuji's Fortune",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Fast Deflection",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Kumihimo Loading",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Sculptor",
+   "Arcane Circumvent"
+  ],
+  "helminth": [],
+  "theme": "Geniş alanda durum etkileri",
+  "why": "Overextended ve Archon Stretch ile iplerin kapsadığı alan genişler. Blind Rage menzil uğruna kaybettiğin gücü geri kazandırır.",
+  "play": "Kumihimo’yu düşmanların geçeceği dar alanlara yerleştir. Omikuji görevlerini çatışma sırasında tamamla.",
+  "reviewed": true,
+  "patch": "44.1",
+  "author": "WarframeFlo"
+ },
+ {
+  "id": "oh5dNZqHuRk",
+  "time": 1096,
+  "item": "Jade",
+  "mods": [
+   {
+    "name": "Growing Power",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Aerodynamic",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Aviator",
+    "rank": 3,
+    "type": "exilus"
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Vitality",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Message",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Blazing Glory",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Energize",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "theme": "Havada hasar azaltma",
+  "why": "Aerodynamic ve Aviator havadayken aldığın hasarı azaltır. Primed Flow, uçuş sırasında kullanabileceğin enerji havuzunu büyütür.",
+  "play": "Light’s Judgment ile düşmanları işaretle. Glory on High ile havalanıp işaretli gruplara odaklan.",
+  "reviewed": true,
+  "patch": "45.0",
+  "author": "MHBlacky"
+ },
+ {
+  "id": "zU7z5wwOEpk",
+  "time": 466,
+  "item": "Oberon Prime",
+  "mods": [
+   {
+    "name": "Growing Power",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Preparation",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Hallowed Eruption",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Universal Fallout",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "theme": "Hallowed Ground ile alan hasarı",
+  "why": "Hallowed Eruption, kalan süreyi tek seferde hasara dönüştürmeni sağlar. Primed Continuity süreyi, Overextended ve Stretch alanı artırır.",
+  "play": "Düşmanların toplandığı yere Hallowed Ground yerleştir. Patlamayı hedefler alandan ayrılmadan tetikle.",
+  "reviewed": true,
+  "patch": "44.1",
+  "author": "WarframeFlo"
+ },
+ {
+  "id": "G8rchhlPKts",
+  "time": 515,
+  "item": "Kullervo Prime",
+  "mods": [
+   {
+    "name": "Steel Charge",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Preparation",
+    "rank": 7,
+    "type": "exilus"
+   },
+   {
+    "name": "Savage Silence",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Narrow Minded",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Volatile Recompense",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Concentration",
+   "Arcane Strike"
+  ],
+  "helminth": [
+   "Silence"
+  ],
+  "theme": "Silence ile yakın dövüş",
+  "why": "Savage Silence için Helminth üzerinden Silence gerekir. Narrow Minded, Silence süresini uzatırken etki alanını daraltır.",
+  "play": "Silence açıp hedeflere yaklaş. Sersemleyen düşmanlarda bitirici saldırı fırsatlarını değerlendir.",
+  "reviewed": true,
+  "patch": "45.0",
+  "author": "kyaii"
+ },
+ {
+  "id": "0wCtdPWVNWY",
+  "time": 295,
+  "item": "Dagath",
+  "author": "kyaii",
+  "patch": "45.0",
+  "mods": [
+   {
+    "name": "Elemental Focus",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Rakhali's Charge",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Spectral Spirit",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Archon Vitality",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Bellicose",
+   "Arcane Velocity"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "12IOBmqd3H0",
+  "time": 435,
+  "item": "Gara Prime",
+  "author": "Brozime",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Brief Respite",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Energy Nexus",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Fury",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "27105pDhW5w",
+  "time": 222,
+  "item": "Narin",
+  "author": "iFlynn",
+  "patch": "44.0",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Ice Spring",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Ice Storm",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "pair"
+ },
+ {
+  "id": "27105pDhW5w",
+  "time": 509,
+  "item": "Narin",
+  "author": "iFlynn",
+  "patch": "44.0",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Ice Spring",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Precision Intensify",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Ice Storm",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "5yBqBNXwjC4",
+  "time": 255,
+  "item": "Kuva Sobek",
+  "author": "iFlynn",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Galvanized Hell",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Galvanized Savvy",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Cleanse Orokin",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Shotgun Barrage",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Ravage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Acid Shells",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Shotgun Elementalist",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Charged Shell",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Vigilante Supplies",
+    "rank": 5,
+    "type": "exilus"
+   }
+  ],
+  "arcanes": [
+   "Primary Deadhead"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "9k14sLsAwnY",
+  "time": 2726,
+  "item": "Narin",
+  "author": "iFlynn",
+  "patch": "44.0",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Ice Spring",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Ice Storm",
+   "Arcane Truculence"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "cYKI7Bv6BjQ",
+  "time": 75,
+  "item": "Inaros Prime",
+  "author": "MHBlacky",
+  "patch": "45.0",
+  "mods": [
+   {
+    "name": "Physique",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Preparation",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Vitality",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Gladiator Resolve",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Fiber",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Vigor",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Carnis Carapace",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Grace",
+   "Arcane Persistence"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "dGd1_SOwTzs",
+  "time": 735,
+  "item": "Mag Prime",
+  "author": "iFlynn",
+  "patch": "44.0",
+  "mods": [
+   {
+    "name": "Dreamer's Bond",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Archon Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Magnetized Discharge",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Fracturing Crush",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "dGd1_SOwTzs",
+  "time": 823,
+  "item": "Volt Prime",
+  "author": "iFlynn",
+  "patch": "44.0",
+  "mods": [
+   {
+    "name": "Dreamer's Bond",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Shock Trooper",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Fast Deflection",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Archon Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "pair"
+ },
+ {
+  "id": "e70dMOI6yVw",
+  "time": 714,
+  "item": "Banshee Prime",
+  "author": "TheKengineer",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Health Conversion",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Vitality",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Resonance",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Adaptation",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Blessing",
+   "Arcane Guardian"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "E7tOib2tIPg",
+  "time": 286,
+  "item": "Cedo Prime",
+  "author": "kyaii",
+  "patch": "45.0",
+  "mods": [
+   {
+    "name": "Galvanized Hell",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Galvanized Savvy",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Chilling Reload",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Toxic Barrage",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Charged Shell",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Ravage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Critical Deceleration",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Magnetic Strafe",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Primary Blight"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "f83tZHVA-3Y",
+  "time": 951,
+  "item": "Follie",
+  "author": "Brozime",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Energy Nexus",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Secrets",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Archon Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Precision Intensify",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Sculptor",
+   "Molt Augmented"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "hou9-DkmpA0",
+  "time": 187,
+  "item": "Ember Prime",
+  "author": "iFlynn",
+  "patch": "44.0",
+  "mods": [
+   {
+    "name": "Brief Respite",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Precision Intensify",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Fireball Frenzy",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Fast Deflection",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Shock Trooper",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Aegis",
+   "Arcane Strike"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "io-g-MgtktU",
+  "time": 1137,
+  "item": "Fulmin Prime",
+  "author": "TheKengineer",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Galvanized Scope",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Galvanized Chamber",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Magnetic Capacity",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Galvanized Aptitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stormbringer",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Vital Sense",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Critical Delay",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Bladed Rounds",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Terminal Velocity",
+    "rank": 3,
+    "type": "exilus"
+   }
+  ],
+  "arcanes": [
+   "Primary Deadhead"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "lKYf-_KICxM",
+  "time": 603,
+  "item": "Afentis Prime",
+  "author": "TheKengineer",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Magnetic Capacity",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Rime Rounds",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Critical Delay",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Vital Sense",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Galvanized Scope",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Serration",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Firestorm",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Galvanized Chamber",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Primary Compression"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "pair"
+ },
+ {
+  "id": "NeRO0bJRnmg",
+  "time": 85,
+  "item": "Dual Ichor",
+  "author": "Brozime",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Swirling Tiger",
+    "rank": 3,
+    "type": "stance"
+   },
+   {
+    "name": "Discipline's Merit",
+    "rank": 3,
+    "type": "exilus"
+   },
+   {
+    "name": "Melee Elementalist",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Galvanized Reflex",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Corrupt Charge",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Spoiled Strike",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Magnetic Rush",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Smite Infested",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Pressure Point",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Lasting Sting",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Melee Vortex"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "oh5dNZqHuRk",
+  "time": 618,
+  "item": "Dagath",
+  "author": "MHBlacky",
+  "patch": "45.0",
+  "mods": [
+   {
+    "name": "Growing Power",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Health Conversion",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Precision Intensify",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Rakhali's Charge",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Spectral Spirit",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Bellicose",
+   "Arcane Persistence"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "oh5dNZqHuRk",
+  "time": 864,
+  "item": "Gauss Prime",
+  "author": "MHBlacky",
+  "patch": "45.0",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Message",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Redline Barrage",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Fast Deflection",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Arachne",
+   "Arcane Aegis"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "svOIc9z_ags",
+  "time": 125,
+  "item": "Banshee Prime",
+  "author": "iFlynn",
+  "patch": "44.0",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Gaseous Quake",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Sculptor",
+   "Arcane Energize"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "T64_RuwuLy8",
+  "time": 405,
+  "item": "Rakta Dark Dagger",
+  "author": "iFlynn",
+  "patch": "44.0",
+  "mods": [
+   {
+    "name": "Homing Fang",
+    "rank": 3,
+    "type": "stance"
+   },
+   {
+    "name": "Discipline's Merit",
+    "rank": 3,
+    "type": "exilus"
+   },
+   {
+    "name": "Virulent Scourge",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Volcanic Edge",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Condition Overload",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Weeping Wounds",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Reach",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Smite Grineer",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Galvanized Elementalist",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Shocking Touch",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Melee Influence"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "uq9o2-wRuoA",
+  "time": 1533,
+  "item": "Balefire Charger Prime",
+  "author": "MHBlacky",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Galvanized Diffusion",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Hornet Strike",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Lethal Torrent",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Fulmination",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Expel Grineer",
+    "rank": 9,
+    "type": ""
+   },
+   {
+    "name": "Primed Target Cracker",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Convulsion",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Pathogen Rounds",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Secondary Enervate"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "u_O3ObkmXvs",
+  "time": 232,
+  "item": "Equinox Prime",
+  "author": "iFlynn",
+  "patch": "44.0",
+  "mods": [
+   {
+    "name": "Brief Respite",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Primed Sure Footed",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Vigilante Vigor",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Fleeting Expertise",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Fast Deflection",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Rolling Guard",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Molt Augmented",
+   "Arcane Aegis"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "pair"
+ },
+ {
+  "id": "XzN9nxkqln0",
+  "time": 1161,
+  "item": "Latron Prime",
+  "author": "MHBlacky",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Galvanized Chamber",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Critical Delay",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Malignant Force",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Rifle Elementalist",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Vital Sense",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Double Tap",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Bane Of Grineer",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Hammer Shot",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Primary Bulwark"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "pair"
+ },
+ {
+  "id": "z5k0MCtOcVE",
+  "time": 557,
+  "item": "Narin",
+  "author": "TheKengineer",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Ice Spring",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Precision Intensify",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Secrets",
+    "rank": 5,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Energize",
+   "Arcane Ice Storm"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "pair"
+ },
+ {
+  "id": "z5k0MCtOcVE",
+  "time": 681,
+  "item": "Narin",
+  "author": "TheKengineer",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Ice Spring",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Boreal's Hatred",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Constitution",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Fleeting Expertise",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Energize",
+   "Arcane Ice Storm"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "z5k0MCtOcVE",
+  "time": 760,
+  "item": "Narin",
+  "author": "TheKengineer",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Ice Spring",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Stretch",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Amar's Hatred",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Sculptor",
+   "Arcane Ice Storm"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ }
+]

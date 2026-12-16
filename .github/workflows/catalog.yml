@@ -1,0 +1,24 @@
+name: Vesqa video uyumluluk testi
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: windows-2025
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check OCR, WebView2 and one catalog video
+        shell: powershell
+        working-directory: collector
+        run: |
+          $null=[Windows.Media.Ocr.OcrEngine, Windows.Foundation, ContentType=WindowsRuntime]
+          [Windows.Media.Ocr.OcrEngine]::AvailableRecognizerLanguages | ForEach-Object { $_.LanguageTag }
+          ./prepare.ps1
+          $row = (Get-Content ../catalog/builds.json -Raw -Encoding UTF8 | ConvertFrom-Json)[0]
+          $env:Path=(Resolve-Path wv/runtimes/win-x64/native).Path+';'+$env:Path
+          & ./wv/lib/net462/Scan44.exe ($row.id+':'+$row.time)
+          if(!(Get-ChildItem cache -Filter 'frame*.png' | Where-Object Length -gt 18000)){throw 'No playable video frame returned'}
+          'Video capture OK'
