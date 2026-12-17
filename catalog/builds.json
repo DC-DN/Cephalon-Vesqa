@@ -6320,5 +6320,257 @@
   "theme": "Geniş menzilli alan kontrolü",
   "reviewed": true,
   "evidence": "visual"
+ },
+ {
+  "id": "b7RBaTq5S3E",
+  "time": 120,
+  "item": "Latron Prime",
+  "author": "NobuWasTaken",
+  "patch": "45.0",
+  "mods": [
+   {
+    "name": "Malignant Force",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Vile Acceleration",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Galvanized Chamber",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Vital Sense",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Primed Cryo Rounds",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Caustic Induction",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Critical Delay",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Double Tap",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Stabilizer",
+    "rank": 10,
+    "type": "exilus"
+   }
+  ],
+  "arcanes": [
+   "Primary Merciless"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "b7RBaTq5S3E",
+  "time": 270,
+  "item": "Regulators Prime",
+  "author": "NobuWasTaken",
+  "patch": "45.0",
+  "mods": [
+   {
+    "name": "Pistol Pestilence",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Primed Target Cracker",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Convulsion",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Heated Charge",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Galvanized Diffusion",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Galvanized Shot",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Kinbound Gunslinger",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Kinbound Hornet Strike",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Suppress",
+    "rank": 3,
+    "type": "exilus"
+   }
+  ],
+  "arcanes": [
+   "Secondary Fortifier"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "b7RBaTq5S3E",
+  "time": 50,
+  "item": "Mesa Prime",
+  "author": "NobuWasTaken",
+  "patch": "45.0",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Firewalker",
+    "rank": 10,
+    "type": "exilus"
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Muzzle Flash",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Umbral Intensify",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Augur Reach",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Catalyzing Shields",
+    "rank": 3,
+    "type": ""
+   },
+   {
+    "name": "Equilibrium",
+    "rank": 10,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Velocity",
+   "Arcane Hot Shot"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
+ },
+ {
+  "id": "xsTrxKt4wik",
+  "time": 3047,
+  "item": "Voruna Prime",
+  "author": "Draklorn",
+  "patch": "44.1",
+  "mods": [
+   {
+    "name": "Corrosive Projection",
+    "rank": 5,
+    "type": "aura"
+   },
+   {
+    "name": "Power Drift",
+    "rank": 5,
+    "type": "exilus"
+   },
+   {
+    "name": "Overextended",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Transient Fortitude",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Blind Rage",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Precision Intensify",
+    "rank": 5,
+    "type": ""
+   },
+   {
+    "name": "Archon Stretch",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Archon Continuity",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Primed Flow",
+    "rank": 10,
+    "type": ""
+   },
+   {
+    "name": "Prey Of Dynar",
+    "rank": 3,
+    "type": ""
+   }
+  ],
+  "arcanes": [
+   "Arcane Crepuscular",
+   "Arcane Impetus"
+  ],
+  "helminth": [],
+  "reviewed": false,
+  "evidence": "multi"
  }
 ]

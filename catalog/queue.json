@@ -16,201 +16,6 @@
  "jobs": [
   {
    "v": {
-    "id": "UvBo4hUS508",
-    "date": "2026-12-16",
-    "title": "Warframe just NERFED my Excalibur! ...Can we fix this?",
-    "author": "MHBlacky",
-    "seconds": 0,
-    "chapters": [],
-    "short": false
-   },
-   "times": [
-    8,
-    25,
-    50,
-    80,
-    120,
-    160,
-    210,
-    270,
-    330,
-    400,
-    480,
-    600
-   ],
-   "priority": 2
-  },
-  {
-   "v": {
-    "id": "b7RBaTq5S3E",
-    "date": "2026-12-16",
-    "title": "Warframe Maximum Investment - Mesa Prime | Tau",
-    "author": "NobuWasTaken",
-    "seconds": 0,
-    "chapters": [],
-    "short": false
-   },
-   "times": [
-    8,
-    25,
-    50,
-    80,
-    120,
-    160,
-    210,
-    270,
-    330,
-    400,
-    480,
-    600
-   ],
-   "priority": 2
-  },
-  {
-   "v": {
-    "id": "kuhtv2OcY5w",
-    "date": "2026-12-14",
-    "title": "Did the Tau update indirectly solve the Excalibur Problem through buildcrafting?",
-    "author": "Agall",
-    "seconds": 0,
-    "chapters": [
-     [
-      0,
-      "0:00 Intro"
-     ],
-     [
-      72,
-      "1:12 Archon shards not required"
-     ],
-     [
-      150,
-      "2:30 Arcane Persistence, big changes"
-     ],
-     [
-      275,
-      "4:35 Rend Afflictions Exalted Blade, best overall"
-     ],
-     [
-      413,
-      "6:53 The 3 major changes recap, Evasive Recovery"
-     ],
-     [
-      475,
-      "7:55 Fallout Influence with Thermodynamic"
-     ],
-     [
-      548,
-      "9:08 Chromatic Blade and emissive"
-     ],
-     [
-      625,
-      "10:25 Afflictions and Impetus Thermodynamic"
-     ],
-     [
-      735,
-      "12:15 Null Star"
-     ],
-     [
-      800,
-      "13:20 Gas and Bind Afflictions Exalted Blade"
-     ],
-     [
-      915,
-      "15:15 Roar with Arcane Thermodynamic"
-     ],
-     [
-      1034,
-      "17:14 Non-Chromatic Influence Exalted Blade"
-     ],
-     [
-      1125,
-      "18:45 Companions"
-     ],
-     [
-      1275,
-      "21:15 Secondary Targe on Heavy Weapon"
-     ],
-     [
-      1335,
-      "22:15 Daikyu Prime"
-     ],
-     [
-      1410,
-      "23:30 Vesper 77"
-     ],
-     [
-      1498,
-      "24:58 Sepfahn Nikana with Thermodynamic"
-     ],
-     [
-      1565,
-      "26:05 AX-52"
-     ],
-     [
-      1640,
-      "27:20 Mewan Zaw Exodia Brave Assimilation refresh"
-     ],
-     [
-      1935,
-      "32:15 Mewan Zaw Exodia Brave with Careen"
-     ],
-     [
-      1960,
-      "32:40 Subsume options"
-     ],
-     [
-      2225,
-      "37:05 Paris Prime mentioned"
-     ],
-     [
-      2255,
-      "37:35 Gameplay with discussion"
-     ],
-     [
-      2840,
-      "47:20 Recap"
-     ],
-     [
-      2936,
-      "48:56 Arcane Barricade..."
-     ],
-     [
-      3030,
-      "50:30 Arcane Excision"
-     ],
-     [
-      3100,
-      "51:40 Arcane Glacier, Transposition"
-     ],
-     [
-      3200,
-      "53:20 Melee Scourge and Nepheri"
-     ],
-     [
-      3310,
-      "55:10 Conclusion, celebrity cameo"
-     ]
-    ],
-    "short": false
-   },
-   "times": [
-    8,
-    25,
-    50,
-    80,
-    120,
-    160,
-    210,
-    270,
-    330,
-    400,
-    480,
-    600
-   ],
-   "priority": 2
-  },
-  {
-   "v": {
     "id": "XvVO6xO85fM",
     "date": "2026-12-14",
     "title": "KULLERVO | Corufell | Solo Void Cascade Level Cap [9999] | WARFRAME",
@@ -4598,6 +4403,33 @@
     600
    ],
    "priority": 1
+  },
+  {
+   "v": {
+    "id": "UvBo4hUS508",
+    "date": "2026-12-16",
+    "title": "Warframe just NERFED my Excalibur! ...Can we fix this?",
+    "author": "MHBlacky",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2,
+   "attempts": 1
   }
  ],
  "seen": [
@@ -4760,6 +4592,8 @@
   "x168JdDW58E",
   "UU3l3Rq4Xyc",
   "AsEwOt42vag",
-  "7L_8R-IX9WU"
+  "7L_8R-IX9WU",
+  "b7RBaTq5S3E",
+  "kuhtv2OcY5w"
  ]
 }
