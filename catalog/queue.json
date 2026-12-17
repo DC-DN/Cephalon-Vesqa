@@ -13,7 +13,4593 @@
    "date": "2026-09-23"
   }
  ],
- "jobs": [],
+ "jobs": [
+  {
+   "v": {
+    "id": "UvBo4hUS508",
+    "date": "2026-12-16",
+    "title": "Warframe just NERFED my Excalibur! ...Can we fix this?",
+    "author": "MHBlacky",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "b7RBaTq5S3E",
+    "date": "2026-12-16",
+    "title": "Warframe Maximum Investment - Mesa Prime | Tau",
+    "author": "NobuWasTaken",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "kuhtv2OcY5w",
+    "date": "2026-12-14",
+    "title": "Did the Tau update indirectly solve the Excalibur Problem through buildcrafting?",
+    "author": "Agall",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      72,
+      "1:12 Archon shards not required"
+     ],
+     [
+      150,
+      "2:30 Arcane Persistence, big changes"
+     ],
+     [
+      275,
+      "4:35 Rend Afflictions Exalted Blade, best overall"
+     ],
+     [
+      413,
+      "6:53 The 3 major changes recap, Evasive Recovery"
+     ],
+     [
+      475,
+      "7:55 Fallout Influence with Thermodynamic"
+     ],
+     [
+      548,
+      "9:08 Chromatic Blade and emissive"
+     ],
+     [
+      625,
+      "10:25 Afflictions and Impetus Thermodynamic"
+     ],
+     [
+      735,
+      "12:15 Null Star"
+     ],
+     [
+      800,
+      "13:20 Gas and Bind Afflictions Exalted Blade"
+     ],
+     [
+      915,
+      "15:15 Roar with Arcane Thermodynamic"
+     ],
+     [
+      1034,
+      "17:14 Non-Chromatic Influence Exalted Blade"
+     ],
+     [
+      1125,
+      "18:45 Companions"
+     ],
+     [
+      1275,
+      "21:15 Secondary Targe on Heavy Weapon"
+     ],
+     [
+      1335,
+      "22:15 Daikyu Prime"
+     ],
+     [
+      1410,
+      "23:30 Vesper 77"
+     ],
+     [
+      1498,
+      "24:58 Sepfahn Nikana with Thermodynamic"
+     ],
+     [
+      1565,
+      "26:05 AX-52"
+     ],
+     [
+      1640,
+      "27:20 Mewan Zaw Exodia Brave Assimilation refresh"
+     ],
+     [
+      1935,
+      "32:15 Mewan Zaw Exodia Brave with Careen"
+     ],
+     [
+      1960,
+      "32:40 Subsume options"
+     ],
+     [
+      2225,
+      "37:05 Paris Prime mentioned"
+     ],
+     [
+      2255,
+      "37:35 Gameplay with discussion"
+     ],
+     [
+      2840,
+      "47:20 Recap"
+     ],
+     [
+      2936,
+      "48:56 Arcane Barricade..."
+     ],
+     [
+      3030,
+      "50:30 Arcane Excision"
+     ],
+     [
+      3100,
+      "51:40 Arcane Glacier, Transposition"
+     ],
+     [
+      3200,
+      "53:20 Melee Scourge and Nepheri"
+     ],
+     [
+      3310,
+      "55:10 Conclusion, celebrity cameo"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "XvVO6xO85fM",
+    "date": "2026-12-14",
+    "title": "KULLERVO | Corufell | Solo Void Cascade Level Cap [9999] | WARFRAME",
+    "author": "Draklorn",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 Start"
+     ],
+     [
+      896,
+      "14:56 Level 500+"
+     ],
+     [
+      1352,
+      "22:32 Level 1000+"
+     ],
+     [
+      1840,
+      "30:40 Level 2000+"
+     ],
+     [
+      2331,
+      "38:51 Level 5000+"
+     ],
+     [
+      2807,
+      "46:47 Level 9000+"
+     ],
+     [
+      3044,
+      "50:44 End and mission rewards"
+     ],
+     [
+      3137,
+      "52:17 Kullervo Prime"
+     ],
+     [
+      3159,
+      "52:39 Archon Shards"
+     ],
+     [
+      3168,
+      "52:48 Miter (not used this game)"
+     ],
+     [
+      3181,
+      "53:01 Epitaph Prime"
+     ],
+     [
+      3202,
+      "53:22 Corufell Prime"
+     ],
+     [
+      3236,
+      "53:56 Amp mods"
+     ],
+     [
+      3249,
+      "54:09 Drifter Arcanes and Amp Arcanes"
+     ],
+     [
+      3272,
+      "54:32 Nautilus Prime and Helstrum"
+     ],
+     [
+      3317,
+      "55:17 Kullervo Fashion"
+     ],
+     [
+      3353,
+      "55:53 Thanks for watching"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    3240,
+    3247,
+    3255
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "oqdtWSMU450",
+    "date": "2026-12-13",
+    "title": "Warframe Maximum Investment - Kullervo Prime | Tau",
+    "author": "NobuWasTaken",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "K3z8YEJ66P0",
+    "date": "2026-12-13",
+    "title": "Kullervo Prime is the STRONGEST Melee Frame!",
+    "author": "Weazel",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 - 00:13 Intro"
+     ],
+     [
+      13,
+      "00:13 - 00:33 Kullervo Prime Fashion Frame"
+     ],
+     [
+      33,
+      "00:33 - 01:11 Passive"
+     ],
+     [
+      71,
+      "01:11 - 02:08 Wrathful Advance"
+     ],
+     [
+      128,
+      "02:08 - 03:11 Recompence"
+     ],
+     [
+      191,
+      "03:11 - 03:53 Collective Course"
+     ],
+     [
+      233,
+      "03:53 - 04:24 Storm of Ukko"
+     ],
+     [
+      264,
+      "04:24 - 05:04 Helminth Abilities"
+     ],
+     [
+      304,
+      "05:04 - 06:16 Main Kullervo Build"
+     ],
+     [
+      376,
+      "06:16 - 07:11 Second Kullervo Build (alt builds)"
+     ],
+     [
+      431,
+      "07:11 - 07:46 Archon Shards"
+     ],
+     [
+      466,
+      "07:46 - 08:05 Focus School"
+     ],
+     [
+      485,
+      "08:05 - 09:21 Companion"
+     ],
+     [
+      561,
+      "09:21 - 11:23 Weapons"
+     ],
+     [
+      683,
+      "11:23 - 11:52 How to play Kullervo"
+     ],
+     [
+      712,
+      "11:52 - 12:20 Outro"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    308,
+    315,
+    323,
+    380,
+    387,
+    395
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "yWs5dVAIbEM",
+    "date": "2026-12-12",
+    "title": "Arcane Thermodynamic: Three ways to run it on Excalibur! Radial Javelin damage is finally viable.",
+    "author": "Agall",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      30,
+      "0:30 Fallout Influence gameplay demo"
+     ],
+     [
+      214,
+      "3:34 How Arcane Thermodynamic works"
+     ],
+     [
+      345,
+      "5:45 Fallout Influence Exalted Blade build"
+     ],
+     [
+      450,
+      "7:30 Fallout Influence Excalibur build"
+     ],
+     [
+      570,
+      "9:30 Thermodynamic with Impetus and Afflictions variation"
+     ],
+     [
+      740,
+      "12:20 Fast Deflection and Vigilante Vigor with Slash Dash"
+     ],
+     [
+      805,
+      "13:25 Archon shards are consistent"
+     ],
+     [
+      825,
+      "13:45 Influence versus Afflictions builds"
+     ],
+     [
+      874,
+      "14:34 Persistence Nikana Zaw with Thermodynamic"
+     ],
+     [
+      967,
+      "16:07 Excalibur Umbra Sentience bugs discussion"
+     ],
+     [
+      1080,
+      "18:00 Persistence Exalted Blade build"
+     ],
+     [
+      1112,
+      "18:32 Daikyu Prime, potential new mod with magnetic"
+     ],
+     [
+      1145,
+      "19:05 Sepfahn Nikana Zaw electric influence exodia contagion"
+     ],
+     [
+      1385,
+      "23:05 Companions with Thermodynamic"
+     ],
+     [
+      1455,
+      "24:15 Gameplay with Persistence variation start"
+     ],
+     [
+      1580,
+      "26:20 Exodia Contagion's direct hit looks to apply Rend"
+     ],
+     [
+      1980,
+      "33:00 Recap"
+     ],
+     [
+      2020,
+      "33:40 Subsume options with Thermodynamic"
+     ],
+     [
+      2228,
+      "37:08 Current progress of new mods/arcanes"
+     ],
+     [
+      2357,
+      "39:17 Conclusion"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    349,
+    356,
+    364,
+    454,
+    461,
+    469,
+    829,
+    836,
+    844,
+    1084,
+    1091,
+    1099
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "KSnd_4TWb8I",
+    "date": "2026-12-11",
+    "title": "The NEW Warframe Brysko is INSANE in Tau!",
+    "author": "Weazel",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 - 00:28 Intro"
+     ],
+     [
+      28,
+      "00:28 - 00:53 Brysko Fashion Frame"
+     ],
+     [
+      53,
+      "00:53 - 01:35 Where to farm Brysko"
+     ],
+     [
+      95,
+      "01:35 - 02:23 Passive"
+     ],
+     [
+      143,
+      "02:23 - 03:15 Deadman's Hand"
+     ],
+     [
+      195,
+      "03:15 - 03:48 Takedown"
+     ],
+     [
+      228,
+      "03:48 - 04:04 Helminth Ability"
+     ],
+     [
+      244,
+      "04:04 - 05:22 Blood Gambit"
+     ],
+     [
+      322,
+      "05:22 - 07:45 Corecracker"
+     ],
+     [
+      465,
+      "07:45 - 09:02 Main Brysko Build"
+     ],
+     [
+      542,
+      "09:02 - 10:05 Helminth Build"
+     ],
+     [
+      605,
+      "10:05 - 11:24 Corecracker Build"
+     ],
+     [
+      684,
+      "11:24 - 12:42 Laika Build"
+     ],
+     [
+      762,
+      "12:42 - 13:35 Stena Zix Build"
+     ],
+     [
+      815,
+      "13:35 - 14:41 Archon Shards"
+     ],
+     [
+      881,
+      "14:41 - 15:13 Focus School"
+     ],
+     [
+      913,
+      "15:13 - 16:10 Companions & &quot;Weapons&quot;"
+     ],
+     [
+      970,
+      "16:10 - 17:11 How to play Brysko"
+     ],
+     [
+      1031,
+      "17:11 - 17:35 Final Opinion & Outro"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    469,
+    476,
+    484,
+    546,
+    553,
+    561,
+    609,
+    616,
+    624,
+    688,
+    695,
+    703
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "YY6nGkzHY7c",
+    "date": "2026-12-11",
+    "title": "BRYSKO | Corecracker | Solo Void Cascade Level Cap [9999] | WARFRAME",
+    "author": "Draklorn",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 Start"
+     ],
+     [
+      880,
+      "14:40 Level 500+"
+     ],
+     [
+      1523,
+      "25:23 Level 1000+"
+     ],
+     [
+      1981,
+      "33:01 Level 2000+"
+     ],
+     [
+      2483,
+      "41:23 Level 5000+"
+     ],
+     [
+      2862,
+      "47:42 Level 9000+"
+     ],
+     [
+      3070,
+      "51:10 End and mission rewards"
+     ],
+     [
+      3158,
+      "52:38 Brysko"
+     ],
+     [
+      3184,
+      "53:04 Archon Shards"
+     ],
+     [
+      3193,
+      "53:13 Miter (not used this game)"
+     ],
+     [
+      3204,
+      "53:24 Epitaph Prime (not used this game)"
+     ],
+     [
+      3217,
+      "53:37 Magistar (for Entropic Eximus)"
+     ],
+     [
+      3244,
+      "54:04 Laika"
+     ],
+     [
+      3264,
+      "54:24 Stena-Zix"
+     ],
+     [
+      3282,
+      "54:42 Corecracker"
+     ],
+     [
+      3308,
+      "55:08 Amp mods"
+     ],
+     [
+      3322,
+      "55:22 Drifter Arcanes and Amp Arcanes"
+     ],
+     [
+      3345,
+      "55:45 Nautilus Prime and Tazicor"
+     ],
+     [
+      3386,
+      "56:26 Brysko Fashion"
+     ],
+     [
+      3422,
+      "57:02 Thanks for watching"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    3312,
+    3319,
+    3327
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "ZsO2EOnkiNQ",
+    "date": "2026-12-10",
+    "title": "Warframe Maximum Investment - Brysko | Tau",
+    "author": "NobuWasTaken",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "YC_jAnDKxtU",
+    "date": "2026-12-05",
+    "title": "Warframe Maximum Investment - Wisp Prime (200+ KPM) | Iceblade of Narin",
+    "author": "NobuWasTaken",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "z_W09wDCSDM",
+    "date": "2026-12-04",
+    "title": "NYX | Assimilate | Solo Void Cascade Level Cap [9999] | WARFRAME",
+    "author": "Draklorn",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 Start"
+     ],
+     [
+      568,
+      "09:28 Level 500+"
+     ],
+     [
+      1026,
+      "17:06 Level 1000+"
+     ],
+     [
+      1479,
+      "24:39 Level 2000+"
+     ],
+     [
+      1932,
+      "32:12 Level 5000+"
+     ],
+     [
+      2381,
+      "39:41 Level 9000+"
+     ],
+     [
+      2639,
+      "43:59 End and mission rewards"
+     ],
+     [
+      2711,
+      "45:11 Nyx Prime"
+     ],
+     [
+      2734,
+      "45:34 Archon Shards"
+     ],
+     [
+      2741,
+      "45:41 Coda Bassocyst"
+     ],
+     [
+      2767,
+      "46:07 Epitaph Prime"
+     ],
+     [
+      2785,
+      "46:25 Magistar (for Entropic Eximus)"
+     ],
+     [
+      2817,
+      "46:57 Amp mods"
+     ],
+     [
+      2831,
+      "47:11 Drifter Arcanes and Amp Arcanes"
+     ],
+     [
+      2851,
+      "47:31 Oloro MOA and Tazicor"
+     ],
+     [
+      2889,
+      "48:09 Nyx Fashion"
+     ],
+     [
+      2921,
+      "48:41 Thanks for watching"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    2821,
+    2828,
+    2836
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "eA4fgyqwxig",
+    "date": "2026-12-01",
+    "title": "Excalibur shield recharge tech with beginner friendly Steel Path viable no Prime mod alternative",
+    "author": "Agall",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      50,
+      "0:50 Archon shards optional"
+     ],
+     [
+      98,
+      "1:38 Explaining the tech"
+     ],
+     [
+      258,
+      "4:18 Peak Exalted Blade build right now"
+     ],
+     [
+      354,
+      "5:54 Radial Blind is actually good"
+     ],
+     [
+      410,
+      "6:50 Non-Primed no archon shard normal Excalibur"
+     ],
+     [
+      507,
+      "8:27 Exalted Blade"
+     ],
+     [
+      620,
+      "10:20 Gameplay with non-Primed variation in Steel Path"
+     ],
+     [
+      1062,
+      "17:42 Recap"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    262,
+    269,
+    277
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "sJ_nst_AehQ",
+    "date": "2026-11-27",
+    "title": "New combined damage types theorycrafting for Excalibur, melee, and companions. Tau update Dec 9th!",
+    "author": "Agall",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Tau mods and IPS changes"
+     ],
+     [
+      100,
+      "1:40 Bind (impact)"
+     ],
+     [
+      162,
+      "2:42 Marrow (puncture)"
+     ],
+     [
+      285,
+      "4:45 Rend (slash)"
+     ],
+     [
+      400,
+      "6:40 Melee theorycrafting"
+     ],
+     [
+      525,
+      "8:45 Companion theorycrafting"
+     ],
+     [
+      625,
+      "10:25 New arcanes speculation"
+     ],
+     [
+      672,
+      "11:12 Conclusion"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    4,
+    11,
+    19
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "Q0DW-yJoomg",
+    "date": "2026-11-27",
+    "title": "GARA | Shattered Lash | Solo Void Cascade Level Cap [9999] | WARFRAME",
+    "author": "Draklorn",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 Start"
+     ],
+     [
+      538,
+      "08:58 Level 500+"
+     ],
+     [
+      930,
+      "15:30 Level 1000+"
+     ],
+     [
+      1348,
+      "22:28 Level 2000+"
+     ],
+     [
+      1780,
+      "29:40 Level 5000+"
+     ],
+     [
+      2258,
+      "37:38 Level 9000+"
+     ],
+     [
+      2426,
+      "40:26 End and mission rewards"
+     ],
+     [
+      2506,
+      "41:46 Gara Prime"
+     ],
+     [
+      2528,
+      "42:08 Archon Shards"
+     ],
+     [
+      2536,
+      "42:16 Miter (not used this game)"
+     ],
+     [
+      2554,
+      "42:34 Epitaph Prime"
+     ],
+     [
+      2573,
+      "42:53 Praedos (not used this game)"
+     ],
+     [
+      2592,
+      "43:12 Shattered Lash Prime"
+     ],
+     [
+      2610,
+      "43:30 Amp mods"
+     ],
+     [
+      2624,
+      "43:44 Drifter Arcanes and Amp Arcanes"
+     ],
+     [
+      2643,
+      "44:03 Larkspur Prime (not used this game)"
+     ],
+     [
+      2657,
+      "44:17 Dethcube Prime and Tazicor"
+     ],
+     [
+      2690,
+      "44:50 Gara Fashion"
+     ],
+     [
+      2724,
+      "45:24 Thanks for watching"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    2614,
+    2621,
+    2629
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "rr0GKo4BzVQ",
+    "date": "2026-11-25",
+    "title": "Forum Bug Report: Abnormal shield mechanics while Slash Dashing on Excalibur full testing",
+    "author": "Agall",
+    "seconds": 0,
+    "chapters": [
+     [
+      196,
+      "3:16.43 Slash Dash start at 20 shields"
+     ],
+     [
+      206,
+      "3:26.32 Full shield at 1554"
+     ],
+     [
+      213,
+      "3:33.30 Slash Dash from health damage"
+     ],
+     [
+      214,
+      "3:34.03 3 shields"
+     ],
+     [
+      216,
+      "3:36.35 350 shields"
+     ],
+     [
+      219,
+      "3:39.10 Slash Dash from health damage"
+     ],
+     [
+      220,
+      "3:40.27 10 shields"
+     ],
+     [
+      222,
+      "3:42.67 398 shields"
+     ],
+     [
+      225,
+      "3:45.65 13 shields"
+     ],
+     [
+      235,
+      "3:55.30 1544 shields"
+     ],
+     [
+      246,
+      "4:06.95 12 shields"
+     ],
+     [
+      250,
+      "4:10.87 629 shields"
+     ],
+     [
+      259,
+      "4:19.77 2 shields"
+     ],
+     [
+      269,
+      "4:29.22 1554 shields"
+     ],
+     [
+      290,
+      "4:50.82 Shield gate ends"
+     ],
+     [
+      291,
+      "4:51.45 4 shields with 1 second slash"
+     ],
+     [
+      291,
+      "4:51.68 62 shields with no slash proc"
+     ],
+     [
+      298,
+      "4:58.15 1553 shields"
+     ],
+     [
+      304,
+      "5:04.63 12 shields"
+     ],
+     [
+      313,
+      "5:13.77 1457 shields"
+     ],
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      66,
+      "1:06 Build setup"
+     ],
+     [
+      143,
+      "2:23 Testing start"
+     ],
+     [
+      331,
+      "5:31 Recap"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    70,
+    77,
+    85
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "BCASTezig6c",
+    "date": "2026-11-21",
+    "title": "Warframe Maximum Investment - Vauban Prime | Iceblade of Narin",
+    "author": "NobuWasTaken",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "Gx_lCDL1dJ4",
+    "date": "2026-11-20",
+    "title": "CHROMA | Xoris | Solo Void Cascade Level Cap [9999] | WARFRAME",
+    "author": "Draklorn",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 Start"
+     ],
+     [
+      587,
+      "09:47 Level 500+"
+     ],
+     [
+      985,
+      "16:25 Level 1000+"
+     ],
+     [
+      1381,
+      "23:01 Level 2000+"
+     ],
+     [
+      1796,
+      "29:56 Level 5000+"
+     ],
+     [
+      2230,
+      "37:10 Level 9000+"
+     ],
+     [
+      2539,
+      "42:19 End and mission rewards"
+     ],
+     [
+      2650,
+      "44:10 Chroma Prime"
+     ],
+     [
+      2673,
+      "44:33 Archon Shards"
+     ],
+     [
+      2681,
+      "44:41 Miter (not used this game)"
+     ],
+     [
+      2694,
+      "44:54 Epitaph Prime"
+     ],
+     [
+      2713,
+      "45:13 Xoris"
+     ],
+     [
+      2745,
+      "45:45 Amp mods"
+     ],
+     [
+      2759,
+      "45:59 Drifter Arcanes and Amp Arcanes"
+     ],
+     [
+      2781,
+      "46:21 Panzer and Panzer Claws"
+     ],
+     [
+      2806,
+      "46:46 Chroma Fashion"
+     ],
+     [
+      2839,
+      "47:19 Thanks for watching"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    2749,
+    2756,
+    2764
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "HbYC_R1n8Qc",
+    "date": "2026-11-18",
+    "title": "Discussing in detail: Current Excalibur with beginner friendly options, Shield gating Operator setup",
+    "author": "Agall",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      40,
+      "0:40 No Primed mods Normal Excalibur and weapons"
+     ],
+     [
+      198,
+      "3:18 Netural rank 3000 standing Sepfahn Zaw build"
+     ],
+     [
+      282,
+      "4:42 Talking trading"
+     ],
+     [
+      320,
+      "5:20 Exalted Blade"
+     ],
+     [
+      380,
+      "6:20 Upgrading to Excalibur Umbra"
+     ],
+     [
+      510,
+      "8:30 Mod acquisition and alternative options"
+     ],
+     [
+      756,
+      "12:36 Arcanes"
+     ],
+     [
+      885,
+      "14:45 Daikyu Prime"
+     ],
+     [
+      1010,
+      "16:50 Kunai Incarnon"
+     ],
+     [
+      1090,
+      "18:10 Other secondaries, it doesn't really matter here"
+     ],
+     [
+      1147,
+      "19:07 Peak Sepfahn Nikana"
+     ],
+     [
+      1427,
+      "23:47 Subsume options, doesn't matter, have fun with it"
+     ],
+     [
+      1530,
+      "25:30 Exalted Blade"
+     ],
+     [
+      1657,
+      "27:37 Panzer for companion"
+     ],
+     [
+      2123,
+      "35:23 Operator"
+     ],
+     [
+      2304,
+      "38:24 Umbra Sentience bugs"
+     ],
+     [
+      2368,
+      "39:28 Back to amp arcanes"
+     ],
+     [
+      2386,
+      "39:46 Naramon Focus School"
+     ],
+     [
+      2520,
+      "42:00 Vexoric setup"
+     ],
+     [
+      2590,
+      "43:10 Shield gating Operator setup"
+     ],
+     [
+      2798,
+      "46:38 Operator gameplay demo"
+     ],
+     [
+      2975,
+      "49:35 Slash Dash and melee combo"
+     ],
+     [
+      3030,
+      "50:30 Nikana stance movement tech"
+     ],
+     [
+      3099,
+      "51:39 Heavy attack aiming with slide"
+     ],
+     [
+      3192,
+      "53:12 Exodia Contagion"
+     ],
+     [
+      3308,
+      "55:08 Daikyu Prime and Kunai"
+     ],
+     [
+      3390,
+      "56:30 Exalted Blade"
+     ],
+     [
+      3525,
+      "58:45 Recap"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    44,
+    51,
+    59,
+    202,
+    209,
+    217,
+    2524,
+    2531,
+    2539,
+    2594,
+    2601,
+    2609
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "FJgPLwYK-8Y",
+    "date": "2026-11-16",
+    "title": "A Viewer Suggested An Atlas Build, It's Incredible - [Warframe]",
+    "author": "KeesieOilcorner",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      63,
+      "1:03 Archon Shards"
+     ],
+     [
+      87,
+      "1:27 Abilities | Passive"
+     ],
+     [
+      105,
+      "1:45 Abilities | Landslide"
+     ],
+     [
+      185,
+      "3:05 Abilities | Well Of Life (Trinity Helminth)"
+     ],
+     [
+      250,
+      "4:10 Abilities | Ore Gaze"
+     ],
+     [
+      276,
+      "4:36 Abilities | Rumblers"
+     ],
+     [
+      290,
+      "4:50 Atlas Build (Modding)"
+     ],
+     [
+      402,
+      "6:42 Well Of Life Is A Team Buff"
+     ],
+     [
+      424,
+      "7:04 Landslide Attack Speed"
+     ],
+     [
+      443,
+      "7:23 Landslide Fist Build (Modding)"
+     ],
+     [
+      486,
+      "8:06 Weapons"
+     ],
+     [
+      542,
+      "9:02 Companion | Panzer (Nautilus Is Bugged)"
+     ],
+     [
+      567,
+      "9:27 Heavy Weapon (Important For Combo Duration)"
+     ],
+     [
+      585,
+      "9:45 Sim Showcase"
+     ],
+     [
+      612,
+      "10:12 Gameplay Showcase"
+     ],
+     [
+      880,
+      "14:40 Outro + Thanks"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    294,
+    301,
+    309,
+    447,
+    454,
+    462
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "8QdaVli7Qxg",
+    "date": "2026-11-16",
+    "title": "Koumei Build You Need to Try Right Now!",
+    "author": "Weazel",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 - 00:31 Intro and Koumei Fashion frame"
+     ],
+     [
+      31,
+      "00:31 - 01:22 Passives"
+     ],
+     [
+      82,
+      "01:22 - 02:38 Kumihimo"
+     ],
+     [
+      158,
+      "02:38 - 04:00 Omikuji"
+     ],
+     [
+      240,
+      "04:00 - 05:07 Omamori"
+     ],
+     [
+      307,
+      "05:07 - 06:01 Bunraku"
+     ],
+     [
+      361,
+      "06:01 - 07:09 Koumei Build"
+     ],
+     [
+      429,
+      "07:09 - 07:30 Beginner Koumei Build"
+     ],
+     [
+      450,
+      "07:30 - 08:10 Archon Shards"
+     ],
+     [
+      490,
+      "08:10 - 08:37 Focus school"
+     ],
+     [
+      517,
+      "08:37 - 09:58 Weapons"
+     ],
+     [
+      598,
+      "09:58 - 10:46 Companion(Mini Nuke)"
+     ],
+     [
+      646,
+      "10:46 - 11:49 How to play Koumei"
+     ],
+     [
+      709,
+      "11:49 - 12:12 Outro"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    365,
+    372,
+    380,
+    433,
+    440,
+    448
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "JF8iPTVwPPE",
+    "date": "2026-11-16",
+    "title": "Alchemy Level Cap (200+ Crucibles) | VALKYR | WARFRAME",
+    "author": "Draklorn",
+    "seconds": 0,
+    "chapters": [
+     [
+      441,
+      "7:21 End and mission rewards"
+     ],
+     [
+      504,
+      "8:24 Valkyr Prime"
+     ],
+     [
+      527,
+      "8:47 Archon Shards"
+     ],
+     [
+      534,
+      "8:54 Valkyr Prime Talons"
+     ],
+     [
+      562,
+      "9:22 Panzer and Panzer Claws"
+     ],
+     [
+      592,
+      "9:52 Thanks for watching"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "JQmPYDfyyCk",
+    "date": "2026-11-15",
+    "title": "Levelcap Grendel Is Actually A Thing Now - [Warframe]",
+    "author": "KeesieOilcorner",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      62,
+      "1:02 What Got Buffed?"
+     ],
+     [
+      126,
+      "2:06 Regurgitate + Gastro Anti-Synergy"
+     ],
+     [
+      199,
+      "3:19 Archon Shards"
+     ],
+     [
+      218,
+      "3:38 Why Roar"
+     ],
+     [
+      237,
+      "3:57 Grendel Build"
+     ],
+     [
+      310,
+      "5:10 How To Scale Max Health Damage"
+     ],
+     [
+      365,
+      "6:05 Companion Build | Shade Prime"
+     ],
+     [
+      420,
+      "7:00 Primary | Higasa"
+     ],
+     [
+      462,
+      "7:42 Secondary | Grimoire"
+     ],
+     [
+      483,
+      "8:03 Melee | Praedos"
+     ],
+     [
+      502,
+      "8:22 Focus School | Unairu"
+     ],
+     [
+      531,
+      "8:51 Amp Modding"
+     ],
+     [
+      556,
+      "9:16 Operator Loadout"
+     ],
+     [
+      578,
+      "9:38 How To Deal With Entropic Eximus"
+     ],
+     [
+      615,
+      "10:15 Levelcap Gameplay Showcase"
+     ],
+     [
+      886,
+      "14:46 Outro + Thanks"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    241,
+    248,
+    256,
+    369,
+    376,
+    384,
+    535,
+    542,
+    550,
+    560,
+    567,
+    575
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "vTpR98Na314",
+    "date": "2026-11-15",
+    "title": "Warframe Maximum Investment - Gyre Prime | Iceblade of Narin",
+    "author": "NobuWasTaken",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "fM2UNxFXLFc",
+    "date": "2026-11-14",
+    "title": "Koumei Keeps Getting Better In Warframe",
+    "author": "KeesieOilcorner",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      69,
+      "1:09 Covering Every Decree From Koumei"
+     ],
+     [
+      81,
+      "1:21 Decree | Shattering Frost"
+     ],
+     [
+      104,
+      "1:44 Decree | Twofold Torment"
+     ],
+     [
+      126,
+      "2:06 Decree | Bombastine's Malice"
+     ],
+     [
+      172,
+      "2:52 Decree | Rising Agony"
+     ],
+     [
+      181,
+      "3:01 Decree | Kexat's Pounce"
+     ],
+     [
+      194,
+      "3:14 Decree | Grim Armory (Infinite Ammo)"
+     ],
+     [
+      246,
+      "4:06 Decree | Between The Eyes"
+     ],
+     [
+      256,
+      "4:16 Decree | Morale Boost"
+     ],
+     [
+      277,
+      "4:37 Decree | Molten Mettle"
+     ],
+     [
+      297,
+      "4:57 Decree | Irresistible Bombardment"
+     ],
+     [
+      339,
+      "5:39 Decree | Vicious Barb"
+     ],
+     [
+      345,
+      "5:45 Decree | Swooping Miasma"
+     ],
+     [
+      367,
+      "6:07 Decree | Stable Stance"
+     ],
+     [
+      382,
+      "6:22 Decree | Fortified Will"
+     ],
+     [
+      431,
+      "7:11 Using A Nidus Specter"
+     ],
+     [
+      457,
+      "7:37 Decree | Smoldering Strike"
+     ],
+     [
+      471,
+      "7:51 Decree | Corrosive Grit"
+     ],
+     [
+      487,
+      "8:07 Decree | Blazing Bombardment"
+     ],
+     [
+      508,
+      "8:28 Decree | Wyrmling's Aid"
+     ],
+     [
+      539,
+      "8:59 Decree | Bounce Back"
+     ],
+     [
+      559,
+      "9:19 Decree | Assassin's Rush"
+     ],
+     [
+      565,
+      "9:25 Decree | Ranger's Reload"
+     ],
+     [
+      599,
+      "9:59 750% Roar Buff"
+     ],
+     [
+      613,
+      "10:13 Decree | Tamm's Fortune"
+     ],
+     [
+      630,
+      "10:30 Decree | Tactical Repositioning"
+     ],
+     [
+      647,
+      "10:47 Decree | Fault Finder"
+     ],
+     [
+      703,
+      "11:43 Decree | Proficient Fighter"
+     ],
+     [
+      713,
+      "11:53 Decree | Nimble Gunner"
+     ],
+     [
+      733,
+      "12:13 Decree | Greedy Heal"
+     ],
+     [
+      754,
+      "12:34 Decree | Storm Caller"
+     ],
+     [
+      799,
+      "13:19 Decree | Duelist's Advantage"
+     ],
+     [
+      826,
+      "13:46 Decree | Temporal Acceleration"
+     ],
+     [
+      854,
+      "14:14 Decree | Sythel's Outburst"
+     ],
+     [
+      894,
+      "14:54 Decree | Sweeping Blow"
+     ],
+     [
+      906,
+      "15:06 Decree | Brimon's Nerve"
+     ],
+     [
+      920,
+      "15:20 Decree | Dueler's Outburst"
+     ],
+     [
+      933,
+      "15:33 Decree | Deadly Momentum"
+     ],
+     [
+      948,
+      "15:48 Decree | Rain Of Vitality"
+     ],
+     [
+      972,
+      "16:12 Decree | Critical Frost"
+     ],
+     [
+      1005,
+      "16:45 Decree | Salted Wound"
+     ],
+     [
+      1011,
+      "16:51 Decree | Marauder's Nerve"
+     ],
+     [
+      1024,
+      "17:04 Decree | Critical Roll"
+     ],
+     [
+      1035,
+      "17:15 Decree | Majestic Strike"
+     ],
+     [
+      1043,
+      "17:23 Decree | Envious Economy"
+     ],
+     [
+      1056,
+      "17:36 Decree | Venomous Touch"
+     ],
+     [
+      1074,
+      "17:54 Decree | Hammer Of Retribution"
+     ],
+     [
+      1094,
+      "18:14 Decree Summary"
+     ],
+     [
+      1159,
+      "19:19 Koumei's Passive (Important)"
+     ],
+     [
+      1203,
+      "20:03 Koumei's Abilities | Kumihimo"
+     ],
+     [
+      1237,
+      "20:37 Koumei's Abilities | Omikuji"
+     ],
+     [
+      1282,
+      "21:22 Koumei's Abilities | Omamori"
+     ],
+     [
+      1327,
+      "22:07 Koumei's Abilities | Roar (Helminth)"
+     ],
+     [
+      1366,
+      "22:46 Gameplay Showcase 2hr Survival"
+     ],
+     [
+      1472,
+      "24:32 Archon Shards"
+     ],
+     [
+      1502,
+      "25:02 Koumei Build"
+     ],
+     [
+      1596,
+      "26:36 Felarx"
+     ],
+     [
+      1629,
+      "27:09 Akarius Prime"
+     ],
+     [
+      1694,
+      "28:14 (Sancti) Magistar Incarnon"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    1506,
+    1513,
+    1521
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "wXG9_02hl4o",
+    "date": "2026-11-13",
+    "title": "OBERON | Jade Stars | Solo Void Cascade Level Cap [9999] | WARFRAME",
+    "author": "Draklorn",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 Start"
+     ],
+     [
+      906,
+      "15:06 Level 500+"
+     ],
+     [
+      1388,
+      "23:08 Level 1000+"
+     ],
+     [
+      1907,
+      "31:47 Level 2000+"
+     ],
+     [
+      2423,
+      "40:23 Level 5000+"
+     ],
+     [
+      2945,
+      "49:05 Level 9000+"
+     ],
+     [
+      3078,
+      "51:18 End and mission rewards"
+     ],
+     [
+      3161,
+      "52:41 Oberon Prime"
+     ],
+     [
+      3183,
+      "53:03 Archon Shards"
+     ],
+     [
+      3193,
+      "53:13 Miter (not used this game)"
+     ],
+     [
+      3205,
+      "53:25 Epitaph Prime"
+     ],
+     [
+      3220,
+      "53:40 Magistar (for Entropic Eximus)"
+     ],
+     [
+      3256,
+      "54:16 Amp mods"
+     ],
+     [
+      3270,
+      "54:30 Drifter Arcanes and Amp Arcanes"
+     ],
+     [
+      3289,
+      "54:49 Panzer and Panzer Claws"
+     ],
+     [
+      3315,
+      "55:15 Oberon Fashion"
+     ],
+     [
+      3346,
+      "55:46 Thanks for watching"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    3260,
+    3267,
+    3275
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "vmRxK-EkRfQ",
+    "date": "2026-11-11",
+    "title": "Breaking Slash Damage In Warframe With Garuda",
+    "author": "KeesieOilcorner",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      34,
+      "0:34 How It Works"
+     ],
+     [
+      105,
+      "1:45 Archon Shards"
+     ],
+     [
+      121,
+      "2:01 Expedite Suffering Optimisation"
+     ],
+     [
+      265,
+      "4:25 Simulacrum Showcase Of Scaling"
+     ],
+     [
+      329,
+      "5:29 Explaining Final Bits Of Garuda Build"
+     ],
+     [
+      413,
+      "6:53 Alternative Version Of The Build"
+     ],
+     [
+      464,
+      "7:44 Weapons Don't Matter"
+     ],
+     [
+      481,
+      "8:01 Grimoire"
+     ],
+     [
+      521,
+      "8:41 Kestrel Prime Acolyte Killer"
+     ],
+     [
+      599,
+      "9:59 Focus School | Unairu"
+     ],
+     [
+      649,
+      "10:49 Companion | Shade Prime / Huras"
+     ],
+     [
+      701,
+      "11:41 Tazicor Companion Weapon"
+     ],
+     [
+      735,
+      "12:15 Final Simulacrum Showcase"
+     ],
+     [
+      781,
+      "13:01 Gameplay Showcase | Mot Survival"
+     ],
+     [
+      890,
+      "14:50 Dread Mirror Still Works"
+     ],
+     [
+      950,
+      "15:50 Bloodletting Tech"
+     ],
+     [
+      978,
+      "16:18 Acolyte Says Hi"
+     ],
+     [
+      1007,
+      "16:47 Tauron Strike Tech"
+     ],
+     [
+      1061,
+      "17:41 Gameplay Showcase | Kappa Disruption"
+     ],
+     [
+      1178,
+      "19:38 Outro + Thanks"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    333,
+    340,
+    348,
+    417,
+    424,
+    432
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "VC1rL8knEP0",
+    "date": "2026-11-09",
+    "title": "Kullervo's Synergy With A Forgotten Weapon - [Warframe]",
+    "author": "KeesieOilcorner",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      85,
+      "1:25 Silva & Aegis + Avenging Truth"
+     ],
+     [
+      139,
+      "2:19 Avenging Truth Damage Calc"
+     ],
+     [
+      200,
+      "3:20 Riven Mod"
+     ],
+     [
+      229,
+      "3:49 How Parry Angle Works"
+     ],
+     [
+      296,
+      "4:56 Parry Angle Bug (Important)"
+     ],
+     [
+      404,
+      "6:44 Silva & Aegis Prime Build Completed"
+     ],
+     [
+      441,
+      "7:21 Secondary Build | Kompressa Prime"
+     ],
+     [
+      461,
+      "7:41 Primary Weapon | Javlok"
+     ],
+     [
+      476,
+      "7:56 Blocking Builds Combo Multiplier"
+     ],
+     [
+      489,
+      "8:09 How To Block Effectively & Passively"
+     ],
+     [
+      519,
+      "8:39 Focus School | Unairu"
+     ],
+     [
+      534,
+      "8:54 Archon Shards"
+     ],
+     [
+      545,
+      "9:05 Kullervo Build"
+     ],
+     [
+      639,
+      "10:39 Companion Build | Panzer Vulpaphyla"
+     ],
+     [
+      658,
+      "10:58 Simulacrum Showcase"
+     ],
+     [
+      730,
+      "12:10 Levelcap Gameplay Solo"
+     ],
+     [
+      881,
+      "14:41 Outro + Thanks"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    408,
+    415,
+    423,
+    445,
+    452,
+    460,
+    480,
+    487,
+    495,
+    549,
+    556,
+    564
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "pWwJ50FNzKc",
+    "date": "2026-11-09",
+    "title": "Dante's Auto-turret Build Is Hilarious - [Warframe]",
+    "author": "KeesieOilcorner",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      53,
+      "0:53 Dante Auto-turret Explained"
+     ],
+     [
+      231,
+      "3:51 Noctua Build (Important)"
+     ],
+     [
+      320,
+      "5:20 Blast Damage Scaling"
+     ],
+     [
+      370,
+      "6:10 New Stuff | Dante Build"
+     ],
+     [
+      442,
+      "7:22 Secondary Build | Scyotid"
+     ],
+     [
+      490,
+      "8:10 Melee Build | Kestrel Prime"
+     ],
+     [
+      545,
+      "9:05 Focus School"
+     ],
+     [
+      547,
+      "9:07 Companion Build | Nautilus Prime"
+     ],
+     [
+      637,
+      "10:37 Primary Weapons"
+     ],
+     [
+      639,
+      "10:39 Simulacrum Showcase"
+     ],
+     [
+      742,
+      "12:22 Gameplay Showcase Infested"
+     ],
+     [
+      905,
+      "15:05 Gameplay Showcase Circulus Survival"
+     ],
+     [
+      1110,
+      "18:30 Outro + Thanks"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    235,
+    242,
+    250,
+    374,
+    381,
+    389,
+    446,
+    453,
+    461,
+    494,
+    501,
+    509
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "gHpMime8OyA",
+    "date": "2026-11-09",
+    "title": "Oraxia's New Augment changes EVERTHING!",
+    "author": "Weazel",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 - 00:26 Intro"
+     ],
+     [
+      26,
+      "00:26 - 00:49 Oraxia Fashionframe"
+     ],
+     [
+      49,
+      "00:49 - 01:05 Passive"
+     ],
+     [
+      65,
+      "01:05 - 01:44 Mercy's Kiss"
+     ],
+     [
+      104,
+      "01:44 - 02:30 Helminth Abilities"
+     ],
+     [
+      150,
+      "02:30 - 03:09 Webbed Inbrace"
+     ],
+     [
+      189,
+      "03:09 - 04:40 Widow's Brood"
+     ],
+     [
+      280,
+      "04:40 - 06:15 Silken Stride"
+     ],
+     [
+      375,
+      "06:15 - 07:26 Base Oraxia Build"
+     ],
+     [
+      446,
+      "07:26 - 08:10 Oraxia Helminth Build 1"
+     ],
+     [
+      490,
+      "08:10 - 08:46 Oraxia Helminth Build 2"
+     ],
+     [
+      526,
+      "08:46 - 09:50 Archon Shards"
+     ],
+     [
+      590,
+      "09:50 - 10:11 Focus school"
+     ],
+     [
+      611,
+      "10:11 - 11:13 Weapons"
+     ],
+     [
+      673,
+      "11:13 - 11:57 Companion"
+     ],
+     [
+      717,
+      "11:57 - 13:15 How to play Oraxia"
+     ],
+     [
+      795,
+      "13:15 - 13:36 Final thoughts"
+     ],
+     [
+      816,
+      "13:36 - 13:52 Outro"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    379,
+    386,
+    394,
+    450,
+    457,
+    465,
+    494,
+    501,
+    509
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "SNdG4wGxxyo",
+    "date": "2026-11-06",
+    "title": "PROTEA | Blaze Artillery | Solo Void Cascade Level Cap [9999] | WARFRAME",
+    "author": "Draklorn",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 Start"
+     ],
+     [
+      725,
+      "12:05 Level 500+"
+     ],
+     [
+      1165,
+      "19:25 Level 1000+"
+     ],
+     [
+      1664,
+      "27:44 Level 2000+"
+     ],
+     [
+      2127,
+      "35:27 Level 5000+"
+     ],
+     [
+      2629,
+      "43:49 Level 9000+"
+     ],
+     [
+      2815,
+      "46:55 End and mission rewards"
+     ],
+     [
+      2885,
+      "48:05 Protea Prime"
+     ],
+     [
+      2902,
+      "48:22 Archon Shards"
+     ],
+     [
+      2912,
+      "48:32 Miter (not used this game)"
+     ],
+     [
+      2924,
+      "48:44 Epitaph Prime"
+     ],
+     [
+      2938,
+      "48:58 Magistar (for Entropic Eximus)"
+     ],
+     [
+      2962,
+      "49:22 Amp mods"
+     ],
+     [
+      2975,
+      "49:35 Drifter Arcanes and Amp Arcanes"
+     ],
+     [
+      2993,
+      "49:53 Nautilus Prime and Tazicor"
+     ],
+     [
+      3020,
+      "50:20 Protea Fashion"
+     ],
+     [
+      3052,
+      "50:52 Thanks for watching"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    2966,
+    2973,
+    2981
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "X-yT-xyeaj4",
+    "date": "2026-11-05",
+    "title": "Melee Gyre Is Incredible, Here's Why - [Warframe]",
+    "author": "KeesieOilcorner",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      19,
+      "0:19 How It Works"
+     ],
+     [
+      77,
+      "1:17 Evade Build"
+     ],
+     [
+      135,
+      "2:15 Omamori Build"
+     ],
+     [
+      185,
+      "3:05 Arcane Fury"
+     ],
+     [
+      208,
+      "3:28 Exilus Mods"
+     ],
+     [
+      238,
+      "3:58 Aura Mods"
+     ],
+     [
+      280,
+      "4:40 Damage Builds"
+     ],
+     [
+      350,
+      "5:50 Primary | Scourge Prime"
+     ],
+     [
+      414,
+      "6:54 Secondary | Kompressa Prime"
+     ],
+     [
+      478,
+      "7:58 Melee Build 1 | Redeemer Prime"
+     ],
+     [
+      521,
+      "8:41 General Melee Modding (Important)"
+     ],
+     [
+      578,
+      "9:38 Heavy Attack Wind-up (Important)"
+     ],
+     [
+      609,
+      "10:09 Heavy Attack Efficiency (Important)"
+     ],
+     [
+      644,
+      "10:44 Blood Rush vs Rivens"
+     ],
+     [
+      706,
+      "11:46 Conductive Sphere BUG (Important)"
+     ],
+     [
+      757,
+      "12:37 More Riven Advice"
+     ],
+     [
+      773,
+      "12:53 Melee Influence"
+     ],
+     [
+      787,
+      "13:07 Melee Build 2 | Ceramic Dagger Incarnon"
+     ],
+     [
+      827,
+      "13:47 Melee Build 3 | Corufell Prime"
+     ],
+     [
+      899,
+      "14:59 Melee Suggestion | Syam"
+     ],
+     [
+      935,
+      "15:35 Melee Suggestion | Hate Incarnon"
+     ],
+     [
+      992,
+      "16:32 Melee Suggestion | Quassus Prime"
+     ],
+     [
+      1064,
+      "17:44 My Favourites"
+     ],
+     [
+      1072,
+      "17:52 Archon Shards"
+     ],
+     [
+      1105,
+      "18:25 Companion | Panzer Vulpaphyla"
+     ],
+     [
+      1144,
+      "19:04 Focus School"
+     ],
+     [
+      1184,
+      "19:44 Melee Build 4 | Quassus Prime (Sleeper Build)"
+     ],
+     [
+      1220,
+      "20:20 Gameplay Showcase | Quassus Prime & Evade Build"
+     ],
+     [
+      1423,
+      "23:43 Gameplay Showcase | Corufell Prime & Omamori Build"
+     ],
+     [
+      1623,
+      "27:03 Gameplay Showcase | Redeemer Prime & Wrathful Advance Build"
+     ],
+     [
+      1774,
+      "29:34 Melee Influence Alternative (!)"
+     ],
+     [
+      1848,
+      "30:48 Outro + Thanks"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    81,
+    88,
+    96,
+    139,
+    146,
+    154,
+    212,
+    219,
+    227,
+    242,
+    249,
+    257
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "btwKqbKgvzU",
+    "date": "2026-10-31",
+    "title": "Warframe Maximum Investment - Nova Prime (300+ KPM) | Iceblade of Narin",
+    "author": "NobuWasTaken",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "7Mw0x2eBMO8",
+    "date": "2026-10-29",
+    "title": "Protea is the ONLY Warframe you need!",
+    "author": "Weazel",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 - 00:49 Intro"
+     ],
+     [
+      49,
+      "00:49 - 01:11 Protea Fashion Frame"
+     ],
+     [
+      71,
+      "01:11 - 01:25 Passive"
+     ],
+     [
+      85,
+      "01:25 - 02:10 Granade Fan"
+     ],
+     [
+      130,
+      "02:10 - 03:09 Blaze Artillary"
+     ],
+     [
+      189,
+      "03:09 - 03:30 Dispensary"
+     ],
+     [
+      210,
+      "03:30 - 04:51 Temporan Anchor"
+     ],
+     [
+      291,
+      "04:51 - 05:15 Helminth 1"
+     ],
+     [
+      315,
+      "05:15 - 05:28 Helminth 2"
+     ],
+     [
+      328,
+      "05:28 - 06:28 Main Protea Prime Build"
+     ],
+     [
+      388,
+      "06:28 - 06:50 Protea Roar Build"
+     ],
+     [
+      410,
+      "06:50 - 07:15 Base Protea Build"
+     ],
+     [
+      435,
+      "07:15 - 07:37 New Player Protea Prime Build"
+     ],
+     [
+      457,
+      "07:37 - 08:12 Archon Shards"
+     ],
+     [
+      492,
+      "08:12 - 08:30 Focus School"
+     ],
+     [
+      510,
+      "08:30 - 08:53 Weapons"
+     ],
+     [
+      533,
+      "08:53 - 09:21 Companion"
+     ],
+     [
+      561,
+      "09:21 - 10:31 Protea Guide"
+     ],
+     [
+      631,
+      "10:31 - 12:00 Is Power strength Needed?"
+     ],
+     [
+      720,
+      "12:00 - 12:35 Final thoughts and Outro"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    332,
+    339,
+    347,
+    392,
+    399,
+    407,
+    414,
+    421,
+    429,
+    439,
+    446,
+    454
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "hdIvdazzooE",
+    "date": "2026-10-23",
+    "title": "Warframe Maximum Investment - Cyte-09 (Level Cap/Level 9999) | Iceblade of Narin",
+    "author": "NobuWasTaken",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "x8vBJU2-VzQ",
+    "date": "2026-10-23",
+    "title": "INAROS | Obex Incarnon | Solo Void Cascade Level Cap [9999] | WARFRAME",
+    "author": "Draklorn",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 Start"
+     ],
+     [
+      1107,
+      "18:27 Level 500+"
+     ],
+     [
+      1547,
+      "25:47 Level 1000+"
+     ],
+     [
+      1974,
+      "32:54 Level 2000+"
+     ],
+     [
+      2373,
+      "39:33 Level 5000+"
+     ],
+     [
+      2826,
+      "47:06 Level 9000+"
+     ],
+     [
+      3039,
+      "50:39 End and mission rewards"
+     ],
+     [
+      3126,
+      "52:06 Inaros Prime"
+     ],
+     [
+      3145,
+      "52:25 Archon Shards"
+     ],
+     [
+      3156,
+      "52:36 Miter (not used this game)"
+     ],
+     [
+      3166,
+      "52:46 Epitaph Prime (not used this game)"
+     ],
+     [
+      3180,
+      "53:00 Prisma Obex"
+     ],
+     [
+      3222,
+      "53:42 Amp Mods"
+     ],
+     [
+      3236,
+      "53:56 Drifter Arcanes and Amp Arcanes"
+     ],
+     [
+      3256,
+      "54:16 Panzer and Panzer Claws"
+     ],
+     [
+      3281,
+      "54:41 Inaros Fashion"
+     ],
+     [
+      3316,
+      "55:16 Thanks for watching"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    3226,
+    3233,
+    3241
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "AkTrE7gdrt0",
+    "date": "2026-10-22",
+    "title": "Moonflesh Farm (1 Hour Eris Survival) | NOVA | Okina Incarnon (266 KPM) | WARFRAME",
+    "author": "Draklorn",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 Start"
+     ],
+     [
+      3655,
+      "1:00:55 55-Minute mark"
+     ],
+     [
+      4071,
+      "1:07:51 End and mission rewards"
+     ],
+     [
+      4131,
+      "1:08:51 Nova Prime"
+     ],
+     [
+      4153,
+      "1:09:13 Archon Shards"
+     ],
+     [
+      4163,
+      "1:09:23 Okina Prime"
+     ],
+     [
+      4204,
+      "1:10:04 Nautilus Prime and Tazicor"
+     ],
+     [
+      4242,
+      "1:10:42 Thanks for watching"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "xAo00xbP_9s",
+    "date": "2026-10-17",
+    "title": "Warframe Maximum Investment - Sevagoth Prime & Shadow Prime | Iceblade of Narin",
+    "author": "NobuWasTaken",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "LoFwhplov_Q",
+    "date": "2026-10-16",
+    "title": "Warframe Epoch Operation: Taubound | Guide | Iceblade of Narin",
+    "author": "NobuWasTaken",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "AJTgX0ZvP8k",
+    "date": "2026-10-16",
+    "title": "GRENDEL | Regurgitate | Solo Void Cascade Level Cap [9999] | WARFRAME",
+    "author": "Draklorn",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 Start"
+     ],
+     [
+      1063,
+      "17:43 Level 500+"
+     ],
+     [
+      1510,
+      "25:10 Level 1000+"
+     ],
+     [
+      1985,
+      "33:05 Level 2000+"
+     ],
+     [
+      2384,
+      "39:44 Level 5000+"
+     ],
+     [
+      2706,
+      "45:06 Level 9000+"
+     ],
+     [
+      2961,
+      "49:21 End and mission rewards"
+     ],
+     [
+      3035,
+      "50:35 Grendel Prime"
+     ],
+     [
+      3058,
+      "50:58 Archon Shards"
+     ],
+     [
+      3067,
+      "51:07 Miter (not used this game)"
+     ],
+     [
+      3079,
+      "51:19 Furis"
+     ],
+     [
+      3116,
+      "51:56 Magistar (for Entropic Eximus)"
+     ],
+     [
+      3145,
+      "52:25 Amp Mods"
+     ],
+     [
+      3158,
+      "52:38 Drifter Arcanes and Amp Arcanes"
+     ],
+     [
+      3178,
+      "52:58 Panzer and Panzer Claws"
+     ],
+     [
+      3200,
+      "53:20 Grendel Fashion"
+     ],
+     [
+      3233,
+      "53:53 Thanks for watching"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    3149,
+    3156,
+    3164
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "EAY9t72TeHI",
+    "date": "2026-10-15",
+    "title": "Warframe Citrine Prime Build | A Hidden GEM!",
+    "author": "Weazel",
+    "seconds": 779,
+    "chapters": [
+     [
+      0,
+      "00:00 - 00:23 Intro"
+     ],
+     [
+      23,
+      "00:23 - 00:52 Citrine Fashion frame"
+     ],
+     [
+      52,
+      "00:52 - 01:30 Passive"
+     ],
+     [
+      90,
+      "01:30 - 01:55 Fractured Blast"
+     ],
+     [
+      115,
+      "01:55 - 02:16 Preserving Shell"
+     ],
+     [
+      136,
+      "02:16 - 03:24 Prismatic Gem"
+     ],
+     [
+      204,
+      "03:24 - 03:53 Crystalize"
+     ],
+     [
+      233,
+      "03:53 - 04:07 Helminth 1"
+     ],
+     [
+      247,
+      "04:07 - 04:31 Helminth 2"
+     ],
+     [
+      271,
+      "04:31 - 05:55 Main Citrine Prime Build"
+     ],
+     [
+      355,
+      "05:55 - 06:22 Base Citrine Build"
+     ],
+     [
+      382,
+      "06:22 - 07:10 Melee Citrine Build"
+     ],
+     [
+      430,
+      "07:10 - 07:30 New Player Citrine Build"
+     ],
+     [
+      450,
+      "07:30 - 08:26 Archon Shards"
+     ],
+     [
+      506,
+      "08:26 - 08:50 Focus School"
+     ],
+     [
+      530,
+      "08:50 - 10:19 Weapons"
+     ],
+     [
+      619,
+      "10:19 - 11:33 Companion (Mini NUKE!)"
+     ],
+     [
+      693,
+      "11:33 - 12:31 How to play Citrine"
+     ],
+     [
+      751,
+      "12:31 - 12:58 Outro"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    275,
+    282,
+    290,
+    359,
+    366,
+    374,
+    386,
+    393,
+    401,
+    434,
+    441,
+    449
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "-2IQWIKnTyA",
+    "date": "2026-10-12",
+    "title": "Warframe Maximum Investment - Saryn Prime | Iceblade of Narin",
+    "author": "NobuWasTaken",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "xsTrxKt4wik",
+    "date": "2026-10-09",
+    "title": "VORUNA | Prey of Dynar | Solo Void Cascade Level Cap [9999] | WARFRAME",
+    "author": "Draklorn",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 Start"
+     ],
+     [
+      871,
+      "14:31 Level 500+"
+     ],
+     [
+      1291,
+      "21:31 Level 1000+"
+     ],
+     [
+      1724,
+      "28:44 Level 2000+"
+     ],
+     [
+      2173,
+      "36:13 Level 5000+"
+     ],
+     [
+      2736,
+      "45:36 Level 9000+"
+     ],
+     [
+      2939,
+      "48:59 End and mission rewards"
+     ],
+     [
+      3039,
+      "50:39 Voruna Prime"
+     ],
+     [
+      3058,
+      "50:58 Archon Shards"
+     ],
+     [
+      3068,
+      "51:08 Miter (not used this game)"
+     ],
+     [
+      3081,
+      "51:21 Epitaph Prime (not used this game)"
+     ],
+     [
+      3093,
+      "51:33 Thalys"
+     ],
+     [
+      3120,
+      "52:00 Amp Mods"
+     ],
+     [
+      3134,
+      "52:14 Drifter Arcanes and Amp Arcanes"
+     ],
+     [
+      3159,
+      "52:39 Diriga and Vulcax"
+     ],
+     [
+      3185,
+      "53:05 Voruna Fashion"
+     ],
+     [
+      3224,
+      "53:44 Thanks for watching"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    3124,
+    3131,
+    3139
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "2hVHJKhsc6g",
+    "date": "2026-10-06",
+    "title": "Warframe Maximum Investment - Frost Prime (Cold Front / Damage Cap) | Iceblade of Narin",
+    "author": "NobuWasTaken",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "63NYiPixgG4",
+    "date": "2026-10-05",
+    "title": "Warframe Maximum Investment - Qorvex | Iceblade of Narin",
+    "author": "NobuWasTaken",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "79XuLQcINLw",
+    "date": "2026-10-02",
+    "title": "URIEL | Hate Incarnon (Infernum) | Solo Void Cascade Level Cap [9999] | WARFRAME",
+    "author": "Draklorn",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 Start"
+     ],
+     [
+      957,
+      "15:57 Level 500+"
+     ],
+     [
+      1482,
+      "24:42 Level 1000+"
+     ],
+     [
+      1913,
+      "31:53 Level 2000+"
+     ],
+     [
+      2311,
+      "38:31 Level 5000+"
+     ],
+     [
+      2754,
+      "45:54 Level 9000+"
+     ],
+     [
+      3048,
+      "50:48 End and mission rewards"
+     ],
+     [
+      3121,
+      "52:01 Uriel"
+     ],
+     [
+      3145,
+      "52:25 Archon Shards"
+     ],
+     [
+      3156,
+      "52:36 Afentis Prime"
+     ],
+     [
+      3173,
+      "52:53 Epitaph Prime"
+     ],
+     [
+      3186,
+      "53:06 Hate"
+     ],
+     [
+      3222,
+      "53:42 Amp mods"
+     ],
+     [
+      3237,
+      "53:57 Drifter Arcanes and Amp Arcanes"
+     ],
+     [
+      3259,
+      "54:19 Dethcube Prime and Tazicor"
+     ],
+     [
+      3282,
+      "54:42 Larkspur Prime (not used this game)"
+     ],
+     [
+      3299,
+      "54:59 Uriel Fashion"
+     ],
+     [
+      3333,
+      "55:33 Thanks for watching"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    3226,
+    3233,
+    3241
+   ],
+   "priority": 2
+  },
+  {
+   "v": {
+    "id": "9OnSShTuyPc",
+    "date": "2026-12-16",
+    "title": "they buffed the best beam weapon in the game... (tenet glaxion)",
+    "author": "kyaii",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 intro: tau and bind"
+     ],
+     [
+      23,
+      "0:23 how to get bind on glaxion"
+     ],
+     [
+      47,
+      "0:47 glaxion and phantasma"
+     ],
+     [
+      74,
+      "1:14 weapons platforms wanted!"
+     ],
+     [
+      88,
+      "1:28 phantasma / blast + bind + corrosive"
+     ],
+     [
+      111,
+      "1:51 many different combos"
+     ],
+     [
+      128,
+      "2:08 build one | grendel synergy"
+     ],
+     [
+      155,
+      "2:35 build two | energy generation & QOL"
+     ],
+     [
+      183,
+      "3:03 build three | harrow w/ crit buffs"
+     ],
+     [
+      217,
+      "3:37 build 4 | citrine w/ status buffs"
+     ],
+     [
+      240,
+      "4:00 closing thoughts"
+     ],
+     [
+      266,
+      "4:26 perita: reborn - grendel glaxion gameplay"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    132,
+    139,
+    147,
+    159,
+    166,
+    174,
+    187,
+    194,
+    202,
+    221,
+    228,
+    236
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "xs2XaARwC54",
+    "date": "2026-12-16",
+    "title": "I Iet My Chat Pick My Loadout To Level Cap... BAD IDEA!",
+    "author": "Psiion_",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "8Tvu3gTgIBg",
+    "date": "2026-12-16",
+    "title": "Where to Farm Every New Tau Mod & Arcane!",
+    "author": "Weazel",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 - 00:20 Intro"
+     ],
+     [
+      20,
+      "00:20 - 00:43 Extra Resources and Mods"
+     ],
+     [
+      43,
+      "00:43 - 01:00 How to get to Tau"
+     ],
+     [
+      60,
+      "01:00 - 01:56 Fornax Bounties and Standing"
+     ],
+     [
+      116,
+      "01:56 - 02:24 Perita Standing"
+     ],
+     [
+      144,
+      "02:24 - 03:06 Quick Tip"
+     ],
+     [
+      186,
+      "03:06 - 03:56 Fornax Resources"
+     ],
+     [
+      236,
+      "03:56 - 04:21 Perita Resources"
+     ],
+     [
+      261,
+      "04:21 - 05:30 Sensate Mods Farming"
+     ],
+     [
+      330,
+      "05:30 - 06:57 Caustic Mods Farming"
+     ],
+     [
+      417,
+      "06:57 - 07:42 Weak Point Mods Farming"
+     ],
+     [
+      462,
+      "07:42 - 08:11 Fornax Arcane Farming"
+     ],
+     [
+      491,
+      "08:11 - 08:49 Perita Arcane Farming"
+     ],
+     [
+      529,
+      "08:49 - 09:43 Hokra Brother Arcane Farming"
+     ],
+     [
+      583,
+      "09:43 - 09:57 How to Farm Brysko"
+     ],
+     [
+      597,
+      "09:57 - 10:12 Outro"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    24,
+    31,
+    39,
+    265,
+    272,
+    280,
+    334,
+    341,
+    349,
+    421,
+    428,
+    436
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "PUh86sMmgNo",
+    "date": "2026-12-15",
+    "title": "How To Get ALL The NEW Mods! #warframe #tennocreate #warframecommunity #gaming #fyp",
+    "author": "Psiion_",
+    "seconds": 60,
+    "chapters": [],
+    "short": true
+   },
+   "times": [
+    3,
+    8,
+    13,
+    18,
+    23,
+    28,
+    33,
+    38,
+    43,
+    48,
+    53,
+    58
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "dIxz38XJpYQ",
+    "date": "2026-12-13",
+    "title": "Magus Phase demonstration: Will this break the amp meta? Easy to trigger.",
+    "author": "Agall",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Techrot Babau demo"
+     ],
+     [
+      50,
+      "0:50 How Magus Phase works"
+     ],
+     [
+      90,
+      "1:30 Where the old 223 amp comes in"
+     ],
+     [
+      116,
+      "1:56 How I'm spamming void sling"
+     ],
+     [
+      162,
+      "2:42 Operator setup"
+     ],
+     [
+      268,
+      "4:28 Real mission gameplay"
+     ],
+     [
+      715,
+      "11:55 Recap"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    166,
+    173,
+    181
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "o_2USnHE62I",
+    "date": "2026-12-11",
+    "title": "Melee Scourge: exceptionally powerful for a melee weapon type that's been left behind",
+    "author": "Agall",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      27,
+      "0:27 Crazy utility"
+     ],
+     [
+      94,
+      "1:34 Gunblade's best arcane?"
+     ],
+     [
+      285,
+      "4:45 Excalibur with Arcane Thermodynamic"
+     ],
+     [
+      370,
+      "6:10 Negative combo duration possible"
+     ],
+     [
+      450,
+      "7:30 Excalibur build before gameplay"
+     ],
+     [
+      600,
+      "10:00 Gameplay"
+     ],
+     [
+      966,
+      "16:06 Recap"
+     ],
+     [
+      1025,
+      "17:05 Secondary Targe might be OP"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    454,
+    461,
+    469
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "CPtZcuXCwHk",
+    "date": "2026-12-03",
+    "title": "Arthur Larp shield recharge build vs Solo Apex Tank run. Not easy, but first attempt successful",
+    "author": "Agall",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Build"
+     ],
+     [
+      38,
+      "0:38 Pre-boss"
+     ],
+     [
+      270,
+      "4:30 Phase 1"
+     ],
+     [
+      533,
+      "8:53 Phase 2"
+     ],
+     [
+      1105,
+      "18:25 Success"
+     ],
+     [
+      1165,
+      "19:25 Overrides (energy/sec one mattered here)"
+     ],
+     [
+      1184,
+      "19:44 Full build show again, including Operator"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    4,
+    11,
+    19,
+    1188,
+    1195,
+    1203
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "7768-5eIYw4",
+    "date": "2026-12-03",
+    "title": "Framework Desktop SteamOS 160W, FSR4 on Diablo 4, Warframe settings and performance with Proton-GE",
+    "author": "Agall",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      72,
+      "1:12 SimpleDeckyTDP 160W"
+     ],
+     [
+      125,
+      "2:05 ProtonPlus and Proton-GE"
+     ],
+     [
+      186,
+      "3:06 Discussing gaming mode versus desktop mode"
+     ],
+     [
+      255,
+      "4:15 System settings"
+     ],
+     [
+      310,
+      "5:10 Potential CPU performance issues without allocated VRAM"
+     ],
+     [
+      360,
+      "6:00 Battle.net and Diablo 4"
+     ],
+     [
+      450,
+      "7:30 FSR4 vs FSR2"
+     ],
+     [
+      510,
+      "8:30 Diablo 4 settings"
+     ],
+     [
+      560,
+      "9:20 Warframe SteamOS configuration and background applications"
+     ],
+     [
+      640,
+      "10:40 Warframe tabbing in and out chat issue"
+     ],
+     [
+      741,
+      "12:21 Gaming mode versus Desktop mode and HDR"
+     ],
+     [
+      775,
+      "12:55 Warframe settings"
+     ],
+     [
+      860,
+      "14:20 Holvania 1999 mission performance demo"
+     ],
+     [
+      904,
+      "15:04 SimpledeckyTDP settings and why"
+     ],
+     [
+      1035,
+      "17:15 Gameplay and discussion"
+     ],
+     [
+      1120,
+      "18:40 Weird scroll missed inputs in SteamOS"
+     ],
+     [
+      1220,
+      "20:20 Performance is exceptional, but I still need my main rig for Youtube stuff"
+     ],
+     [
+      1385,
+      "23:05 Framework Desktop and Coolermaster A120 metal fan"
+     ],
+     [
+      1502,
+      "25:02 Current Excalibur test build and more Tau theorycrafting"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    1506,
+    1513,
+    1521
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "Ib5A1AzXPd4",
+    "date": "2026-12-02",
+    "title": "Radial Blind in detail, how Stealth Damage works and why you should use Slide Blind on Exalted Blade",
+    "author": "Agall",
+    "seconds": 0,
+    "chapters": [
+     [
+      820,
+      "13:40 I do clarify here that the 'open to finisher' doesn't practically last the full duration, but it technic"
+     ],
+     [
+      880,
+      "14:40, notice the difference in yellow crits versus stealth damage bonus."
+     ],
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      68,
+      "1:08 Radial Blind in detail"
+     ],
+     [
+      257,
+      "4:17 Exalted Blade Slide-bind and how it differs"
+     ],
+     [
+      383,
+      "6:23 Radiant Finish"
+     ],
+     [
+      458,
+      "7:38 Stealth Damage bonus in detail"
+     ],
+     [
+      780,
+      "13:00 Demonstrating stealth damage bonus in action"
+     ],
+     [
+      1140,
+      "19:00 So should you use Radial Blind versus a subsume?"
+     ],
+     [
+      1350,
+      "22:30 The build where Radial Blind is useful, Dual Ichor Incarnon"
+     ],
+     [
+      1747,
+      "29:07 Recap"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    1354,
+    1361,
+    1369
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "JveO-QxB2Yw",
+    "date": "2026-12-01",
+    "title": "Arthur larp Shield tank to level cap, public SP Omnia Void Cascade. No immunites Aegis or catalyzing",
+    "author": "Agall",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Skipped the boring parts"
+     ],
+     [
+      1980,
+      "33:00 Level cap"
+     ],
+     [
+      2358,
+      "39:18 Scoreboard"
+     ],
+     [
+      2370,
+      "39:30 Build"
+     ],
+     [
+      2439,
+      "40:39 Correcting operator setup"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    2374,
+    2381,
+    2389,
+    2443,
+    2450,
+    2458
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "7g4DNkjxlXs",
+    "date": "2026-11-30",
+    "title": "Everything You Need to Farm Before Warframe Tau Drops",
+    "author": "Weazel",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 - 00:30 Intro"
+     ],
+     [
+      30,
+      "00:30 - 01:39 Quests & Star Charts"
+     ],
+     [
+      99,
+      "01:39 - 02:41 Mods"
+     ],
+     [
+      161,
+      "02:41 - 04:57 Warframes & Weapons"
+     ],
+     [
+      297,
+      "04:57 - 05:52 Syndicate Standing (Kullervo Prime)"
+     ],
+     [
+      352,
+      "05:52 - 06:36 Platinum & Baro ki'Teer"
+     ],
+     [
+      396,
+      "06:36 - 07:57 Farming Resources"
+     ],
+     [
+      477,
+      "07:57 - 08:28 The Calander"
+     ],
+     [
+      508,
+      "08:28 - 09:06 Endo"
+     ],
+     [
+      546,
+      "09:06 - 09:14 Credits"
+     ],
+     [
+      554,
+      "09:14 - 09:50 Forma"
+     ],
+     [
+      590,
+      "09:50 - 10:29 Other Farms"
+     ],
+     [
+      629,
+      "10:29 - 10:49 Wild guess"
+     ],
+     [
+      649,
+      "10:49 - 11:17 Outro"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    103,
+    110,
+    118
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "BXVeZ32ACr0",
+    "date": "2026-11-18",
+    "title": "You NEED To Understand THIS About Melees In Warframe",
+    "author": "KeesieOilcorner",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      20,
+      "0:20 What Is Follow Through?"
+     ],
+     [
+      78,
+      "1:18 Follow Through Showcase"
+     ],
+     [
+      172,
+      "2:52 What Grinds My Gears"
+     ],
+     [
+      305,
+      "5:05 Thalys Recursive Damage Showcase"
+     ],
+     [
+      397,
+      "6:37 Thalys Build"
+     ],
+     [
+      424,
+      "7:04 Valkyr Enters The Chat"
+     ],
+     [
+      445,
+      "7:25 Valkyr Showcase"
+     ],
+     [
+      478,
+      "7:58 Innodem Build"
+     ],
+     [
+      500,
+      "8:20 Summary"
+     ],
+     [
+      542,
+      "9:02 Thalys & Unattributed Damage"
+     ],
+     [
+      564,
+      "9:24 What Is Unattributed Damage?"
+     ],
+     [
+      577,
+      "9:37 Tenet Glaxion"
+     ],
+     [
+      630,
+      "10:30 Arcane Eruption"
+     ],
+     [
+      661,
+      "11:01 Don't Use Melee Influence On Claws"
+     ],
+     [
+      670,
+      "11:10 Lasting Sting"
+     ],
+     [
+      684,
+      "11:24 Archon Shards"
+     ],
+     [
+      700,
+      "11:40 Companion"
+     ],
+     [
+      708,
+      "11:48 Grimoire"
+     ],
+     [
+      712,
+      "11:52 Focus School"
+     ],
+     [
+      723,
+      "12:03 Equip Secondary Fortifier"
+     ],
+     [
+      735,
+      "12:15 Gameplay Showcase Starts"
+     ],
+     [
+      946,
+      "15:46 Melee Type Recommendations"
+     ],
+     [
+      968,
+      "16:08 Outro + Thanks"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    401,
+    408,
+    416,
+    482,
+    489,
+    497
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "Obj1bnWRWp4",
+    "date": "2026-11-13",
+    "title": "Warframe Dual Ichor Incarnon Build | The BEST Melee?!",
+    "author": "Weazel",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "U7IZb78FuEY",
+    "date": "2026-11-07",
+    "title": "Warframe Catch-Up Guide: EVERYTHING You Need to Know for 2026",
+    "author": "Weazel",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "00:00 - 00:34 Intro"
+     ],
+     [
+      34,
+      "00:34 - 02:20 Pre Second Dream"
+     ],
+     [
+      140,
+      "02:20 - 04:59 The Second Dream Quest"
+     ],
+     [
+      299,
+      "04:59 - 09:01 The War Within Quest"
+     ],
+     [
+      541,
+      "09:01 - 09:58 The Sacrifice Quest"
+     ],
+     [
+      598,
+      "09:58 - 13:20 The New War Quest"
+     ],
+     [
+      800,
+      "13:20 - 13:51 Beyond The New War"
+     ],
+     [
+      831,
+      "13:51 - 14:36 Final Thoughts & Tips"
+     ],
+     [
+      876,
+      "14:36 - 14:56 Outro"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "k2lU5Y2qQbI",
+    "date": "2026-11-04",
+    "title": "My Favourite Warframe For Spy Missions",
+    "author": "KeesieOilcorner",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Intro"
+     ],
+     [
+      22,
+      "0:22 Archon Shards"
+     ],
+     [
+      41,
+      "0:41 Focus School"
+     ],
+     [
+      56,
+      "0:56 Warframe Build | Wukong Prime"
+     ],
+     [
+      136,
+      "2:16 Primary/Secondary Weapons"
+     ],
+     [
+      183,
+      "3:03 Melee Weapons (Important)"
+     ],
+     [
+      245,
+      "4:05 Companion Build | Wyrm Prime"
+     ],
+     [
+      278,
+      "4:38 Gameplay Showcase"
+     ],
+     [
+      434,
+      "7:14 Parazon Mods"
+     ],
+     [
+      494,
+      "8:14 How To Get Ciphers"
+     ],
+     [
+      512,
+      "8:32 Outro + Thanks"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    60,
+    67,
+    75,
+    249,
+    256,
+    264,
+    438,
+    445,
+    453
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "0gy78LcYwso",
+    "date": "2026-11-03",
+    "title": "How To Move On From The Acid Shells Nerf As Cyte-09 - [Warframe]",
+    "author": "KeesieOilcorner",
+    "seconds": 0,
+    "chapters": [
+     [
+      0,
+      "0:00 Meme Intro"
+     ],
+     [
+      44,
+      "0:44 Acid Shells Nerf, What Now?"
+     ],
+     [
+      100,
+      "1:40 Cyte-09 Solo Build 1"
+     ],
+     [
+      236,
+      "3:56 Cyte-09 Solo Build 2"
+     ],
+     [
+      294,
+      "4:54 Cyte-09 Group Build 1&2"
+     ],
+     [
+      351,
+      "5:51 Primary Build | Boar Prime"
+     ],
+     [
+      425,
+      "7:05 Vicious Spread (Important)"
+     ],
+     [
+      551,
+      "9:11 How To Get Armor For Group Builds"
+     ],
+     [
+      619,
+      "10:19 Rivens For Boar Prime"
+     ],
+     [
+      659,
+      "10:59 Secondary & Melee"
+     ],
+     [
+      691,
+      "11:31 Why Negative Range Works (Important)"
+     ],
+     [
+      733,
+      "12:13 Further Simulacrum Showcase"
+     ],
+     [
+      794,
+      "13:14 Companion Build | Adarza Kavat"
+     ],
+     [
+      840,
+      "14:00 Start Gameplay Showcase"
+     ],
+     [
+      851,
+      "14:11 Why To Use A Nidus Specter"
+     ],
+     [
+      910,
+      "15:10 Gameplay Showcase Continues"
+     ],
+     [
+      456,
+      "7:36 Secondary Build | Grimoire (Duration)"
+     ],
+     [
+      1242,
+      "20:42 Outro + Thanks"
+     ]
+    ],
+    "short": false
+   },
+   "times": [
+    104,
+    111,
+    119,
+    240,
+    247,
+    255,
+    298,
+    305,
+    313,
+    355,
+    362,
+    370
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "1Rq6SZUTa_o",
+    "date": "2026-10-21",
+    "title": "Warframe Phenmor Build | BETTER Than Ever!",
+    "author": "Weazel",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 1
+  },
+  {
+   "v": {
+    "id": "ahZiUqG3czE",
+    "date": "2026-10-17",
+    "title": "DON'T MISS THIS EVENT in Warframe! | Operation Taubound FULL Guide",
+    "author": "Weazel",
+    "seconds": 0,
+    "chapters": [],
+    "short": false
+   },
+   "times": [
+    8,
+    25,
+    50,
+    80,
+    120,
+    160,
+    210,
+    270,
+    330,
+    400,
+    480,
+    600
+   ],
+   "priority": 1
+  }
+ ],
  "seen": [
   "0Eh3AOo8I5w",
   "0qdoWpguR20",
