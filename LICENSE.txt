@@ -1,0 +1,12 @@
+Cephalon Vesqa için kullanım koşulları
+
+© 2026 Carnage. Tüm hakları saklıdır.
+
+Cephalon Vesqa kapalı kaynaklı bir uygulamadır. Uygulamayı resmî GitHub yayınından ücretsiz indirebilir, kişisel kullanım için cihazlarına kurabilir, çalıştırabilir, güncelleyebilir ve yedekleyebilirsin. Bu izin mülkiyet devri anlamına gelmez. Uygulamayı paylaşmak için resmî indirme bağlantısını kullan.
+
+Bu izinler dışında, hak sahibinin yazılı izni olmadan Vesqa’nın özgün kodunu, tasarımını, logosunu veya uygulama paketini kopyalayamaz, değiştiremez, yeniden dağıtamaz, satamaz, başka bir ürüne dahil edemez ya da bunlardan türev bir ürün oluşturamazsın. Bu koşullar depodaki özgün otomasyon kodu ve belgeler için de geçerlidir.
+
+Kanundan doğan ve sözleşmeyle sınırlandırılamayan haklar, GitHub kullanım koşullarının tanıdığı platform içi haklar ve üçüncü taraf lisansları saklıdır. Uygulamanın kullandığı üçüncü taraf içerik ve bileşenler kendi hak sahiplerine aittir. Bu koşullar o içerikler üzerinde ek hak veya kısıtlama getirmez.
+
+Resmî indirme sayfası
+https://github.com/DC-DN/Cephalon-Vesqa/releases/latest

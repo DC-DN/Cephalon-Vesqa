@@ -37,7 +37,7 @@ Kurulumdan sonra Vesqa bileşenleri tekrar kontrol eder. Windows yeniden başlat
 | Relik ödülleri | Görev başında veya devamında bir relik seç. Vesqa olası ödüllerin Ducat ve Platinum değerlerini gösterir. Görev sonundaki ödül kartları da otomatik okunur. |
 | Market Araması | Türkçe Prime parça adı veya İngilizce eşya adı yaz. Satıcıları ya da alıcıları filtrele. **Mesajı kopyala** düğmesiyle hazırlanan teklifi oyun sohbetine yapıştır, kontrol et ve gönder. |
 | Market Hesabım | warframe.market hesabına giriş yaparak ilanlarını yönet. |
-| Buildler | Ekipmanı seç. Güncel dizilimleri, modları, kullanım önerilerini ve neden işe yaradıklarını incele. |
+| Buildler | Ekipmanı seç. Mod kartlarının üzerine gelerek etkilerini incele. Varsa bağlı Exalted silaha aynı ekrandan geç. Görseller uygulamaya gömülüdür. |
 | Nasıl Yapılır? | “Kavat nasıl edinirim?” gibi sorular sor. Türkçe yanıtları ve kaynaklarını incele. |
 
 ![Vesqa Buildler sekmesinde Banshee Prime için örnek sonuçlar](docs/buildler.png)
@@ -76,4 +76,13 @@ Fiyatlar ilanlara dayanır ve değişebilir. OCR ve otomatik Türkçe açıklama
 
 Warframe Wiki içeriklerinin Türkçe uyarlamaları [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) kapsamındadır. Vesqa bağımsız bir topluluk projesidir. Digital Extremes veya warframe.market ile resmî bağlantısı yoktur.
 
-**By Carnage**
+## Kullanım koşulları
+
+Cephalon Vesqa ücretsiz ve kapalı kaynaklıdır. Uygulamanın ana kaynak kodu bu depoda yayımlanmaz. Depo, dağıtım dosyalarına, belgelere, katalog verilerine ve katalog otomasyonuna ev sahipliği yapar.
+
+Uygulamayı paylaşmak için [resmî indirme sayfasına](https://github.com/DC-DN/Cephalon-Vesqa/releases/latest) bağlantı ver. [Kullanım koşullarını](LICENSE.txt) ve [üçüncü taraf bildirimlerini](THIRD-PARTY-NOTICES.txt) uygulamada gizli simgeler menüsündeki **Hakkında** seçeneğinden de okuyabilirsin.
+
+Warframe’e ait oyun görselleri, karakterler, isimler ve ilgili fikrî mülkiyet hakları Digital Extremes Ltd. ve diğer ilgili hak sahiplerine aittir.
+
+**© 2026 Carnage · Tüm hakları saklıdır.**
+
