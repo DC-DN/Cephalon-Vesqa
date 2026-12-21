@@ -39,7 +39,7 @@ Kurulumdan sonra Vesqa bileşenleri tekrar kontrol eder. Windows yeniden başlat
 | Market Hesabım | Tarayıcında açılan warframe.market sayfasından giriş yapıp ilanlarını yönet. |
 | Buildler | Ekipmanı seç. Mod kartlarının üzerine gelerek etkilerini incele. Varsa bağlı Exalted silaha aynı ekrandan geç. Kapasiteyi, Forma sayısını ve mod seçimlerinin gerekçelerini incele. |
 | Bildirimler | Görev ve döngüleri seç. Arbitrasyon’u açtığında varsayılan eşik B ve üzeridir. |
-| Çevirici | **Ctrl + E** ile aç. Otomatik okuma cihazında çalışır. Cloudflare AI’ı açarsan elle çevirdiğin ve yerel sözlükte bulunmayan mesaj metni Cloudflare’a gönderilir. Yanıtını kontrol edip kopyala ve oyunda kendin gönder. |
+| Çevirici | Varsayılan olarak **Alt + Q** ile aç. Özel kısayolun varsa korunur. Otomatik okuma cihazında çalışır. Cloudflare AI’ı açarsan elle çevirdiğin ve yerel sözlükte bulunmayan mesaj metni Cloudflare’a gönderilir. Yanıtını kontrol edip kopyala ve oyunda kendin gönder. |
 | Nasıl Yapılır? | “Kullervo Prime sistemleri hangi relikten çıkar?” diye sor. Ardından “Peki o reliği nereden bulabilirim?” diye devam et. İki ödülün ortak görevlerini ve rotasyonlarını da arayabilirsin. |
 
 ![Vesqa Buildler sekmesinde Mesa Prime dizilimi](docs/buildler.png)
