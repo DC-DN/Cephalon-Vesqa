@@ -37,17 +37,19 @@ Kurulumdan sonra Vesqa bileşenleri tekrar kontrol eder. Windows yeniden başlat
 | Relik ödülleri | Görev başında veya devamında bir relik seç. Vesqa olası ödüllerin Ducat ve Platinum değerlerini gösterir. Görev sonundaki ödül kartları da otomatik okunur. |
 | Market Araması | Türkçe Prime parça adı veya İngilizce eşya adı yaz. Satıcıları ya da alıcıları filtrele. **Mesajı kopyala** düğmesiyle hazırlanan teklifi oyun sohbetine yapıştır, kontrol et ve gönder. |
 | Market Hesabım | Tarayıcında açılan warframe.market sayfasından giriş yapıp ilanlarını yönet. |
-| Buildler | Ekipmanı seç. Mod kartlarının üzerine gelerek etkilerini incele. Varsa bağlı Exalted silaha aynı ekrandan geç. Görseller uygulamaya gömülüdür. |
+| Buildler | Ekipmanı seç. Mod kartlarının üzerine gelerek etkilerini incele. Varsa bağlı Exalted silaha aynı ekrandan geç. Kapasiteyi, Forma sayısını ve mod seçimlerinin gerekçelerini incele. |
 | Bildirimler | Görev ve döngüleri seç. Arbitrasyon’u açtığında varsayılan eşik B ve üzeridir. |
 | Çevirici | **Ctrl + E** ile aç. Otomatik okuma cihazında çalışır. Cloudflare AI’ı açarsan elle çevirdiğin ve yerel sözlükte bulunmayan mesaj metni Cloudflare’a gönderilir. Yanıtını kontrol edip kopyala ve oyunda kendin gönder. |
-| Nasıl Yapılır? | “Kavat nasıl edinirim?” gibi sorular sor. Türkçe yanıtları ve kaynaklarını incele. |
+| Nasıl Yapılır? | “Kullervo Prime sistemleri hangi relikten çıkar?” diye sor. Ardından “Peki o reliği nereden bulabilirim?” diye devam et. İki ödülün ortak görevlerini ve rotasyonlarını da arayabilirsin. |
 
 ![Vesqa Buildler sekmesinde Mesa Prime dizilimi](docs/buildler.png)
 
 <details>
-<summary>İlk kullanım turunu göster</summary>
+<summary>Rehber ve Market ekranlarını göster</summary>
 
-![Market mesajı kopyalama adımı](docs/tur.png)
+![İki ödülün ortak rotasyonları](docs/rehber.png)
+
+![Örnek market ilanları ve mesaj kopyalama](docs/market.png)
 
 </details>
 
@@ -57,7 +59,7 @@ Vesqa açılışta bu deponun en son yayınını denetler. Daha yeni bir sürüm
 
 **Daha önce elden EXE aldıysan** gizli simgelerde Vesqa’ya sağ tıkla, **Güncellemeleri denetle** seçeneğine bas. Depo adresi sorulursa `https://github.com/DC-DN/Cephalon-Vesqa` yaz. Bu seçenek yoksa eski Vesqa’yı kapat ve yukarıdaki indirme bağlantısından yeni EXE’yi al.
 
-4.15.1 ile 15 adımlık tur bir kez daha açılır. **Tamamlandı** ile bitirince tura yeni adımlar eklenene kadar tekrar gösterilmez.
+Başlangıç turunu **Tamamlandı** ile bitirdiysen yeni adımlar eklenene kadar tekrar açılmaz.
 
 **Vesqa Core** dizilimlerini uygulamayla birlikte sunuyoruz. Silahları Ustalık Seviyene göre filtreleyebilir, modları, Arcane seçimlerini ve gerekli Forma kutuplarını inceleyebilirsin.
 
@@ -70,7 +72,7 @@ Vesqa açılışta bu deponun en son yayınını denetler. Daha yeni bir sürüm
 
 ## Veri kullanımı ve kaynaklar
 
-Vesqa relik adlarını ve ödülleri Windows OCR ile ekrandan okur. Oyun dosyalarını değiştirmez. Ayarları, WebView2 profilini ve önbelleği Windows kullanıcı hesabında saklar. İlanlar için warframe.market, seçtiğin ekipmanın dizilimleri için Overframe ve Mastery Foundry, rehberler için [Warframe Wiki](https://wiki.warframe.com/) ve çeviri hizmetleriyle bağlantı kurar. Serbest arama ve çeviride sorgu metni dış hizmetlere gönderilebilir.
+Vesqa relik adlarını ve ödülleri Windows OCR ile ekrandan okur. Oyun dosyalarını değiştirmez. Ayarları, WebView2 profilini ve önbelleği Windows kullanıcı hesabında saklar. Dizilimler ve PC ödül tablosu uygulamaya gömülüdür. Vesqa ilanlar için warframe.market, serbest arama için [Warframe Wiki](https://wiki.warframe.com/) ve çeviri hizmetleriyle bağlantı kurar. Serbest arama ve çeviride sorgu metni dış hizmetlere gönderilebilir.
 
 Fiyatlar ilanlara dayanır ve değişebilir. OCR ve otomatik Türkçe açıklamalar hata içerebilir. Takas öncesinde eşya adını ve fiyatı doğrula.
 
