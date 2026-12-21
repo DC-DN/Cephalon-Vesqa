@@ -2,7 +2,7 @@
 
 <h1 align="center">Cephalon Vesqa · BETA</h1>
 
-<p align="center">Warframe için Türkçe oyun içi yardımcı<br>Relik fiyatları, market ilanları, buildler ve oyun rehberleri</p>
+<p align="center">Warframe için Türkçe oyun içi yardımcı<br>Relik fiyatları, market ilanları, Vesqa Core, Türkçe rehberler, bildirimler ve çeviri</p>
 
 <p align="center"><strong><a href="https://github.com/DC-DN/Cephalon-Vesqa/releases/latest/download/CephalonVesqa.exe">Windows için indir (64 bit)</a></strong> · <a href="https://github.com/DC-DN/Cephalon-Vesqa/releases/latest">Sürüm notları</a> · <a href="https://github.com/DC-DN/Cephalon-Vesqa/issues">Sorun bildir</a></p>
 
@@ -36,11 +36,13 @@ Kurulumdan sonra Vesqa bileşenleri tekrar kontrol eder. Windows yeniden başlat
 | --- | --- |
 | Relik ödülleri | Görev başında veya devamında bir relik seç. Vesqa olası ödüllerin Ducat ve Platinum değerlerini gösterir. Görev sonundaki ödül kartları da otomatik okunur. |
 | Market Araması | Türkçe Prime parça adı veya İngilizce eşya adı yaz. Satıcıları ya da alıcıları filtrele. **Mesajı kopyala** düğmesiyle hazırlanan teklifi oyun sohbetine yapıştır, kontrol et ve gönder. |
-| Market Hesabım | warframe.market hesabına giriş yaparak ilanlarını yönet. |
+| Market Hesabım | Tarayıcında açılan warframe.market sayfasından giriş yapıp ilanlarını yönet. |
 | Buildler | Ekipmanı seç. Mod kartlarının üzerine gelerek etkilerini incele. Varsa bağlı Exalted silaha aynı ekrandan geç. Görseller uygulamaya gömülüdür. |
+| Bildirimler | Görev ve döngüleri seç. Arbitrasyon’u açtığında varsayılan eşik B ve üzeridir. |
+| Çevirici | **Ctrl + E** ile aç. Otomatik okuma cihazında çalışır. Cloudflare AI’ı açarsan elle çevirdiğin ve yerel sözlükte bulunmayan mesaj metni Cloudflare’a gönderilir. Yanıtını kontrol edip kopyala ve oyunda kendin gönder. |
 | Nasıl Yapılır? | “Kavat nasıl edinirim?” gibi sorular sor. Türkçe yanıtları ve kaynaklarını incele. |
 
-![Vesqa Buildler sekmesinde Banshee Prime için örnek sonuçlar](docs/buildler.png)
+![Vesqa Buildler sekmesinde Mesa Prime dizilimi](docs/buildler.png)
 
 <details>
 <summary>İlk kullanım turunu göster</summary>
@@ -55,17 +57,15 @@ Vesqa açılışta bu deponun en son yayınını denetler. Daha yeni bir sürüm
 
 **Daha önce elden EXE aldıysan** gizli simgelerde Vesqa’ya sağ tıkla, **Güncellemeleri denetle** seçeneğine bas. Depo adresi sorulursa `https://github.com/DC-DN/Cephalon-Vesqa` yaz. Bu seçenek yoksa eski Vesqa’yı kapat ve yukarıdaki indirme bağlantısından yeni EXE’yi al.
 
-**İçerik üreticilerinin dizilimleri** uygulama sürümünden bağımsız güncellenir. GitHub Actions altı saatte bir kanal listelerini, oyun sürümlerini ve Mastery Foundry yayınlarını kontrol etmek üzere ayarlandı. Video karelerini yalnızca geliştiricinin bilgisayarı okur. Bu bilgisayar kapalıyken yeni videolar sırada bekler. GitHub Actions doğrulanan sonuçları yayımlar.
+4.15.1 ile 15 adımlık tur bir kez daha açılır. **Tamamlandı** ile bitirince tura yeni adımlar eklenene kadar tekrar gösterilmez.
 
-Vesqa açılışta ve saatte bir YouTube dizilim kataloğunu GitHub üzerinden kontrol eder. Çevrimdışıyken son kayıtlı veya uygulamayla gelen dizilimleri kullanır. 4.13.0 ile birlikte ekipman seçtiğinde Mastery Foundry kayıtları ve bağlantılı silah dizilimleri de GitHub kataloğundan gelir. Bu kayıtlar bir saat önbellekte tutulur. Overframe, GitHub sunucularına erişim vermediğinde seçtiğin ekipmanın sonuçları doğrudan Overframe üzerinden sorgulanır. Ayrıntılar için seçtiğin Overframe dizilimi canlı açılır.
-
-Oyuncuların bilgisayarında arka planda video taraması veya indirmesi yapılmaz. Kaynak bağlantısını kopyalayıp videoyu istersen kendin açabilirsin.
+**Vesqa Core** dizilimlerini uygulamayla birlikte sunuyoruz. Silahları Ustalık Seviyene göre filtreleyebilir, modları, Arcane seçimlerini ve gerekli Forma kutuplarını inceleyebilirsin.
 
 ## Sorun giderme
 
 - **Relik fiyatları görünmüyor.** Oyun ön plandayken **F8** ile tekrar tara. Ödül isimlerinin üzerine gelen bilgi kutusunu kaldır. Türkçe OCR bileşenini ve oyun dilini kontrol et.
-- **Arayüz açılmıyor.** WebView2 Runtime kurulumunu kontrol et. Kısayol başka bir uygulamayla çakışıyorsa gizli simgelerden **Kısayolu değiştir** seçeneğini kullan.
-- **Windows yayıncıyı doğrulayamıyor.** BETA sürümünde Windows yayıncı sertifikası bulunmuyor. İndirme kaynağını kontrol et. Dosyanın SHA-256 özetini sürüm notlarıyla karşılaştırabilirsin.
+- **Arayüz açılmıyor.** WebView2 Runtime kurulumunu kontrol et. Kısayol başka bir uygulamayla çakışıyorsa gizli simgelerden **Arayüz kısayolunu değiştir** seçeneğini kullan.
+- **Windows yayıncıyı doğrulayamıyor.** BETA sürümünde Windows yayıncı sertifikası bulunmuyor. İndirme kaynağını kontrol et. Dosyanın SHA-256 özetini GitHub Releases sayfasındaki dosya özetiyle karşılaştırabilirsin.
 - **Yanlış eşleşme gördün.** [Sorun bildirirken](https://github.com/DC-DN/Cephalon-Vesqa/issues/new) sürümü, ekran çözünürlüğünü, arayüz ölçeğini ve tema adını belirt. Görsel paylaşırsan kişisel bilgilerini gizle.
 
 ## Veri kullanımı ve kaynaklar
